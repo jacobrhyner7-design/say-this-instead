@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "date": "2026-11-24",
+    "time": "20:00",
+    "hook": "You froze in that meeting today.",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122100490101559520"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "time": "20:00",
+    "hook": "We don't have budget for raises this year.",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122101426515559520"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "time": "20:00",
+    "hook": "Stop saying these 3 things when you ask for a raise",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122102180745559520"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "time": "20:00",
+    "hook": "Can you do it cheaper?",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "time": "20:00",
+    "hook": "You undercharged again.",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122103829887559520"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "time": "20:00",
+    "hook": "What are your salary expectations?",
+    "tiktok": {
+      "status": "failed",
+      "error": "Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publicly accessible and retry if valid.",
+      "url": null
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122104698669559520"
+    }
+  }
+]
