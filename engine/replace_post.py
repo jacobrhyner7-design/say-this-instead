@@ -99,6 +99,22 @@ if job["mode"] == "add_facebook":  # cross-post an already-scheduled video to th
     row["fb_submission_id"], row["fb_status"] = sid, "scheduled"
     daily.write_log(rows)
     result["facebook_submission"] = sid
+if job["mode"] == "resend_carousel":  # re-render a failed carousel and send it again to the platforms listed
+    from make_video import make_carousel
+    from publish import schedule_carousel
+    p = json.load(open(os.path.join(ROOT, "data", "resend_post.json")))
+    seed = job["seed"]
+    folder = os.path.join(daily.OUT, "resend_carousel")
+    tall, crops = make_carousel(dict(p), folder, seed)
+    new_when = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    new = {}
+    for plat in job.get("platforms", ["tiktok"]):
+        urls = [upload(x) for x in (tall if plat == "tiktok" else crops)]
+        cap = daily.build_caption(p, seed, cfg.get(plat, {}).get("caption_add", "") if plat != "tiktok" else "", platform=plat)
+        new[plat] = schedule_carousel(plat, urls, cap, new_when, cfg, title=daily.hook_of(p),
+                                      draft=(plat == "tiktok"), first_comment=None if plat == "tiktok" else daily.first_comment(cfg))
+    result["new_submissions"] = new
+    result["new_when_utc"] = new_when
 if job["mode"] == "replace":
     plats = {m["platform"] for m in old}
     if not old:
