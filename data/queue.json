@@ -1,47 +1,5 @@
 [
  {
-  "format": "swap",
-  "topic": "Messages",
-  "title": "Stop saying these 3 things in work messages",
-  "pairs": [
-   [
-    "Sorry to bug you!",
-    "Quick question on the Q4 deck:"
-   ],
-   [
-    "Just checking in on this.",
-    "Can you confirm by 3pm today?"
-   ],
-   [
-    "No worries if not!",
-    "Let me know by Friday so I can plan."
-   ]
-  ],
-  "cta": "Which one do you type the most? 1, 2 or 3?",
-  "hook": "'Sorry to bug you' costs you respect at work.",
-  "mood": "playful",
-  "cast": "an East Asian woman in her 30s with a short bob, in an oversized cream sweater",
-  "setting": "at her kitchen table working from home, a laptop open to a team chat app, a mug beside her",
-  "caption": "Save this and fix your next Slack or Teams message in 10 seconds. 💬",
-  "tags": [
-   "#careeradvice",
-   "#worklife",
-   "#salarynegotiation",
-   "#emails"
-  ],
-  "scene_files": [
-   "posts/stop-saying-these-3-things-in-work-emails-remote/01.jpg",
-   "posts/stop-saying-these-3-things-in-work-emails-remote/02.jpg",
-   "posts/stop-saying-these-3-things-in-work-emails-remote/03.jpg",
-   "posts/stop-saying-these-3-things-in-work-emails-remote/04.jpg",
-   "posts/stop-saying-these-3-things-in-work-emails-remote/05.jpg"
-  ],
-  "date": "2026-11-30",
-  "time": "20:00",
-  "footer": "Save this for your next message",
-  "hook_before_nov28": "These 3 lines make your Slack messages sound unsure."
- },
- {
   "format": "translator",
   "topic": "Boundaries",
   "who": "a coworker",
