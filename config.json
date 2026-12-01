@@ -1,109 +1,109 @@
 {
-  "timezone": "America/Chicago",
-  "post_times": [
-    "07:30",
+ "timezone": "America/Chicago",
+ "post_times": [
+  "07:30",
+  "12:15",
+  "20:00"
+ ],
+ "ramp": [
+  {
+   "until": "2026-11-30",
+   "post_times": [
+    "20:00"
+   ],
+   "note": "week 1: new account, 1 post a day"
+  },
+  {
+   "until": "2026-12-07",
+   "post_times": [
     "12:15",
     "20:00"
+   ],
+   "note": "week 2: 2 posts a day"
+  }
+ ],
+ "slot_themes": {
+  "07:30": "commute, raises first: 'When your boss says...' scripts about raises, salary, pay and promotions, then interviews and money mindset",
+  "12:15": "lunch break: 'When your boss says...' scripts (raises and pay first, then meetings, workload, saying no, boundaries)",
+  "20:00": "evening: 'When your client says...' scripts (pricing, discounts, late invoices, scope creep), plus raises and reassurance after a hard work day"
+ },
+ "claude_model": "claude-sonnet-5-5",
+ "tiktok": {
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "ai_label": true,
+  "save_as_draft_instead": false,
+  "account_id": "70149",
+  "draft_slots": [],
+  "draft_note": "The morning slot is a carousel posted by hand: TikTok gets the slides as a draft in the inbox, and the Instagram slides plus both captions come to the ntfy app at post time. Facebook posts the carousel automatically.",
+  "handle": "saythis.instead",
+  "draft_notify_topic": "jacob-drafts-4bb84b79e177"
+ },
+ "promo": {
+  "enabled": false,
+  "every_nth_post": 4,
+  "footer": "75 scripts like this: link in bio",
+  "footer_voice": "Want seventy five more scripts like this? The link is in my bio.",
+  "caption_add": "Get all 75 scripts at the link in bio.",
+  "note": "Video footer and TikTok caption line. Turn on once TikTok allows a bio link (1,000 followers)."
+ },
+ "instagram": {
+  "enabled": true,
+  "handle": "saythis.instead",
+  "account_id": "87771",
+  "caption_add": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
+  "trial_formats": [],
+  "trial_note": "Trial Reels off until the account meets Instagram's follower minimum (Lunar's trial failed 2026-11-11). To turn back on: trial_formats [\"feel\"].",
+  "caption_add_when_store_ready": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks."
+ },
+ "engagement": {
+  "store_url": "https://lunar-scripts.kit.com/playbook",
+  "dm_keyword": "PLAYBOOK",
+  "dm_message": "Here you go! 💬 25 free word-for-word scripts for raises, salary, bosses, clients, pricing and sales. Tap below to get the Say This Instead Playbook:",
+  "dm_button": "Get the Playbook",
+  "dm_public_replies": [
+   "Sent! Check your DMs 💬",
+   "Just sent it to your inbox!",
+   "On its way to your DMs 🙌"
   ],
-  "ramp": [
-    {
-      "until": "2026-11-30",
-      "post_times": [
-        "20:00"
-      ],
-      "note": "week 1: new account, 1 post a day"
-    },
-    {
-      "until": "2026-12-07",
-      "post_times": [
-        "12:15",
-        "20:00"
-      ],
-      "note": "week 2: 2 posts a day"
-    }
-  ],
-  "slot_themes": {
-    "07:30": "commute: raises, salary, interviews, job hunting, money mindset to start the day",
-    "12:15": "lunch break: coworkers, bosses, meetings, emails, saying no, boundaries",
-    "20:00": "evening: freelancing, pricing, clients, invoices, sales objections, rent, and reassurance after a hard work day"
+  "draft_replies_daily": true,
+  "first_comment": "Send this to someone who needs these words this week 💬",
+  "store_note": "store_url is the free Kit Playbook (25 scripts). Paid 75-script Playbook waits for traction."
+ },
+ "voice": {
+  "provider_note": "ElevenLabs is used when the ELEVENLABS_API_KEY secret and eleven_voice_id are both set; otherwise the free edge voice.",
+  "eleven_voice_id": "EST9Ui6982FZPSi7gCHi",
+  "eleven_model": "eleven_multilingual_v2",
+  "eleven_settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true
   },
-  "claude_model": "claude-sonnet-5-5",
-  "tiktok": {
-    "privacy": "PUBLIC_TO_EVERYONE",
-    "ai_label": true,
-    "save_as_draft_instead": false,
-    "account_id": "70149",
-    "draft_slots": [],
-    "draft_note": "The morning slot is a carousel posted by hand: TikTok gets the slides as a draft in the inbox, and the Instagram slides plus both captions come to the ntfy app at post time. Facebook posts the carousel automatically.",
-    "handle": "saythis.instead",
-    "draft_notify_topic": "jacob-drafts-4bb84b79e177"
-  },
-  "promo": {
-    "enabled": false,
-    "every_nth_post": 4,
-    "footer": "75 scripts like this: link in bio",
-    "footer_voice": "Want seventy five more scripts like this? The link is in my bio.",
-    "caption_add": "Get all 75 scripts at the link in bio.",
-    "note": "Video footer and TikTok caption line. Turn on once TikTok allows a bio link (1,000 followers)."
-  },
-  "instagram": {
-    "enabled": true,
-    "handle": "saythis.instead",
-    "account_id": "87771",
-    "caption_add": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
-    "trial_formats": [],
-    "trial_note": "Trial Reels off until the account meets Instagram's follower minimum (Lunar's trial failed 2026-11-11). To turn back on: trial_formats [\"feel\"].",
-    "caption_add_when_store_ready": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks."
-  },
-  "engagement": {
-    "store_url": "https://lunar-scripts.kit.com/playbook",
-    "dm_keyword": "PLAYBOOK",
-    "dm_message": "Here you go! 💬 25 free word-for-word scripts for raises, salary, bosses, clients, pricing and sales. Tap below to get the Say This Instead Playbook:",
-    "dm_button": "Get the Playbook",
-    "dm_public_replies": [
-      "Sent! Check your DMs 💬",
-      "Just sent it to your inbox!",
-      "On its way to your DMs 🙌"
-    ],
-    "draft_replies_daily": true,
-    "first_comment": "Send this to someone who needs these words this week 💬",
-    "store_note": "store_url is the free Kit Playbook (25 scripts). Paid 75-script Playbook waits for traction."
-  },
-  "voice": {
-    "provider_note": "ElevenLabs is used when the ELEVENLABS_API_KEY secret and eleven_voice_id are both set; otherwise the free edge voice.",
-    "eleven_voice_id": "EST9Ui6982FZPSi7gCHi",
-    "eleven_model": "eleven_multilingual_v2",
-    "eleven_settings": {
-      "stability": 0.45,
-      "similarity_boost": 0.8,
-      "style": 0.25,
-      "use_speaker_boost": true
-    },
-    "edge_voice": "en-US-AvaNeural"
-  },
-  "facebook": {
-    "enabled": true,
-    "account_id": "65338",
-    "page_id": "1472066402653754",
-    "page_name": "Say This Instead",
-    "caption_add": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook",
-    "caption_add_when_store_ready": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook"
-  },
-  "day_overrides": {
-    "note": "Publish-time changes by weekday (Monday=0 ... Saturday=5). The slot keeps its content; only the posting time moves.",
-    "5": {
-      "07:30": "09:00"
-    }
-  },
-  "movie_mode": false,
-  "movie_note": "Off for this page: still pictures with a slow push-in. Turn on once the page shows traction.",
-  "carousel_slots": [
-    "07:30",
-    "12:15",
-    "20:00"
-  ],
-  "carousel_note": "To start, every slot posts a swipeable carousel (no videos): TikTok slides go to the inbox as a draft and the Instagram slides plus captions come to the ntfy app at post time (posted by hand with a sound); Facebook posts automatically.",
-  "ramp_note": "Run engine/assign_slots.py with the launch date once the accounts exist; it writes real dates into ramp and the queue.",
-  "brand": "Say This Instead",
-  "launch_date": "2026-11-24"
+  "edge_voice": "en-US-AvaNeural"
+ },
+ "facebook": {
+  "enabled": true,
+  "account_id": "65338",
+  "page_id": "1472066402653754",
+  "page_name": "Say This Instead",
+  "caption_add": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook",
+  "caption_add_when_store_ready": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook"
+ },
+ "day_overrides": {
+  "note": "Publish-time changes by weekday (Monday=0 ... Saturday=5). The slot keeps its content; only the posting time moves.",
+  "5": {
+   "07:30": "09:00"
+  }
+ },
+ "movie_mode": false,
+ "movie_note": "Off for this page: still pictures with a slow push-in. Turn on once the page shows traction.",
+ "carousel_slots": [
+  "07:30",
+  "12:15",
+  "20:00"
+ ],
+ "carousel_note": "To start, every slot posts a swipeable carousel (no videos): TikTok slides go to the inbox as a draft and the Instagram slides plus captions come to the ntfy app at post time (posted by hand with a sound); Facebook posts automatically.",
+ "ramp_note": "Run engine/assign_slots.py with the launch date once the accounts exist; it writes real dates into ramp and the queue.",
+ "brand": "Say This Instead",
+ "launch_date": "2026-11-24"
 }
