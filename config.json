@@ -53,7 +53,9 @@
   "caption_add": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
   "trial_formats": [],
   "trial_note": "Trial Reels off until the account meets Instagram's follower minimum (Lunar's trial failed 2026-11-11). To turn back on: trial_formats [\"feel\"].",
-  "caption_add_when_store_ready": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks."
+  "caption_add_when_store_ready": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
+  "reels_for_carousels": true,
+  "reels_note": "From Nov 30, 2026 (Jacob): Instagram posts auto-posted Reels of each script; TikTok and Facebook keep carousels."
  },
  "engagement": {
   "store_url": "https://lunar-scripts.kit.com/playbook",

@@ -145,7 +145,25 @@ def post_carousel(cfg, p, day, slot, seed, caption, tz, dry, rows):
             curls = []
             row["ig_status"] = f"error: {str(e)[:150]}"
         ig, fb = cfg.get("instagram", {}), cfg.get("facebook", {})
-        if ig.get("enabled") and curls:
+        if ig.get("enabled") and ig.get("reels_for_carousels"):
+            # Instagram gave the carousels almost no reach (Nov 30), so Instagram gets an auto-posted Reel of
+            # the same script instead; TikTok keeps the carousel draft.
+            try:
+                from make_video import render
+                from publish import schedule_instagram
+                tracks = sorted(os.path.join("emotional", f) for f in os.listdir(os.path.join(MUSIC, "emotional"))
+                                if f.endswith(".m4a") and f.split("_")[0] in ("uplift", "nostalgia", "comfort"))
+                vpath = os.path.join(OUT, f"{day}_{slot.replace(':', '')}_ig.mp4")
+                render(dict(p), vpath, music=os.path.join(MUSIC, tracks[seed % len(tracks)]), seed=seed)
+                ig_cap = build_caption(p, seed, ig.get("caption_add", ""), platform="instagram")
+                row["ig_submission_id"] = schedule_instagram(upload(vpath), ig_cap, when_s, cfg,
+                                                             first_comment=first_comment(cfg))
+                row["ig_status"] = "scheduled (reel)"
+            except SystemExit as e:
+                row["ig_status"] = f"error: {e}"[:200]
+            except Exception as e:
+                row["ig_status"] = f"error: {str(e)[:150]}"
+        elif ig.get("enabled") and curls:
             ig_cap = build_caption(p, seed, ig.get("caption_add", ""), platform="instagram")
             carousel_kit("Say This Instead", when, caption, ig_cap, curls)
             row["ig_status"] = "sent to phone"
