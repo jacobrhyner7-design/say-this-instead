@@ -69,7 +69,8 @@
   ],
   "draft_replies_daily": true,
   "first_comment": "Send this to someone who needs these words this week 💬",
-  "store_note": "store_url is the free Kit Playbook (25 scripts). Paid 75-script Playbook waits for traction."
+  "store_note": "store_url is the free Kit Playbook (25 scripts). Paid 75-script Playbook waits for traction.",
+  "keyword_test": "From Dec 2: Instagram and Facebook captions on even seeds carry the comment-keyword ask, odd seeds do not. Weekly review compares comments, keyword comments and follows between the two groups."
  },
  "voice": {
   "provider_note": "ElevenLabs is used when the ELEVENLABS_API_KEY secret and eleven_voice_id are both set; otherwise the free edge voice.",

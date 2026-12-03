@@ -81,6 +81,8 @@ Rules:
 - Never use em dashes or en dashes. No emojis inside script lines.
 - Do not repeat any "says" or title from the AVOID list. Vary topics across the day.
 
+- HOOK LENGTH (Dec 2): the first slide / first on-screen line is one specific moment the viewer has lived, 12 words or fewer, never a general statement. Relatable moments and curiosity gaps beat everything else.
+
 WINNING FORMAT (weekly review Nov 30): favour "When your boss says '<exact words>'" and "When your client says '<exact words>'" scripts, with the other person's exact line on slide 1. Raises and pay come first: give raise, salary and pay-conversation scripts priority in every slot that fits, then client pricing pushback, then other boss lines.
 
 WATCH TIME IS THE GOAL (Jacob, Nov 28): the platforms reward videos people watch to the end, and most viewers decide in the first 3 seconds. So:

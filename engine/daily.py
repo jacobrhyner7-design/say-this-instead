@@ -105,6 +105,8 @@ def build_caption(p, seed, promo_add="", platform="tiktok"):
     if p.get("cta"):
         body.append(f"Tell me in the comments: {p['cta']}")
     parts = [opener + "\n" + share, "\n\n".join(body)]
+    if promo_add and platform in ("instagram", "facebook") and seed % 2:
+        promo_add = ""  # keyword A/B test (Dec 2): odd seeds run without the comment-keyword ask; weekly review compares
     if promo_add:
         parts.append(promo_add)
     parts.append(share)
