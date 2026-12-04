@@ -1,102 +1,162 @@
 [
   {
-    "date": "2026-11-24",
-    "time": "20:00",
-    "hook": "You froze in that meeting today.",
+    "date": "2026-12-01",
+    "time": "12:15",
+    "hook": "Hey, can you hop on real quick and help with this?",
     "tiktok": {
       "status": "published",
       "error": null,
       "url": "https://www.tiktok.com/@saythis.instead"
     },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dgamea8J2vC/"
+    },
     "facebook": {
       "status": "published",
       "error": null,
-      "url": "https://facebook.com/1472066402653754_122100490101559520"
+      "url": "https://facebook.com/1472066402653754_122106014109559520"
     }
   },
   {
-    "date": "2026-11-25",
+    "date": "2026-12-01",
     "time": "20:00",
-    "hook": "We don't have budget for raises this year.",
+    "hook": "Nobody tells you how lonely asking for money feels.",
     "tiktok": {
       "status": "published",
       "error": null,
       "url": "https://www.tiktok.com/@saythis.instead"
     },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dgbbq4es9X6/"
+    },
     "facebook": {
       "status": "published",
       "error": null,
-      "url": "https://facebook.com/1472066402653754_122101426515559520"
+      "url": "https://facebook.com/1472066402653754_122106280791559520"
     }
   },
   {
-    "date": "2026-11-26",
-    "time": "20:00",
-    "hook": "Stop saying these 3 things when you ask for a raise",
+    "date": "2026-12-02",
+    "time": "12:15",
+    "hook": "I need to think about it.",
     "tiktok": {
       "status": "published",
       "error": null,
       "url": "https://www.tiktok.com/@saythis.instead"
     },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DgdLMNRyf_c/"
+    },
     "facebook": {
       "status": "published",
       "error": null,
-      "url": "https://facebook.com/1472066402653754_122102180745559520"
+      "url": "https://facebook.com/1472066402653754_122106971061559520"
     }
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "time": "20:00",
-    "hook": "Can you do it cheaper?",
+    "hook": "Stop saying these 3 things when you negotiate a price",
     "tiktok": {
       "status": "published",
       "error": null,
       "url": "https://www.tiktok.com/@saythis.instead"
     },
-    "facebook": {
-      "status": "in-progress",
+    "instagram": {
+      "status": "published",
       "error": null,
-      "url": null
+      "url": "https://www.instagram.com/reel/DgeAh1qh7Hm/"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122107263897559520"
     }
   },
   {
-    "date": "2026-11-28",
-    "time": "20:00",
-    "hook": "You undercharged again.",
+    "date": "2026-12-03",
+    "time": "12:15",
+    "hook": "Can you hop back online tonight?",
     "tiktok": {
       "status": "published",
       "error": null,
       "url": "https://www.tiktok.com/@saythis.instead"
     },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dgfv_F1PZQm/"
+    },
     "facebook": {
       "status": "published",
       "error": null,
-      "url": "https://facebook.com/1472066402653754_122103829887559520"
+      "url": "https://facebook.com/1472066402653754_122108008503559520"
     }
   },
   {
-    "date": "2026-11-29",
+    "date": "2026-12-03",
     "time": "20:00",
-    "hook": "What are your salary expectations?",
+    "hook": "If you cried in your car before work today, read this.",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead"
+    },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DgglOApBfdb/"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122108233653559520"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "time": "12:15",
+    "hook": "Sorry, payment will be a little late.",
     "tiktok": {
       "status": "failed",
       "error": "Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publicly accessible and retry if valid.",
       "url": null
     },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DgiUyAfuHfC/"
+    },
     "facebook": {
       "status": "published",
       "error": null,
-      "url": "https://facebook.com/1472066402653754_122104698669559520"
+      "url": "https://facebook.com/1472066402653754_122108623533559520"
     }
   },
   {
-    "date": "2026-11-29",
-    "time": "22:28 (resend)",
-    "hook": "What are your salary expectations?",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "hook": "Stop saying these 3 things when you say no",
     "tiktok": {
-      "status": "published",
+      "status": "scheduled",
       "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
+      "url": null
+    },
+    "instagram": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
     }
   }
 ]
