@@ -73,41 +73,5 @@
   "time": "12:15",
   "footer": "Save this for your next quote",
   "hook_before_nov28": "How to say your price without apologizing."
- },
- {
-  "format": "feel",
-  "topic": "Asking",
-  "title": "Every time you didn't ask, you paid for it quietly.",
-  "lines": [
-   "The raise you didn't request: \"Can we talk about my pay?\"",
-   "The rate you didn't raise: \"My rate goes up in January.\"",
-   "The no you didn't say: \"I can't take this on.\"",
-   "Pick one. Say it this week."
-  ],
-  "end": "Send this to someone who needs to ask.",
-  "cta": "What's one thing you'll ask for this week?",
-  "hook": "Not asking cost you more than a no ever will.",
-  "mood": "uplift",
-  "cast": "a Black woman in her 30s with a sleek ponytail, in a cream blazer",
-  "setting": "walking confidently down a city sidewalk in the morning, coffee in hand",
-  "caption": "Save this and pick one ask for this week. 💬",
-  "tags": [
-   "#careeradvice",
-   "#worklife",
-   "#salarynegotiation",
-   "#asking"
-  ],
-  "scene_files": [
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/01.jpg",
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/02.jpg",
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/03.jpg",
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/04.jpg",
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/05.jpg",
-   "posts/every-time-you-didn-t-ask-you-paid-for-it-quietly/06.jpg"
-  ],
-  "date": "2026-12-08",
-  "time": "20:00",
-  "footer": "Save this and pick one",
-  "hook_before_nov28": "Every time you didn't ask, you paid for it. Start here."
  }
 ]
