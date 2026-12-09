@@ -256,7 +256,13 @@ def main():
         fname = f"{day}_{slot.replace(':', '')}.mp4"
         path = os.path.join(OUT, fname)
         caption = build_caption(p, seed, promo_cfg["caption_add"] if promo else "")
-        if slot in cfg.get("carousel_slots", []):  # one post a day is a swipeable carousel instead of a video
+        has_pics = bool(p.get("scene_files")) and all(
+            os.path.exists(os.path.join(ROOT, "engine", "scenes", f)) for f in p.get("scene_files", []))
+        if slot in cfg.get("carousel_slots", []) and not has_pics:
+            # Dec 9: a carousel with no pictures of its own (a post Claude wrote on the day) crashed the run;
+            # post it as a normal video instead so the slot never goes empty
+            print(slot, "carousel slot has no pictures: posting a video instead")
+        if slot in cfg.get("carousel_slots", []) and has_pics:  # one post a day is a swipeable carousel instead of a video
             post_carousel(cfg, p, day, slot, seed, caption, tz, dry, rows)
             history.append(hook_of(p))
             continue
