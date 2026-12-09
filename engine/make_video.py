@@ -413,11 +413,53 @@ def _block(build):
     return img
 
 
+_FACE_DET = None
+
+
+def find_faces(img):
+    """Face boxes (x0, y0, x1, y1) with YuNet (engine/models/face_yunet.onnx); [] if OpenCV or the model is missing."""
+    global _FACE_DET
+    try:
+        import cv2, numpy as np
+        if _FACE_DET is None:
+            _FACE_DET = cv2.FaceDetectorYN.create(os.path.join(HERE, "models", "face_yunet.onnx"), "", (W, H), 0.6)
+        a = cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2BGR)
+        _FACE_DET.setInputSize((a.shape[1], a.shape[0]))
+        _, faces = _FACE_DET.detect(a)
+    except Exception:
+        return []
+    out = []
+    for f in faces if faces is not None else []:
+        x, y, w, h, sc = float(f[0]), float(f[1]), float(f[2]), float(f[3]), float(f[14])
+        if w >= 60 and sc >= 0.75:
+            out.append((x - 0.2 * w, y - 0.35 * h, x + 1.2 * w, y + 1.15 * h))  # hair and chin too
+    return out
+
+
+def text_box(o):
+    import numpy as np
+    a = np.array(o.split()[-1]) > 20
+    rows, cols = np.where(a.any(axis=1))[0], np.where(a.any(axis=0))[0]
+    return (int(cols[0]), int(rows[0]), int(cols[-1]), int(rows[-1])) if len(rows) else None
+
+
+def face_hit(faces, box, dy=0):
+    if not box:
+        return 0
+    return sum(max(0, min(box[2], f[2]) - max(box[0], f[0])) * max(0, min(box[3], f[3] + dy) - max(box[1], f[1] + dy))
+               for f in faces)
+
+
 def push_scene(sc, o):
-    """When a card's words run low, slide the picture down so the words never sit on a face.
+    """Slide the picture down so the words never sit on a face (Jacob, Dec 9: no words on faces).
     The space opened at the top is filled with the picture's own wall colour."""
     tb = getattr(o, "text_bottom", 0)
     s = int(max(0, min(340, tb + 40 - H * 0.40)))
+    box = text_box(o)
+    faces = find_faces(sc.crop((0, 0, W, H)))
+    if box and faces:
+        # never push so far that the faces fall off the bottom: least overlap within 620 px, smallest move first
+        s = min(range(s, 621, 10), key=lambda d: (face_hit(faces, box, d), d))
     if not s:
         return sc
     wall = sc.crop((0, 0, W, 12)).resize((1, 1), Image.BOX).getpixel((0, 0))
@@ -840,16 +882,29 @@ def make_carousel(p, outdir, seed=1):
     teasers = swipe_teasers([t for _, t, _ in cards])
     for i, ((o, _, _), pic) in enumerate(zip(cards, picks)):
         sc = Image.open(pic).convert("RGB").resize((W, int(W * 1930 / 1080)))
-        if not getattr(o, "is_cold", False):
-            sc = push_scene(sc, o)
-        base = sc.crop((0, 0, W, H))
-        if getattr(o, "is_cold", False):  # same close-up on the faces as the video's first frame
+        cold = getattr(o, "is_cold", False)
+        if cold:  # same close-up on the faces as the video's first frame, unless that puts words on a face
             z = 1.42; cw, ch = W / z, H / z
             x0 = (W - cw) / 2; y0 = max(0, min(H - ch, H * 0.47 - ch / 2))
-            base = base.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+            zoomed = sc.crop((0, 0, W, H)).resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+            if face_hit(find_faces(zoomed), text_box(o)):
+                cold = False
+            else:
+                base = zoomed
+        if not cold:
+            sc = push_scene(sc, o)
+            base = sc.crop((0, 0, W, H))
         img = base.convert("RGBA"); img.alpha_composite(o)
         if teasers[i]:
-            img.alpha_composite(swipe_pill(teasers[i]))
+            pill = swipe_pill(teasers[i])
+            faces, pb, tb = find_faces(base), text_box(pill), text_box(o)
+            if pb and face_hit(faces, pb):  # move the swipe pill off any face, below the words, inside the IG crop
+                lo = (tb[3] + 30 if tb else 100) - pb[1]
+                free = [d for d in range(lo, 1480 - pb[3], 10) if not face_hit(faces, (pb[0], pb[1] + d, pb[2], pb[3] + d))]
+                if free:
+                    d = min(free, key=abs)
+                    moved = Image.new("RGBA", pill.size, (0, 0, 0, 0)); moved.alpha_composite(pill, (0, d)); pill = moved
+            img.alpha_composite(pill)
         img = img.convert("RGB")
         a = os.path.join(outdir, f"slide_{i + 1:02d}.jpg"); img.save(a, quality=90); tall.append(a)
         b = os.path.join(outdir, f"slide_{i + 1:02d}_34.jpg"); img.crop((0, 60, W, 60 + 1440)).save(b, quality=90)

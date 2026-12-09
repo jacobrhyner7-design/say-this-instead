@@ -30,7 +30,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow numpy edge-tts
+          pip install -q pillow numpy edge-tts opencv-python-headless
       - name: Make, schedule and log today's posts
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

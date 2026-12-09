@@ -34,44 +34,844 @@
    "posts/i-found-it-cheaper-somewhere-else/06.jpg"
   ],
   "nepq": true,
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "time": "07:30",
   "footer": "Save this for your next sales call",
   "hook_before_nov28": "'I found it cheaper.' Don't match it. Say this."
  },
  {
-  "format": "feel",
-  "topic": "Confidence",
-  "title": "The first time you say your price without apologizing.",
-  "lines": [
-   "Say the number. Then stop talking. Silence is fine.",
-   "Ask: \"How does that sit with you?\"",
-   "Let them tell you why it fits. Don't fill the gap."
+  "format": "translator",
+  "topic": "Workload",
+  "who": "your boss",
+  "says": "Can you take this on too?",
+  "means": [
+   "I don't know what's already on your plate.",
+   "I'm hoping you'll sort out the priorities for me."
   ],
-  "end": "Send this to someone quoting a price today.",
-  "cta": "What's your number?",
-  "hook": "Apologizing for your price tells them to haggle.",
-  "mood": "uplift",
-  "cast": "a Native American man in his 30s with short black hair, landscaper",
-  "setting": "standing in a client's front yard with a clipboard, the homeowner listening",
-  "caption": "Save this for your next quote. Say the number, then stop talking. 💬",
+  "say": [
+   "Happy to help. What should I move down the list to make room?",
+   "Which of my current projects matters less this week?",
+   "If both stay, which deadline can shift?"
+  ],
+  "cta": "What do you say when your plate is already full?",
+  "hook": "Saying yes to everything is how you get the most work, not the most pay.",
+  "mood": "comfort",
+  "cast": "a Black woman in her 30s with short natural hair and gold hoops, remote project manager",
+  "setting": "at her kitchen-table desk on a video call, her manager on the laptop screen",
+  "caption": "Save this for the next time your plate is full. 💬",
   "tags": [
    "#careeradvice",
    "#worklife",
    "#salarynegotiation",
-   "#confidence"
-  ],
-  "scene_files": [
-   "posts/the-first-time-you-say-your-price-without-apologizing/01.jpg",
-   "posts/the-first-time-you-say-your-price-without-apologizing/02.jpg",
-   "posts/the-first-time-you-say-your-price-without-apologizing/03.jpg",
-   "posts/the-first-time-you-say-your-price-without-apologizing/04.jpg",
-   "posts/the-first-time-you-say-your-price-without-apologizing/05.jpg"
+   "#workload"
   ],
   "nepq": true,
-  "date": "2026-12-08",
+  "footer": "Save this for your next 1:1",
+  "date": "2026-12-10",
   "time": "12:15",
-  "footer": "Save this for your next quote",
-  "hook_before_nov28": "How to say your price without apologizing."
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/can-you-take-this-on-too/01.jpg",
+   "posts/can-you-take-this-on-too/02.jpg",
+   "posts/can-you-take-this-on-too/03.jpg",
+   "posts/can-you-take-this-on-too/04.jpg",
+   "posts/can-you-take-this-on-too/05.jpg",
+   "posts/can-you-take-this-on-too/06.jpg"
+  ]
+ },
+ {
+  "format": "swap",
+  "topic": "Pricing",
+  "title": "Stop saying these 3 things when a client asks for a discount",
+  "pairs": [
+   [
+    "I can probably knock a little off.",
+    "What would need to change for this price to work?"
+   ],
+   [
+    "Sorry, it's the best I can do.",
+    "This is the price for this scope. Should we look at a smaller scope?"
+   ],
+   [
+    "Let me see what I can do.",
+    "What's making the price feel high right now?"
+   ]
+  ],
+  "cta": "Do you discount when a client pushes back?",
+  "hook": "The discount you give in a panic comes out of your rent.",
+  "mood": "uplift",
+  "cast": "a white man in his 40s with a salt and pepper beard and a flannel shirt, freelance web designer",
+  "setting": "in his home office at night, reading a client email on a big monitor",
+  "caption": "Save this before your next client call. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next quote",
+  "date": "2026-12-10",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-a-client-asks-for-a-discount/01.jpg",
+   "posts/stop-saying-these-3-things-when-a-client-asks-for-a-discount/02.jpg",
+   "posts/stop-saying-these-3-things-when-a-client-asks-for-a-discount/03.jpg",
+   "posts/stop-saying-these-3-things-when-a-client-asks-for-a-discount/04.jpg",
+   "posts/stop-saying-these-3-things-when-a-client-asks-for-a-discount/05.jpg"
+  ]
+ },
+ {
+  "format": "translator",
+  "topic": "Raises",
+  "who": "your boss",
+  "says": "Let's revisit your raise in six months.",
+  "means": [
+   "I'm hoping you'll forget.",
+   "Nothing specific has to happen for me to say no again."
+  ],
+  "say": [
+   "I can do that. What exactly would you need to see by then?",
+   "Can we write down the number and the goals today?",
+   "Can we put the date on the calendar now?"
+  ],
+  "cta": "Have you ever been told 'six months' and then nothing happened?",
+  "hook": "'Six months' without a number and a date means never.",
+  "mood": "uplift",
+  "cast": "a Latina woman in her late 20s with long dark hair in a low bun, marketing coordinator",
+  "setting": "in a small meeting room across from her manager, a notebook open on the table",
+  "caption": "Save this for your next raise talk. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#raises"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next raise talk",
+  "date": "2026-12-11",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/let-s-revisit-your-raise-in-six-months/01.jpg",
+   "posts/let-s-revisit-your-raise-in-six-months/02.jpg",
+   "posts/let-s-revisit-your-raise-in-six-months/03.jpg",
+   "posts/let-s-revisit-your-raise-in-six-months/04.jpg",
+   "posts/let-s-revisit-your-raise-in-six-months/05.jpg",
+   "posts/let-s-revisit-your-raise-in-six-months/06.jpg"
+  ]
+ },
+ {
+  "format": "swap",
+  "topic": "Boundaries",
+  "title": "Stop saying these 3 things when you're overloaded",
+  "pairs": [
+   [
+    "I'll just stay late.",
+    "If I take this, what should come off my list?"
+   ],
+   [
+    "Sure, no problem.",
+    "I can do it Thursday. Does that work?"
+   ],
+   [
+    "Sorry, I'm so behind.",
+    "Here's what I'm working on. What matters most?"
+   ]
+  ],
+  "cta": "Which one do you say the most?",
+  "hook": "You said 'no problem' again. It was a problem.",
+  "mood": "comfort",
+  "cast": "an East Asian man in his 30s with glasses and a gray hoodie, remote software engineer",
+  "setting": "at a standing desk by a window, a wall of chat notifications on his monitor",
+  "caption": "Save this for your next busy week. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#boundaries"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next busy week",
+  "date": "2026-12-11",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-you-re-overloaded/01.jpg",
+   "posts/stop-saying-these-3-things-when-you-re-overloaded/02.jpg",
+   "posts/stop-saying-these-3-things-when-you-re-overloaded/03.jpg",
+   "posts/stop-saying-these-3-things-when-you-re-overloaded/04.jpg",
+   "posts/stop-saying-these-3-things-when-you-re-overloaded/05.jpg"
+  ]
+ },
+ {
+  "format": "feel",
+  "topic": "Invoices",
+  "title": "The invoice you're scared to send.",
+  "lines": [
+   "You did the work. The invoice is just the receipt.",
+   "Send it today. Waiting won't make it feel easier.",
+   "Write: \"Here's the invoice for this week. Payment is due Friday.\""
+  ],
+  "end": "Send this to someone sitting on an invoice tonight.",
+  "cta": "What's the hardest invoice you ever sent?",
+  "hook": "You did the work. Why does asking to get paid feel like begging?",
+  "mood": "comfort",
+  "cast": "a South Asian woman in her 30s with a long braid and a cardigan, freelance bookkeeper",
+  "setting": "on her couch at night with a laptop, the cursor over a Send button",
+  "caption": "Save this for the next invoice you're scared to send. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next invoice",
+  "date": "2026-12-11",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/the-invoice-you-re-scared-to-send/01.jpg",
+   "posts/the-invoice-you-re-scared-to-send/02.jpg",
+   "posts/the-invoice-you-re-scared-to-send/03.jpg",
+   "posts/the-invoice-you-re-scared-to-send/04.jpg",
+   "posts/the-invoice-you-re-scared-to-send/05.jpg"
+  ]
+ },
+ {
+  "format": "swap",
+  "topic": "Salary",
+  "title": "Stop saying these 3 things when they make you an offer",
+  "pairs": [
+   [
+    "That sounds great, I'll take it.",
+    "Thank you. Can I have until Friday to review it?"
+   ],
+   [
+    "Is there any flexibility at all?",
+    "What's the range for this role?"
+   ],
+   [
+    "I was hoping for a bit more.",
+    "Based on the role, I was expecting closer to X. How can we get there?"
+   ]
+  ],
+  "cta": "Did you negotiate your last offer?",
+  "hook": "The first number they give you is the one they hope you take.",
+  "mood": "uplift",
+  "cast": "a Black man in his 20s with a fade and a navy sweater, new graduate",
+  "setting": "on a video call in his apartment, a recruiter smiling on the laptop",
+  "caption": "Save this before your next offer call. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#jobsearch"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next offer",
+  "date": "2026-12-12",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Remote work",
+  "who": "your boss",
+  "says": "We need you to be more visible.",
+  "means": [
+   "I don't see your work, so I'm not sure it's happening.",
+   "I want updates before I have to ask."
+  ],
+  "say": [
+   "That makes sense. What would visible look like to you?",
+   "Would a short Friday update on what I shipped help?",
+   "Who else should see my work?"
+  ],
+  "cta": "Has a manager told you to be more visible?",
+  "hook": "Remote work hides good work. Here's how to make it seen.",
+  "mood": "playful",
+  "cast": "a white woman in her 40s with a gray-blond bob and a denim shirt, remote data analyst",
+  "setting": "in her home office on a 1:1 video call, charts on a second screen",
+  "caption": "Save this if you work from home. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#remotework"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next 1:1",
+  "date": "2026-12-12",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "translator",
+  "topic": "Scope creep",
+  "who": "your client",
+  "says": "Can you just add one more small thing?",
+  "means": [
+   "I don't know what this costs you.",
+   "I'm checking if extra work is free."
+  ],
+  "say": [
+   "Sure. Do you want it in this project or as a small add-on?",
+   "Here's what it adds in time and cost. Should I send a quote?",
+   "Is it more important than what we already planned?"
+  ],
+  "cta": "How do you handle 'just one more small thing'?",
+  "hook": "Every 'small thing' you add for free teaches them your work is free.",
+  "mood": "playful",
+  "cast": "a Middle Eastern woman in her 30s with a dark hijab and round glasses, freelance graphic designer",
+  "setting": "at a coworking desk with a tablet and stylus, a client message on her laptop",
+  "caption": "Save this for your next client message. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next client email",
+  "date": "2026-12-12",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "feel",
+  "topic": "Money mindset",
+  "title": "The quiet math you do before every purchase.",
+  "lines": [
+   "You check the total twice. Then put one thing back.",
+   "That's not being bad with money. That's carrying it alone.",
+   "Today, ask one person: \"What do you wish you knew about money at our age?\""
+  ],
+  "end": "Send this to someone who does the math in their head too.",
+  "cta": "What purchase do you always talk yourself out of?",
+  "hook": "You did the math in your head at the register again.",
+  "mood": "nostalgia",
+  "cast": "a Native American man in his 30s with a short ponytail and a work jacket, warehouse lead",
+  "setting": "in a grocery store checkout line holding a basket, looking at the screen",
+  "caption": "Save this if you do the math in your head too. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#moneymindset"
+  ],
+  "nepq": true,
+  "footer": "Save this and send it to a friend",
+  "date": "2026-12-13",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Meetings",
+  "who": "your boss",
+  "says": "This is just how we do things here.",
+  "means": [
+   "I don't want to defend it.",
+   "Changing it feels like more work for me."
+  ],
+  "say": [
+   "I get that. What's worked well about doing it this way?",
+   "What would it take to try another way for two weeks?",
+   "If it saves us an hour a week, would that be worth testing?"
+  ],
+  "cta": "What do you say when change gets shut down?",
+  "hook": "'That's how we've always done it' is not a reason. It's a habit.",
+  "mood": "playful",
+  "cast": "a Filipino man in his 40s with a neat mustache and a polo shirt, operations supervisor",
+  "setting": "in a team meeting room pointing at a whiteboard, his manager with crossed arms",
+  "caption": "Save this for your next team meeting. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#leadership"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next meeting",
+  "date": "2026-12-13",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "swap",
+  "topic": "Pricing",
+  "title": "Stop saying these 3 things when you send your rates",
+  "pairs": [
+   [
+    "My rate is usually around...",
+    "My rate for this project is X."
+   ],
+   [
+    "But I'm flexible if that's too much.",
+    "This includes A, B and C."
+   ],
+   [
+    "Let me know if that works?",
+    "What questions do you have about the scope?"
+   ]
+  ],
+  "cta": "Do you soften your rates?",
+  "hook": "'Usually around' tells them the real number is lower.",
+  "mood": "uplift",
+  "cast": "an Afro-Latina woman in her 30s with curly hair in a puff, freelance copywriter",
+  "setting": "at a cafe table with a laptop, typing an email with a confident face",
+  "caption": "Save this before you send your rates. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this before you quote",
+  "date": "2026-12-13",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Salary",
+  "who": "the recruiter",
+  "says": "This is the top of the range.",
+  "means": [
+   "I want you to stop asking.",
+   "There might be room, but not in salary."
+  ],
+  "say": [
+   "I understand. Besides base pay, what else is flexible?",
+   "Is there a signing bonus or an earlier review?",
+   "If the range is set, can we look at title or extra days off?"
+  ],
+  "cta": "Have you heard 'top of the range' before?",
+  "hook": "'Top of the range' is rarely the end of the conversation.",
+  "mood": "uplift",
+  "cast": "a South Asian man in his 30s with a trimmed beard and a white tee, remote product designer",
+  "setting": "on a phone call pacing in his living room, a laptop open with the offer",
+  "caption": "Save this before your next offer call. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#jobsearch"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next offer",
+  "date": "2026-12-14",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "feel",
+  "topic": "Saying no",
+  "title": "Saying no to your boss doesn't make you difficult.",
+  "lines": [
+   "\"No\" with a plan is not a no. It's a choice.",
+   "Try: \"I can't take this this week. I can start Monday.\"",
+   "People who protect their time get trusted with more of it."
+  ],
+  "end": "Send this to someone who says yes too fast.",
+  "cta": "When did you last say no at work?",
+  "hook": "You said yes again. Then stayed up until midnight finishing it.",
+  "mood": "comfort",
+  "cast": "a white man in his 20s with red hair and freckles, remote customer support lead",
+  "setting": "at his desk late at night, a mug and a dim lamp, a long to-do list",
+  "caption": "Save this for the next time you need to say no. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#boundaries"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next busy week",
+  "date": "2026-12-14",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Sales",
+  "who": "the client",
+  "says": "Your price is higher than we expected.",
+  "means": [
+   "I can't see the value yet.",
+   "I'm comparing you to something cheaper."
+  ],
+  "say": [
+   "That's fair. Higher compared to what?",
+   "What were you hoping this would solve for you?",
+   "If it does that, is the price still the main question?"
+  ],
+  "cta": "How do you answer 'higher than we expected'?",
+  "hook": "Never lower your price before you ask one question.",
+  "mood": "playful",
+  "cast": "an East Asian woman in her 40s with a sleek bob and a camel blazer, small agency owner",
+  "setting": "on a client video call in her studio, a proposal open on screen",
+  "caption": "Save this for your next sales call. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#sales"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next sales call",
+  "date": "2026-12-14",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "translator",
+  "topic": "Promotion",
+  "who": "your boss",
+  "says": "You're doing great, but there's no promotion path right now.",
+  "means": [
+   "I like your work and I don't want to lose it.",
+   "I haven't fought for you yet."
+  ],
+  "say": [
+   "Thank you. What would a path look like if we built one?",
+   "What would I need to show for you to make the case?",
+   "Can we check on it again in our next review, with a date?"
+  ],
+  "cta": "Have you been told there's no path up?",
+  "hook": "'You're doing great' with no plan is how good people get stuck.",
+  "mood": "uplift",
+  "cast": "a Black woman in her 40s with locs in a wrap and a mustard sweater, senior accountant",
+  "setting": "in her manager's office sitting across the desk, calm and focused",
+  "caption": "Save this for your next review. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#careergrowth"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next review",
+  "date": "2026-12-15",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "swap",
+  "topic": "1:1s",
+  "title": "Stop saying these 3 things in a 1:1",
+  "pairs": [
+   [
+    "Nothing much, all good.",
+    "Here's what I finished and what I need from you."
+   ],
+   [
+    "Whatever you think is best.",
+    "I'd suggest X. What do you think?"
+   ],
+   [
+    "Sorry to bother you with this.",
+    "I'd like your input on one thing."
+   ]
+  ],
+  "cta": "What do you usually talk about in your 1:1?",
+  "hook": "Your 1:1 is the only meeting that's about you. Use it.",
+  "mood": "uplift",
+  "cast": "a Latino man in his 30s with wavy hair and a green quarter-zip, remote account manager",
+  "setting": "on a 1:1 video call at his home desk, a short list on a sticky note",
+  "caption": "Save this before your next 1:1. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#careergrowth"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next 1:1",
+  "date": "2026-12-15",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Late invoices",
+  "who": "your client",
+  "says": "Can we pay at the end of the project?",
+  "means": [
+   "Cash is tight for us right now.",
+   "I'm testing if you'll carry the risk."
+  ],
+  "say": [
+   "I understand. Could we split it, half now and half at the end?",
+   "What makes paying upfront hard right now?",
+   "If we break it into milestones, would that work for you?"
+  ],
+  "cta": "Do you ask for a deposit?",
+  "hook": "Working for months without a deposit is a loan you never agreed to.",
+  "mood": "comfort",
+  "cast": "a white woman in her 30s with a messy blond bun and a striped shirt, freelance photographer",
+  "setting": "at her home desk editing photos, a client email open beside them",
+  "caption": "Save this before your next contract. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next contract",
+  "date": "2026-12-15",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "swap",
+  "topic": "Promotion",
+  "title": "Stop saying these 3 things when you ask for a promotion",
+  "pairs": [
+   [
+    "I've been here a long time.",
+    "Here's the work I already do at the next level."
+   ],
+   [
+    "I think I'm ready.",
+    "I'd like to be considered for X. What's the next step?"
+   ],
+   [
+    "Whenever you think it's the right time.",
+    "Can we agree on a timeline today?"
+   ]
+  ],
+  "cta": "Are you going for a promotion this year?",
+  "hook": "Time served is not a reason. Impact is.",
+  "mood": "uplift",
+  "cast": "a Middle Eastern man in his 40s with a shaved head and a charcoal blazer, team lead",
+  "setting": "walking into a glass meeting room with a folder, his director waiting",
+  "caption": "Save this before your next review. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#careergrowth"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next review",
+  "date": "2026-12-16",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
+ },
+ {
+  "format": "translator",
+  "topic": "Workload",
+  "who": "your boss",
+  "says": "We're asking everyone to do more with less.",
+  "means": [
+   "The work is staying, the help is not.",
+   "I hope nobody pushes back."
+  ],
+  "say": [
+   "I want to help. Which projects should pause so we can focus?",
+   "What does success look like with fewer people?",
+   "If we drop one thing, which one hurts least?"
+  ],
+  "cta": "Have you heard 'more with less' this year?",
+  "hook": "'More with less' usually means more work for the same pay.",
+  "mood": "comfort",
+  "cast": "a Black man in his 50s with a gray beard and reading glasses, remote operations manager",
+  "setting": "on a team video call in his home office, a long spreadsheet open",
+  "caption": "Save this for your next team meeting. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#workload"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next meeting",
+  "date": "2026-12-16",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6
+ },
+ {
+  "format": "feel",
+  "topic": "Reassurance",
+  "title": "You finished the client work. You still feel behind.",
+  "lines": [
+   "Behind compared to who? You shipped today.",
+   "Write down three things you finished. Read them out loud.",
+   "Tomorrow, start with the one that pays the most."
+  ],
+  "end": "Send this to someone who always feels behind.",
+  "cta": "What did you finish today?",
+  "hook": "You worked all day and still feel behind.",
+  "mood": "comfort",
+  "cast": "an East Asian woman in her 20s with a long ponytail and an oversized sweater, freelance video editor",
+  "setting": "at her desk late at night closing a laptop, a warm lamp on",
+  "caption": "Save this for the nights you feel behind. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this and read it tonight",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5
  }
 ]
