@@ -318,7 +318,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-they-make-you-an-offer/01.jpg",
+   "posts/stop-saying-these-3-things-when-they-make-you-an-offer/02.jpg",
+   "posts/stop-saying-these-3-things-when-they-make-you-an-offer/03.jpg",
+   "posts/stop-saying-these-3-things-when-they-make-you-an-offer/04.jpg",
+   "posts/stop-saying-these-3-things-when-they-make-you-an-offer/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -358,7 +365,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/we-need-you-to-be-more-visible/01.jpg",
+   "posts/we-need-you-to-be-more-visible/02.jpg",
+   "posts/we-need-you-to-be-more-visible/03.jpg",
+   "posts/we-need-you-to-be-more-visible/04.jpg",
+   "posts/we-need-you-to-be-more-visible/05.jpg",
+   "posts/we-need-you-to-be-more-visible/06.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -398,7 +413,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/can-you-just-add-one-more-small-thing/01.jpg",
+   "posts/can-you-just-add-one-more-small-thing/02.jpg",
+   "posts/can-you-just-add-one-more-small-thing/03.jpg",
+   "posts/can-you-just-add-one-more-small-thing/04.jpg",
+   "posts/can-you-just-add-one-more-small-thing/05.jpg",
+   "posts/can-you-just-add-one-more-small-thing/06.jpg"
+  ]
  },
  {
   "format": "feel",
@@ -433,7 +456,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/the-quiet-math-you-do-before-every-purchase/01.jpg",
+   "posts/the-quiet-math-you-do-before-every-purchase/02.jpg",
+   "posts/the-quiet-math-you-do-before-every-purchase/03.jpg",
+   "posts/the-quiet-math-you-do-before-every-purchase/04.jpg",
+   "posts/the-quiet-math-you-do-before-every-purchase/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -473,7 +503,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/this-is-just-how-we-do-things-here/01.jpg",
+   "posts/this-is-just-how-we-do-things-here/02.jpg",
+   "posts/this-is-just-how-we-do-things-here/03.jpg",
+   "posts/this-is-just-how-we-do-things-here/04.jpg",
+   "posts/this-is-just-how-we-do-things-here/05.jpg",
+   "posts/this-is-just-how-we-do-things-here/06.jpg"
+  ]
  },
  {
   "format": "swap",
@@ -516,7 +554,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-you-send-your-rates/01.jpg",
+   "posts/stop-saying-these-3-things-when-you-send-your-rates/02.jpg",
+   "posts/stop-saying-these-3-things-when-you-send-your-rates/03.jpg",
+   "posts/stop-saying-these-3-things-when-you-send-your-rates/04.jpg",
+   "posts/stop-saying-these-3-things-when-you-send-your-rates/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -556,7 +601,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/this-is-the-top-of-the-range/01.jpg",
+   "posts/this-is-the-top-of-the-range/02.jpg",
+   "posts/this-is-the-top-of-the-range/03.jpg",
+   "posts/this-is-the-top-of-the-range/04.jpg",
+   "posts/this-is-the-top-of-the-range/05.jpg",
+   "posts/this-is-the-top-of-the-range/06.jpg"
+  ]
  },
  {
   "format": "feel",
@@ -591,7 +644,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/saying-no-to-your-boss-doesn-t-make-you-difficult/01.jpg",
+   "posts/saying-no-to-your-boss-doesn-t-make-you-difficult/02.jpg",
+   "posts/saying-no-to-your-boss-doesn-t-make-you-difficult/03.jpg",
+   "posts/saying-no-to-your-boss-doesn-t-make-you-difficult/04.jpg",
+   "posts/saying-no-to-your-boss-doesn-t-make-you-difficult/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -631,7 +691,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/your-price-is-higher-than-we-expected/01.jpg",
+   "posts/your-price-is-higher-than-we-expected/02.jpg",
+   "posts/your-price-is-higher-than-we-expected/03.jpg",
+   "posts/your-price-is-higher-than-we-expected/04.jpg",
+   "posts/your-price-is-higher-than-we-expected/05.jpg",
+   "posts/your-price-is-higher-than-we-expected/06.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -671,7 +739,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/01.jpg",
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/02.jpg",
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/03.jpg",
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/04.jpg",
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/05.jpg",
+   "posts/you-re-doing-great-but-there-s-no-promotion-path-right-now/06.jpg"
+  ]
  },
  {
   "format": "swap",
@@ -714,7 +790,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-in-a-1-1/01.jpg",
+   "posts/stop-saying-these-3-things-in-a-1-1/02.jpg",
+   "posts/stop-saying-these-3-things-in-a-1-1/03.jpg",
+   "posts/stop-saying-these-3-things-in-a-1-1/04.jpg",
+   "posts/stop-saying-these-3-things-in-a-1-1/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -754,7 +837,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/can-we-pay-at-the-end-of-the-project/01.jpg",
+   "posts/can-we-pay-at-the-end-of-the-project/02.jpg",
+   "posts/can-we-pay-at-the-end-of-the-project/03.jpg",
+   "posts/can-we-pay-at-the-end-of-the-project/04.jpg",
+   "posts/can-we-pay-at-the-end-of-the-project/05.jpg",
+   "posts/can-we-pay-at-the-end-of-the-project/06.jpg"
+  ]
  },
  {
   "format": "swap",
@@ -797,7 +888,14 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-promotion/01.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-promotion/02.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-promotion/03.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-promotion/04.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-promotion/05.jpg"
+  ]
  },
  {
   "format": "translator",
@@ -837,7 +935,15 @@
    4,
    5
   ],
-  "_nfull": 6
+  "_nfull": 6,
+  "scene_files": [
+   "posts/we-re-asking-everyone-to-do-more-with-less/01.jpg",
+   "posts/we-re-asking-everyone-to-do-more-with-less/02.jpg",
+   "posts/we-re-asking-everyone-to-do-more-with-less/03.jpg",
+   "posts/we-re-asking-everyone-to-do-more-with-less/04.jpg",
+   "posts/we-re-asking-everyone-to-do-more-with-less/05.jpg",
+   "posts/we-re-asking-everyone-to-do-more-with-less/06.jpg"
+  ]
  },
  {
   "format": "feel",
@@ -872,6 +978,13 @@
    3,
    4
   ],
-  "_nfull": 5
+  "_nfull": 5,
+  "scene_files": [
+   "posts/you-finished-the-client-work-you-still-feel-behind/01.jpg",
+   "posts/you-finished-the-client-work-you-still-feel-behind/02.jpg",
+   "posts/you-finished-the-client-work-you-still-feel-behind/03.jpg",
+   "posts/you-finished-the-client-work-you-still-feel-behind/04.jpg",
+   "posts/you-finished-the-client-work-you-still-feel-behind/05.jpg"
+  ]
  }
 ]
