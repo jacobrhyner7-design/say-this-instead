@@ -944,47 +944,5 @@
    "posts/we-re-asking-everyone-to-do-more-with-less/05.jpg",
    "posts/we-re-asking-everyone-to-do-more-with-less/06.jpg"
   ]
- },
- {
-  "format": "feel",
-  "topic": "Reassurance",
-  "title": "You finished the client work. You still feel behind.",
-  "lines": [
-   "Behind compared to who? You shipped today.",
-   "Write down three things you finished. Read them out loud.",
-   "Tomorrow, start with the one that pays the most."
-  ],
-  "end": "Send this to someone who always feels behind.",
-  "cta": "What did you finish today?",
-  "hook": "You worked all day and still feel behind.",
-  "mood": "comfort",
-  "cast": "an East Asian woman in her 20s with a long ponytail and an oversized sweater, freelance video editor",
-  "setting": "at her desk late at night closing a laptop, a warm lamp on",
-  "caption": "Save this for the nights you feel behind. 💬",
-  "tags": [
-   "#careeradvice",
-   "#worklife",
-   "#salarynegotiation",
-   "#freelancing"
-  ],
-  "nepq": true,
-  "footer": "Save this and read it tonight",
-  "date": "2026-12-16",
-  "time": "20:00",
-  "_src": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "_nfull": 5,
-  "scene_files": [
-   "posts/you-finished-the-client-work-you-still-feel-behind/01.jpg",
-   "posts/you-finished-the-client-work-you-still-feel-behind/02.jpg",
-   "posts/you-finished-the-client-work-you-still-feel-behind/03.jpg",
-   "posts/you-finished-the-client-work-you-still-feel-behind/04.jpg",
-   "posts/you-finished-the-client-work-you-still-feel-behind/05.jpg"
-  ]
  }
 ]
