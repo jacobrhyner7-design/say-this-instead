@@ -1,0 +1,39 @@
+name: Send a TikTok carousel draft now (data/carousel_now.json)
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["data/carousel_now.json"]
+
+permissions:
+  contents: write
+
+concurrency: sti-daily
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy edge-tts opencv-python-headless
+      - name: Carousel draft
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
+          BLOTATO_TIKTOK_ACCOUNT_ID: ${{ secrets.BLOTATO_TIKTOK_ACCOUNT_ID }}
+        run: python engine/carousel_now.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "sti-bot"
+          git config user.email "sti-bot@users.noreply.github.com"
+          git add -f data
+          git diff --cached --quiet || git commit -m "Carousel draft result"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done
