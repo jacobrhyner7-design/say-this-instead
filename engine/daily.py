@@ -258,10 +258,21 @@ def main():
         caption = build_caption(p, seed, promo_cfg["caption_add"] if promo else "")
         has_pics = bool(p.get("scene_files")) and all(
             os.path.exists(os.path.join(ROOT, "engine", "scenes", f)) for f in p.get("scene_files", []))
-        if slot in cfg.get("carousel_slots", []) and not has_pics:
-            # Dec 9: a carousel with no pictures of its own (a post Claude wrote on the day) crashed the run;
-            # post it as a normal video instead so the slot never goes empty
-            print(slot, "carousel slot has no pictures: posting a video instead")
+        if not has_pics:
+            # Dec 9: a post with no pictures of its own must never fall back to the old toddler card video
+            # (that template is from Toddler Translator). Borrow a full picture set from an earlier post instead.
+            import hashlib, picture_briefs
+            need = len(picture_briefs.scenes_for(p))
+            base = os.path.join(ROOT, "engine", "scenes", "posts")
+            sets = sorted(d for d in os.listdir(base) if len([f for f in os.listdir(os.path.join(base, d)) if f.endswith(".jpg")]) >= need)
+            if sets:
+                pick = sets[int(hashlib.md5(f"{day}{slot}".encode()).hexdigest(), 16) % len(sets)]
+                fs = sorted(f for f in os.listdir(os.path.join(base, pick)) if f.endswith(".jpg"))[:need]
+                p["scene_files"] = [f"posts/{pick}/{f}" for f in fs]
+                has_pics = True
+                print(slot, "post had no pictures: borrowing the set from", pick)
+            else:
+                raise SystemExit(f"{slot}: no pictures for this post and none to borrow; not posting the old template")
         if slot in cfg.get("carousel_slots", []) and has_pics:  # one post a day is a swipeable carousel instead of a video
             post_carousel(cfg, p, day, slot, seed, caption, tz, dry, rows)
             history.append(hook_of(p))
