@@ -666,5 +666,392 @@
    "posts/we-re-asking-everyone-to-do-more-with-less/05.jpg",
    "posts/we-re-asking-everyone-to-do-more-with-less/06.jpg"
   ]
+ },
+ {
+  "format": "translator",
+  "topic": "Free samples",
+  "who": "your client",
+  "says": "Before we sign, could you do a quick sample for free?",
+  "means": [
+   "I want to see the work before I pay for it.",
+   "I'm checking how easily you give it away."
+  ],
+  "say": [
+   "I understand wanting to feel sure. What would you possibly need to see to feel confident?",
+   "Would a short paid trial make sense, so you can judge real work?",
+   "If the sample went well, what would happen next on your side?"
+  ],
+  "cta": "Have you ever done a 'quick sample' for free?",
+  "hook": "A free sample is a full project with no invoice.",
+  "mood": "playful",
+  "cast": "a South Asian woman in her 50s with a silver streak in her dark hair and a teal cardigan, freelance web developer",
+  "setting": "at her kitchen table with a laptop showing a client email, a mug of chai beside her",
+  "caption": "Save this for the next 'quick free sample' request. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next client email",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/01.jpg",
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/02.jpg",
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/03.jpg",
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/04.jpg",
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/05.jpg",
+   "posts/before-we-sign-could-you-do-a-quick-sample-for-free/06.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007502044_ade9d46c.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007507997_472a0366.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007505638_25f28ebd.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007505944_ad894c7e.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007509198_02bb1744.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007506894_5b18ddcb.png"
+  ]
+ },
+ {
+  "format": "swap",
+  "topic": "Cost of living raise",
+  "title": "Stop saying these 3 things when your raise doesn't cover rising costs",
+  "pairs": [
+   [
+    "Thanks, any raise is a good raise.",
+    "Thank you. Can I ask how this number was decided?"
+   ],
+   [
+    "I know money is tight for everyone.",
+    "Prices went up about X% this year. How might my pay keep up with that?"
+   ],
+   [
+    "I'll just pick up a side gig.",
+    "What would I need to show to possibly reach the next pay level this year?"
+   ]
+  ],
+  "cta": "Did your last raise beat rising prices?",
+  "hook": "A small raise in an expensive year is quietly a pay cut.",
+  "mood": "uplift",
+  "cast": "a white man in his 60s with a white mustache and a flannel shirt, remote insurance claims adjuster",
+  "setting": "in his den on a video call with his manager, a pay letter printed on the desk",
+  "caption": "Save this before your next pay review. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#raises"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next pay review",
+  "date": "2026-12-17",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-your-raise-doesn-t-cover-ris/01.jpg",
+   "posts/stop-saying-these-3-things-when-your-raise-doesn-t-cover-ris/02.jpg",
+   "posts/stop-saying-these-3-things-when-your-raise-doesn-t-cover-ris/03.jpg",
+   "posts/stop-saying-these-3-things-when-your-raise-doesn-t-cover-ris/04.jpg",
+   "posts/stop-saying-these-3-things-when-your-raise-doesn-t-cover-ris/05.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007508641_9ca053d8.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007509655_e1eb4a32.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007511021_5b5d060f.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007511378_e75953c0.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007511624_adeeef11.png"
+  ]
+ },
+ {
+  "format": "translator",
+  "topic": "Return to office",
+  "who": "your boss",
+  "says": "We need everyone back in the office three days a week.",
+  "means": [
+   "Leadership decided, and I'm passing it on.",
+   "I hope nobody asks what it costs you."
+  ],
+  "say": [
+   "I want to make this work. What problem is the office meant to solve?",
+   "My commute adds about ten hours a week. How might we account for that?",
+   "If my results stay the same remotely, what would possibly change your mind?"
+  ],
+  "cta": "Has your company asked you to come back in?",
+  "hook": "A return to office memo is the start of a conversation, not the end.",
+  "mood": "comfort",
+  "cast": "a Latina woman in her 20s with long dark braids and a lilac hoodie, remote software engineer",
+  "setting": "at her home desk with two monitors, reading a company-wide message on a video call",
+  "caption": "Save this before the next office memo. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#remotework"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next 1:1",
+  "date": "2026-12-17",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/01.jpg",
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/02.jpg",
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/03.jpg",
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/04.jpg",
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/05.jpg",
+   "posts/we-need-everyone-back-in-the-office-three-days-a-week/06.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007511735_9c840a36.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007513125_108ffa39.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007513254_4bb0ee8c.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007515054_dafe27a4.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007518588_c44a6d40.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007550836_64e086c0.png"
+  ]
+ },
+ {
+  "format": "feel",
+  "topic": "Ghosted proposals",
+  "title": "The proposal they never answered.",
+  "lines": [
+   "You sent it Tuesday. You've checked your inbox eleven times since.",
+   "Silence isn't a no. Most of the time, they just got busy.",
+   "Send one calm line: \"Is this still a priority for you, or has something possibly changed?\""
+  ],
+  "end": "Send this to a freelancer waiting on a reply.",
+  "cta": "How long do you wait before you follow up?",
+  "hook": "You refreshed your inbox again, waiting on one reply.",
+  "mood": "nostalgia",
+  "cast": "an East Asian man in his 30s with short spiky hair and a gray hoodie, freelance brand strategist",
+  "setting": "on his couch at night with a laptop on his knees, the inbox open",
+  "caption": "Save this for the next proposal that goes quiet. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this and send it to a friend",
+  "date": "2026-12-17",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/the-proposal-they-never-answered/01.jpg",
+   "posts/the-proposal-they-never-answered/02.jpg",
+   "posts/the-proposal-they-never-answered/03.jpg",
+   "posts/the-proposal-they-never-answered/04.jpg",
+   "posts/the-proposal-they-never-answered/05.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007552126_2d887f02.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007554190_4d332811.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007557243_e23dda41.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007557648_20de31a8.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007556282_530ee2a2.png"
+  ]
+ },
+ {
+  "format": "translator",
+  "topic": "Counteroffers",
+  "who": "your boss",
+  "says": "We can't match that other offer.",
+  "means": [
+   "We haven't decided what you're worth to us yet.",
+   "I'm hoping you'll stay anyway."
+  ],
+  "say": [
+   "That's fair. If the base can't move, what possibly could?",
+   "What would the next year realistically look like for me here?",
+   "If I stayed, what would you need to see to revisit my pay in 90 days?"
+  ],
+  "cta": "Have you ever used an outside offer to get a raise?",
+  "hook": "An outside offer is information, not a threat.",
+  "mood": "uplift",
+  "cast": "a Black woman in her 30s with short natural hair and gold hoop earrings, remote marketing manager",
+  "setting": "on a video call in her bright home office, a printed job offer beside her keyboard",
+  "caption": "Save this for when you have an offer in hand. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#raises"
+  ],
+  "nepq": true,
+  "footer": "Save this before your next raise talk",
+  "date": "2026-12-18",
+  "time": "07:30",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/we-can-t-match-that-other-offer/01.jpg",
+   "posts/we-can-t-match-that-other-offer/02.jpg",
+   "posts/we-can-t-match-that-other-offer/03.jpg",
+   "posts/we-can-t-match-that-other-offer/04.jpg",
+   "posts/we-can-t-match-that-other-offer/05.jpg",
+   "posts/we-can-t-match-that-other-offer/06.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007559665_dd2a07c6.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007559296_f810e9c7.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007558810_01a72133.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007561486_7359d640.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007563823_72933db0.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007563175_04bb9118.png"
+  ]
+ },
+ {
+  "format": "swap",
+  "topic": "Home office costs",
+  "title": "Stop saying these 3 things when you ask for a home office budget",
+  "pairs": [
+   [
+    "Sorry, I know budgets are tight right now.",
+    "Could we look at what a better setup might do for my output?"
+   ],
+   [
+    "It's fine, I'll just buy it myself.",
+    "Is there a remote equipment budget I might not know about?"
+   ],
+   [
+    "My chair is okay, I guess.",
+    "What would you need from me to approve a proper chair and monitor?"
+   ]
+  ],
+  "cta": "Have you paid for your own work setup?",
+  "hook": "You've been paying for your company's office out of your own pocket.",
+  "mood": "playful",
+  "cast": "a Pacific Islander man in his 40s with a curly top knot and a rust sweater, remote IT support specialist",
+  "setting": "in a cramped spare-room office at a small desk with an old wobbly chair and one laptop",
+  "caption": "Save this before you buy another thing for work yourself. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#remotework"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next 1:1",
+  "date": "2026-12-18",
+  "time": "12:15",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "_nfull": 5,
+  "scene_files": [
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-home-office-bu/01.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-home-office-bu/02.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-home-office-bu/03.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-home-office-bu/04.jpg",
+   "posts/stop-saying-these-3-things-when-you-ask-for-a-home-office-bu/05.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007564396_6d983a0c.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007566117_6a6ebfb5.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007565558_7c9ee0b0.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007567036_64dd3af0.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007585693_5cd1883e.png"
+  ]
+ },
+ {
+  "format": "translator",
+  "topic": "Retainers",
+  "who": "your client",
+  "says": "We'd love to keep you on retainer, but at a lower rate.",
+  "means": [
+   "We want certainty, and we hope you'll pay for it.",
+   "We think steady matters more to you than fair."
+  ],
+  "say": [
+   "I'm open to that. What would a longer commitment possibly look like on your side?",
+   "If the rate comes down, which part of the work should we trim?",
+   "Would a six-month term paid monthly in advance work for you?"
+  ],
+  "cta": "Would you take a lower rate for steady work?",
+  "hook": "A retainer discount should buy you something back.",
+  "mood": "comfort",
+  "cast": "a white woman in her 50s with short silver hair and a coral scarf, independent bookkeeper",
+  "setting": "in her sunny home office with ledgers and a laptop, on a video call with a client",
+  "caption": "Save this for your next retainer talk. 💬",
+  "tags": [
+   "#careeradvice",
+   "#worklife",
+   "#salarynegotiation",
+   "#freelancing"
+  ],
+  "nepq": true,
+  "footer": "Save this for your next client call",
+  "date": "2026-12-18",
+  "time": "20:00",
+  "_src": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_nfull": 6,
+  "scene_files": [
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/01.jpg",
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/02.jpg",
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/03.jpg",
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/04.jpg",
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/05.jpg",
+   "posts/we-d-love-to-keep-you-on-retainer-but-at-a-lower-rate/06.jpg"
+  ],
+  "scene_urls": [
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007596769_f1597dba.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007597853_22e0b842.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007598732_035efaa5.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007600398_f58c294e.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007601574_30f82de2.png",
+   "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/ZuyUji1s4dvRjg6btn61/gpt-image-2-6-flare-1_1797007603745_46bf34f0.png"
+  ]
  }
 ]
