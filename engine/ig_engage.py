@@ -112,7 +112,7 @@ def claude(texts):
         "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
         "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=120) as r:
-        text = json.load(r)["content"][0]["text"]
+        text = next(c["text"] for c in json.load(r)["content"] if c.get("type") == "text")  # skip thinking blocks (Dec 11)
     reps = json.loads(re.search(r"\{.*\}", text, re.S).group(0))["replies"]
     fix = lambda s: re.sub(r"\s*[—–]\s*", ", ", s).strip()
     return {int(x["n"]): fix(x["reply"]) for x in reps}
