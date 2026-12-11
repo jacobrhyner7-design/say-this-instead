@@ -60,4 +60,4 @@ jobs:
           git config user.email "sti-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Daily log $(date -u +%F)"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done  # never lose the log to another commit (Dec 11)
