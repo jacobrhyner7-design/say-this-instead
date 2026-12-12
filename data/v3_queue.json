@@ -1,5 +1,80 @@
 [
  {
+  "date": "2026-12-12",
+  "time": "19:00",
+  "kind": "carousel",
+  "template": "script",
+  "series": "MONEY TALKS",
+  "formula": 2,
+  "style": "A",
+  "keyword": "WHO SET THE GIFT BUDGET?",
+  "subtitle": "When the family gift swap gets expensive",
+  "speaker": "YOUR SISTER",
+  "quote": "Let's go big on gifts for everyone this year!",
+  "context": "The group chat is all in. Your budget is not.",
+  "dont": "Sure, sounds fun! Count me in.",
+  "say": "I love the idea. I'm keeping gifts simple this year. Can we do a name draw instead?",
+  "push_them": "It won't feel the same.",
+  "push_you": "It'll feel better for me. One great gift beats a stack I can't afford.",
+  "why": "You keep the tradition and set your limit in the same breath. Offering a swap makes it a plan, not a no.",
+  "save_moment": "holiday gift talk",
+  "send_to": "the sibling who always overspends at Christmas",
+  "lead": "The most expensive part of the holidays is often one sentence in the family group chat.",
+  "story": [
+   "The family chat lights up.",
+   "Everyone agrees to big gifts.",
+   "You do the math and go quiet."
+  ],
+  "tags": [
+   "#moneytalks",
+   "#holidaybudget",
+   "#familyandmoney",
+   "#personalfinance"
+  ],
+  "scene": "the family group chat agreeing to expensive holiday gifts. A person sits on the arm of a couch at night in a living room lit by a Christmas tree, looking down at their phone, a tall stack of wrapped presents and a few unopened bills on the coffee table in front of them",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: the family group chat agreeing to expensive holiday gifts. A person sits on the arm of a couch at night in a living room lit by a Christmas tree, looking down at their phone, a tall stack of wrapped presents and a few unopened bills on the coffee table in front of them. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible; other people in the scene can face the camera (faces may show). Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
+  "cover_file": "v3/c15.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "ONE SENTENCE",
+  "formula": 3,
+  "style": "B",
+  "story_title": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID NEXT SAVED HER SUNDAY.",
+  "highlight": [
+   "NEED YOU THIS WEEKEND.'",
+   "SAVED HER SUNDAY."
+  ],
+  "speaker": "HER MANAGER",
+  "quote": "We need you this weekend. Can you jump on Sunday?",
+  "context": "A scene a lot of people know. She had plans for the first time in weeks.",
+  "dont": "Of course, no problem. What do you need?",
+  "say": "I'm not available Sunday. I can take the first two hours Monday morning. What's most urgent?",
+  "push_them": "It really can't wait.",
+  "push_you": "Understood. What's the one piece that can't wait? I'll send it tonight, and the rest Monday.",
+  "why": "She stays helpful without giving up the weekend. A clear offer beats a quiet yes.",
+  "save_moment": "weekend work ask",
+  "send_to": "a friend whose boss texts on weekends",
+  "lead": "A weekend text from your boss feels like an order. Most of the time it's a question.",
+  "story": [
+   "Saturday night, her phone buzzes.",
+   "Her manager wants her on Sunday.",
+   "One calm reply got the work done and kept the day off."
+  ],
+  "tags": [
+   "#worklifebalance",
+   "#boundariesatwork",
+   "#careeradvice",
+   "#managingup"
+  ],
+  "scene": "a manager texting on the weekend. A woman sits at her kitchen table in the dim early morning under a warm pendant lamp, coffee in hand and a packed weekend bag by the door, looking at her phone that has just lit up, a closed laptop beside her",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a manager texting on the weekend. A woman sits at her kitchen table in the dim early morning under a warm pendant lamp, coffee in hand and a packed weekend bag by the door, looking at her phone that has just lit up, a closed laptop beside her. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible; other people in the scene can face the camera (faces may show). Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
+  "cover_file": "v3/c16.jpg"
+ },
+ {
   "date": "2026-12-14",
   "time": "19:00",
   "kind": "carousel",

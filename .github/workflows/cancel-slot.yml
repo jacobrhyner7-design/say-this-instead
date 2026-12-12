@@ -1,0 +1,31 @@
+name: Cancel a scheduled slot (data/cancel.json)
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["data/cancel.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cancel
+        env:
+          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
+        run: python engine/cancel_slot.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "sti-bot"
+          git config user.email "sti-bot@users.noreply.github.com"
+          git add -f data/cancel-result.json
+          git diff --cached --quiet || git commit -m "Cancel result"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done

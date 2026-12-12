@@ -12,6 +12,35 @@ SC = ("Cinematic film still, vertical {ar}. The picture must clearly show this e
 
 
 P = [
+ dict(date="2026-12-12", time="19:00", kind="carousel", template="script", series="MONEY TALKS", formula=2,
+      style="A", keyword="WHO SET THE GIFT BUDGET?", subtitle="When the family gift swap gets expensive",
+      speaker="YOUR SISTER", quote="Let's go big on gifts for everyone this year!",
+      context="The group chat is all in. Your budget is not.",
+      dont="Sure, sounds fun! Count me in.",
+      say="I love the idea. I'm keeping gifts simple this year. Can we do a name draw instead?",
+      push_them="It won't feel the same.",
+      push_you="It'll feel better for me. One great gift beats a stack I can't afford.",
+      why="You keep the tradition and set your limit in the same breath. Offering a swap makes it a plan, not a no.",
+      save_moment="holiday gift talk", send_to="the sibling who always overspends at Christmas",
+      lead="The most expensive part of the holidays is often one sentence in the family group chat.",
+      story=["The family chat lights up.", "Everyone agrees to big gifts.", "You do the math and go quiet."],
+      tags=["#moneytalks", "#holidaybudget", "#familyandmoney", "#personalfinance"],
+      scene="the family group chat agreeing to expensive holiday gifts. A person sits on the arm of a couch at night in a living room lit by a Christmas tree, looking down at their phone, a tall stack of wrapped presents and a few unopened bills on the coffee table in front of them"),
+ dict(date="2026-12-13", time="07:30", kind="carousel", template="script", series="ONE SENTENCE", formula=3,
+      style="B", story_title="HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID NEXT SAVED HER SUNDAY.",
+      highlight=["NEED YOU THIS WEEKEND.'", "SAVED HER SUNDAY."],
+      speaker="HER MANAGER", quote="We need you this weekend. Can you jump on Sunday?",
+      context="A scene a lot of people know. She had plans for the first time in weeks.",
+      dont="Of course, no problem. What do you need?",
+      say="I'm not available Sunday. I can take the first two hours Monday morning. What's most urgent?",
+      push_them="It really can't wait.",
+      push_you="Understood. What's the one piece that can't wait? I'll send it tonight, and the rest Monday.",
+      why="She stays helpful without giving up the weekend. A clear offer beats a quiet yes.",
+      save_moment="weekend work ask", send_to="a friend whose boss texts on weekends",
+      lead="A weekend text from your boss feels like an order. Most of the time it's a question.",
+      story=["Saturday night, her phone buzzes.", "Her manager wants her on Sunday.", "One calm reply got the work done and kept the day off."],
+      tags=["#worklifebalance", "#boundariesatwork", "#careeradvice", "#managingup"],
+      scene="a manager texting on the weekend. A woman sits at her kitchen table in the dim early morning under a warm pendant lamp, coffee in hand and a packed weekend bag by the door, looking at her phone that has just lit up, a closed laptop beside her"),
  dict(date="2026-12-14", time="19:00", kind="carousel", template="script", series="THE RAISE ROOM", formula=1,
       style="A", keyword="ASKING OR TELLING?", subtitle="How you open the raise talk decides it",
       speaker="YOUR MANAGER", quote="So, what did you want to talk about?",
@@ -186,9 +215,15 @@ def fill_reels(posts):
 
 if __name__ == "__main__":
     out = fill_reels(P)
-    for i, p in enumerate(out, 1):
+    extra = {"2026-12-12": 15, "2026-12-13": 16}   # added Dec 12 when Jacob started the new look that night
+    n = 0
+    for p in out:
         ar = "9:16" if p["kind"] == "reel" else "4:5"
         p["cover_prompt"] = SC.format(ar=ar, scene=p["scene"])
-        p["cover_file"] = f"v3/c{i:02d}.jpg"
+        if p["date"] in extra:
+            p["cover_file"] = f"v3/c{extra[p['date']]:02d}.jpg"
+        else:
+            n += 1
+            p["cover_file"] = f"v3/c{n:02d}.jpg"
     json.dump(out, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
     print(len(out))
