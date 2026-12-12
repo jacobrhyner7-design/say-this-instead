@@ -354,7 +354,7 @@ def slides(p, H, picture):
     out = [cover(p, H, picture)]
     if p.get("template") == "replyall":
         me = "You (draft)"
-        them = p.get("card_from") if p.get("card") == "chat" else p["speaker"].title().replace("Your ", "")
+        them = p.get("card_them") or (p.get("card_from") if p.get("card") == "chat" else p["speaker"].title().replace("Your ", ""))
         first = [(them, p["incoming"], "in")] if p.get("incoming") else []
         c = paper(H, LABELS["moment"], 2, n); out.append(stack(c, [("speaker", p["speaker"]), ("quote", p["quote"]), ("context", p["context"])]))
         c = paper(H, LABELS["dont"], 3, n); out.append(card(c, p, first + [(me, p["dont"], "bad")]))

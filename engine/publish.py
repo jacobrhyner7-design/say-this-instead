@@ -159,3 +159,34 @@ def schedule(video_path, caption, when_utc_iso, cfg, promo=False, media_url=None
 
 def status(submission_id):
     return _call("GET", f"/posts/{submission_id}")
+
+
+def youtube_account_id(cfg):
+    """The Say This Instead YouTube channel in Blotato (by config id, else by name). None if not connected yet."""
+    yt = cfg.get("youtube", {})
+    if yt.get("account_id"):
+        return str(yt["account_id"])
+    res = _call("GET", "/users/me/accounts?platform=youtube")
+    items = res.get("items", res) if isinstance(res, dict) else res
+    for a in items or []:
+        blob = json.dumps(a).lower().replace(".", "").replace(" ", "")
+        if "saythisinstead" in blob:
+            return str(a["id"])
+    return None
+
+
+def schedule_youtube(media_url, description, title, when_utc_iso, cfg):
+    """A reel as a YouTube Short (1080x1920, under 60 s). Title is the cover hook."""
+    acct = youtube_account_id(cfg)
+    if not acct:
+        raise SystemExit("YouTube channel 'Say This Instead' is not connected in Blotato yet")
+    t = title.strip()
+    if "#shorts" not in t.lower() and len(t) <= 90:
+        t = t + " #shorts"
+    body = {"post": {"accountId": acct,
+                     "content": {"text": description[:4900], "mediaUrls": [media_url], "platform": "youtube"},
+                     "target": {"targetType": "youtube", "title": t[:100], "privacyStatus": "public",
+                                "shouldNotifySubscribers": True, "isMadeForKids": False,
+                                "containsSyntheticMedia": True}},
+            "scheduledTime": when_utc_iso}
+    return _call("POST", "/posts", body)["postSubmissionId"]

@@ -36,7 +36,8 @@
   "draft_slots": [],
   "draft_note": "The morning slot is a carousel posted by hand: TikTok gets the slides as a draft in the inbox, and the Instagram slides plus both captions come to the ntfy app at post time. Facebook posts the carousel automatically.",
   "handle": "saythis.instead",
-  "draft_notify_topic": "jacob-drafts-4bb84b79e177"
+  "draft_notify_topic": "jacob-drafts-4bb84b79e177",
+  "auto_post": true
  },
  "promo": {
   "enabled": false,
@@ -122,6 +123,11 @@
   }
  },
  "launch_date": "2026-11-24",
- "v2_start": "2026-12-14",
- "v2_note": "From Dec 14 (Jacob, Dec 12): 1 post a day from data/v2_queue.json via engine/daily_v2.py. Captions SAVE and SEND only, no keywords. TikTok gets drafts plus a phone reminder; Instagram native; Facebook copies it. Slot test: alternate 19:00 and 07:30 for 2 weeks, compare saves + sends per reach."
+ "v3_start": "2026-12-14",
+ "v3_note": "Brand spec v1 (Jacob, Dec 12): 1 post a day from data/v3_queue.json via engine/daily_v3.py, IG + FB Page native + TikTok auto post + YouTube Shorts for reels. Slot test 19:00 vs 07:30 for 2 weeks.",
+ "youtube": {
+  "enabled": true,
+  "account_id": "",
+  "note": "Say This Instead channel: found in Blotato by name once Jacob connects it. Until then reels skip YouTube and the log says so."
+ }
 }

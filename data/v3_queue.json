@@ -161,6 +161,7 @@
   "card_from": "You",
   "card_to": "Sam (client)",
   "card_subject": "Invoice #104",
+  "card_them": "Sam",
   "incoming": null,
   "dont": "Hi! Just checking in to see if you had a chance to look at the invoice? No worries if not!",
   "say": "Hi Sam, invoice #104 was due on the 1st. Can you confirm the payment date by Friday?",

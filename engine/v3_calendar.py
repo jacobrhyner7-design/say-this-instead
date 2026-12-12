@@ -57,7 +57,7 @@ P = [
       style="A", keyword="STOP SAYING 'JUST CHECKING IN.'", subtitle="Say this instead",
       speaker="YOUR INBOX", quote="Invoice #104: 14 days overdue.",
       context="Your client hasn't paid. You open a new email.",
-      card="email", card_from="You", card_to="Sam (client)", card_subject="Invoice #104",
+      card="email", card_from="You", card_to="Sam (client)", card_subject="Invoice #104", card_them="Sam",
       incoming=None,
       dont="Hi! Just checking in to see if you had a chance to look at the invoice? No worries if not!",
       say="Hi Sam, invoice #104 was due on the 1st. Can you confirm the payment date by Friday?",

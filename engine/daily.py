@@ -14,7 +14,8 @@ DATA, OUT = os.path.join(ROOT, "data"), os.path.join(ROOT, "out")
 LOG = os.path.join(DATA, "log.csv")
 MUSIC = os.path.join(ROOT, "engine", "music")
 FIELDS = ["date", "time_ct", "format", "topic", "hook", "caption", "file", "submission_id", "status", "url", "source",
-          "ig_submission_id", "ig_status", "ig_url", "ig_trial", "fb_submission_id", "fb_status", "fb_url"]
+          "ig_submission_id", "ig_status", "ig_url", "ig_trial", "fb_submission_id", "fb_status", "fb_url",
+          "yt_submission_id", "yt_status", "yt_url"]
 
 
 def load(name, default):
@@ -43,7 +44,7 @@ def refresh_statuses(rows):
     from publish import status
     for r in rows:
         for sid, st, url in (("submission_id", "status", "url"), ("ig_submission_id", "ig_status", "ig_url"),
-                             ("fb_submission_id", "fb_status", "fb_url")):
+                             ("fb_submission_id", "fb_status", "fb_url"), ("yt_submission_id", "yt_status", "yt_url")):
             cur = r.get(st) or ""
             if r.get(sid) and cur != "published" and not cur.startswith("failed"):
                 try:
@@ -198,10 +199,10 @@ def main():
     if not dry:
         refresh_statuses(rows)
 
-    if cfg.get("v2_start") and day >= cfg["v2_start"]:
-        # Dec 14 on: one post a day from data/v2_queue.json (engine/daily_v2.py); the old 3-a-day queue is retired
-        import daily_v2
-        daily_v2.run(cfg, day, tz, dry, rows)
+    if cfg.get("v3_start") and day >= cfg["v3_start"]:
+        # Dec 14 on: brand spec v1, one post a day from data/v3_queue.json (engine/daily_v3.py)
+        import daily_v3
+        daily_v3.run(cfg, day, tz, dry, rows)
         if not dry:
             write_log(rows)
         return
