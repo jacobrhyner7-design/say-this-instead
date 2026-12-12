@@ -31,8 +31,8 @@
    "#careeradvice",
    "#payraise"
   ],
-  "scene": "A person seen from behind sitting across a desk from their manager in a glass office at dusk, city lights outside",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A person seen from behind sitting across a desk from their manager in a glass office at dusk, city lights outside. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a raise conversation. An employee sits across a desk from their manager in a glass office at dusk, holding one sheet of paper with a short list on it, sitting upright and ready to make a case, while the manager leans back and listens",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a raise conversation. An employee sits across a desk from their manager in a glass office at dusk, holding one sheet of paper with a short list on it, sitting upright and ready to make a case, while the manager leans back and listens. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c01.jpg"
  },
  {
@@ -67,8 +67,8 @@
    "#communicationskills",
    "#confidenceatwork"
   ],
-  "scene": "A conference room seen through a glass door, a person's back and shoulder in the foreground pausing at the door, a meeting already underway inside, people out of focus",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A conference room seen through a glass door, a person's back and shoulder in the foreground pausing at the door, a meeting already underway inside, people out of focus. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "someone arriving late to a meeting and apologizing. A person stands in the doorway of a meeting room with a coat over one arm and one hand raised in an apologetic gesture, while the colleagues seated at the long table have all turned to look at them; a wall clock is visible",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: someone arriving late to a meeting and apologizing. A person stands in the doorway of a meeting room with a coat over one arm and one hand raised in an apologetic gesture, while the colleagues seated at the long table have all turned to look at them; a wall clock is visible. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c02.jpg"
  },
  {
@@ -80,7 +80,7 @@
   "style": "A",
   "keyword": "WHAT THEY HEAR",
   "subtitle": "when you ask 'any chance of a raise?'",
-  "scene": "Hands resting on a closed notebook on a desk in a dim glass office at dusk, a manager's silhouette out of focus across the desk",
+  "scene": "asking timidly for a raise. An employee sits small and hunched across a desk from their manager in a glass office at dusk, shoulders raised, while the manager sits with arms crossed",
   "series": "THE RAISE ROOM",
   "speaker": "YOUR MANAGER",
   "quote": "So, what did you want to talk about?",
@@ -105,7 +105,7 @@
    "#payraise"
   ],
   "template": "reel",
-  "cover_prompt": "Cinematic film still, vertical 9:16. Hands resting on a closed notebook on a desk in a dim glass office at dusk, a manager's silhouette out of focus across the desk. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: asking timidly for a raise. An employee sits small and hunched across a desk from their manager in a glass office at dusk, shoulders raised, while the manager sits with arms crossed. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c03.jpg"
  },
  {
@@ -140,8 +140,8 @@
    "#budgeting",
    "#moneytips"
   ],
-  "scene": "A restaurant table after dinner seen from above at an angle, a receipt tray in the middle, several hands and glasses around it, no faces, warm candle light",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A restaurant table after dinner seen from above at an angle, a receipt tray in the middle, several hands and glasses around it, no faces, warm candle light. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "splitting a restaurant bill evenly when you ordered the least. At a dinner table at night, the main person has only a small salad and a glass of water in front of them, while the friends around the table have steaks, big plates and cocktails, and a bill folder sits in the middle of the table",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: splitting a restaurant bill evenly when you ordered the least. At a dinner table at night, the main person has only a small salad and a glass of water in front of them, while the friends around the table have steaks, big plates and cocktails, and a bill folder sits in the middle of the table. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c04.jpg"
  },
  {
@@ -182,8 +182,8 @@
    "#getpaid",
    "#freelancetips"
   ],
-  "scene": "A laptop glowing in a dark home office at night, hands hovering over the keyboard, a mug beside it, the screen turned away from camera",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A laptop glowing in a dark home office at night, hands hovering over the keyboard, a mug beside it, the screen turned away from camera. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a freelancer chasing an overdue invoice. A freelancer sits at a home desk at night facing a laptop with an email open (screen blurred), a printed invoice on the desk with a red circle stamp on it, a calendar on the wall",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a freelancer chasing an overdue invoice. A freelancer sits at a home desk at night facing a laptop with an email open (screen blurred), a printed invoice on the desk with a red circle stamp on it, a calendar on the wall. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c05.jpg"
  },
  {
@@ -195,7 +195,7 @@
   "style": "A",
   "keyword": "WHAT THE ROOM HEARS",
   "subtitle": "when you open with three sorries",
-  "scene": "A person seen from behind standing in the doorway of a meeting room, a long table and blurred colleagues ahead, warm lamps",
+  "scene": "someone arriving late to a meeting while everyone stares. A person stands in a meeting room doorway, half stepping in, while everyone at the table has turned toward them",
   "series": "WORDS THAT COST YOU",
   "speaker": "YOUR TEAM",
   "quote": "Oh good, you made it. We just started.",
@@ -220,7 +220,7 @@
    "#confidenceatwork"
   ],
   "template": "reel",
-  "cover_prompt": "Cinematic film still, vertical 9:16. A person seen from behind standing in the doorway of a meeting room, a long table and blurred colleagues ahead, warm lamps. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: someone arriving late to a meeting while everyone stares. A person stands in a meeting room doorway, half stepping in, while everyone at the table has turned toward them. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c06.jpg"
  },
  {
@@ -258,8 +258,8 @@
    "#salarynegotiation",
    "#careergrowth"
   ],
-  "scene": "A man seen from behind sitting in an empty glass office at dusk, shoulders tense, a manager's hand resting on a closed folder across the desk",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A man seen from behind sitting in an empty glass office at dusk, shoulders tense, a manager's hand resting on a closed folder across the desk. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a manager telling an employee the budget is frozen. A man sits across a desk from his manager in a glass office at dusk while the manager closes a folder and slides it aside; snow is falling over the city outside the window",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a manager telling an employee the budget is frozen. A man sits across a desk from his manager in a glass office at dusk while the manager closes a folder and slides it aside; snow is falling over the city outside the window. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c07.jpg"
  },
  {
@@ -294,8 +294,8 @@
    "#jobsearch",
    "#careeradvice"
   ],
-  "scene": "A person seen from behind standing at a dark apartment window at night holding a phone to their ear, city lights blurred outside",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A person seen from behind standing at a dark apartment window at night holding a phone to their ear, city lights blurred outside. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a recruiter calling with a job offer. A person stands at a dark apartment window at night with a phone to their ear, pausing before they answer, an open envelope with an offer letter on the table beside them",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a recruiter calling with a job offer. A person stands at a dark apartment window at night with a phone to their ear, pausing before they answer, an open envelope with an offer letter on the table beside them. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c08.jpg"
  },
  {
@@ -330,8 +330,8 @@
    "#careeradvice",
    "#communicationskills"
   ],
-  "scene": "Two coffee cups across a table in a dim office break area at dusk, one person's hand on a laptop, the other person out of frame",
-  "cover_prompt": "Cinematic film still, vertical 4:5. Two coffee cups across a table in a dim office break area at dusk, one person's hand on a laptop, the other person out of frame. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a coworker apologizing for a missed handoff. A person sits at their desk in an office in the afternoon looking up at a coworker who stands beside the desk with a hand on their chest in an apologetic gesture, an unfinished presentation on the monitor",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a coworker apologizing for a missed handoff. A person sits at their desk in an office in the afternoon looking up at a coworker who stands beside the desk with a hand on their chest in an apologetic gesture, an unfinished presentation on the monitor. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c09.jpg"
  },
  {
@@ -343,7 +343,7 @@
   "style": "A",
   "keyword": "WHO SPEAKS FIRST?",
   "subtitle": "The moment the offer lands",
-  "scene": "Hands holding a phone face down on a kitchen counter at night under a pendant lamp, the rest of the room dark",
+  "scene": "the moment a job offer lands on a phone call. A person stands at a kitchen counter at night with a phone to their ear, other hand flat on the counter, taking a breath before replying",
   "series": "THE RAISE ROOM",
   "speaker": "THE RECRUITER",
   "quote": "We'd love to offer you the role! How does that sound?",
@@ -368,7 +368,7 @@
    "#careeradvice"
   ],
   "template": "reel",
-  "cover_prompt": "Cinematic film still, vertical 9:16. Hands holding a phone face down on a kitchen counter at night under a pendant lamp, the rest of the room dark. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: the moment a job offer lands on a phone call. A person stands at a kitchen counter at night with a phone to their ear, other hand flat on the counter, taking a breath before replying. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c10.jpg"
  },
  {
@@ -403,8 +403,8 @@
    "#boundaries",
    "#personalfinance"
   ],
-  "scene": "A kitchen table with bills and an envelope under a warm pendant lamp at night, a person's hands holding a phone with a blurred notification",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A kitchen table with bills and an envelope under a warm pendant lamp at night, a person's hands holding a phone with a blurred notification. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a family member asking to borrow money by text. A person sits on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a framed family photo on the side table",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a family member asking to borrow money by text. A person sits on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a framed family photo on the side table. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c11.jpg"
  },
  {
@@ -442,8 +442,8 @@
    "#worklifebalance",
    "#managingup"
   ],
-  "scene": "Hands holding a phone in a dark home office lit only by a desk lamp and a laptop glow, the phone screen blurred, papers stacked beside the laptop",
-  "cover_prompt": "Cinematic film still, vertical 4:5. Hands holding a phone in a dark home office lit only by a desk lamp and a laptop glow, the phone screen blurred, papers stacked beside the laptop. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a boss piling one more project on a full plate. An employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message, while the boss is visible through a glass office wall in the background",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a boss piling one more project on a full plate. An employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message, while the boss is visible through a glass office wall in the background. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c12.jpg"
  },
  {
@@ -455,7 +455,7 @@
   "style": "A",
   "keyword": "THE NO-WORRIES TRAP",
   "subtitle": "How being nice turns into staying late",
-  "scene": "An empty open-plan office at night seen from behind a single desk chair, one desk lamp on, a laptop glowing",
+  "scene": "being too nice at work and staying late. A person sits alone at their desk in an empty dark open-plan office at night, coat still on the chair, every other desk dark, a wall clock showing late",
   "series": "WORDS THAT COST YOU",
   "speaker": "YOUR COWORKER",
   "quote": "So sorry, I totally forgot to send you the deck.",
@@ -480,7 +480,7 @@
    "#communicationskills"
   ],
   "template": "reel",
-  "cover_prompt": "Cinematic film still, vertical 9:16. An empty open-plan office at night seen from behind a single desk chair, one desk lamp on, a laptop glowing. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: being too nice at work and staying late. A person sits alone at their desk in an empty dark open-plan office at night, coat still on the chair, every other desk dark, a wall clock showing late. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c13.jpg"
  },
  {
@@ -518,8 +518,8 @@
    "#smallbusiness",
    "#freelancetips"
   ],
-  "scene": "A woman's hands on a laptop at a cafe table at dusk, seen over her shoulder, the laptop screen blurred, a coffee cup beside it, warm window light",
-  "cover_prompt": "Cinematic film still, vertical 4:5. A woman's hands on a laptop at a cafe table at dusk, seen over her shoulder, the laptop screen blurred, a coffee cup beside it, warm window light. No visible faces: shot from behind, over the shoulder, hands only, or face out of frame or out of focus. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Leave the bottom 45% darker and uncluttered for title text. No text, no letters, no logos, no watermarks, no phone UI text.",
+  "scene": "a client asking a freelancer to lower her price. A woman freelancer sits upright across a cafe table from a client at dusk; the client slides a printed proposal back across the table with a pen on it",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a client asking a freelancer to lower her price. A woman freelancer sits upright across a cafe table from a client at dusk; the client slides a printed proposal back across the table with a pen on it. Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3/c14.jpg"
  }
 ]
