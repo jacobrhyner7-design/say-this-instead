@@ -3,8 +3,8 @@ import json, sys
 
 SC = ("Cinematic film still, vertical {ar}. The picture must clearly show this exact situation: {scene}. "
       "Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind "
-      "or over the shoulder, head and shoulders clearly visible, their face turned away or lost in deep shadow; any "
-      "other person is out of focus or turned away. Never just hands, never an empty room. Warm amber practical "
+      "or over the shoulder, head and shoulders clearly visible; other people in the scene can face the camera "
+      "(faces may show). Never just hands, never an empty room. Warm amber practical "
       "lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted "
       "desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the "
       "upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, "
