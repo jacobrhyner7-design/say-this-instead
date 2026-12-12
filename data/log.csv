@@ -1,4 +1,4 @@
-date,time_ct,format,topic,hook,caption,file,submission_id,status,url,source,ig_submission_id,ig_status,ig_url,ig_trial,fb_submission_id,fb_status,fb_url
+date,time_ct,format,topic,hook,caption,file,submission_id,status,url,source,ig_submission_id,ig_status,ig_url,ig_trial,fb_submission_id,fb_status,fb_url,yt_submission_id,yt_status,yt_url
 2026-11-24,20:00,carousel,Confidence,You froze in that meeting today.,"Leave a 🙌 if you needed this today…
 Send this to someone who needs these words this week 💬
 
@@ -13,7 +13,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #confidence",2026-11-24_2000_carousel,207d4493-3fe5-4d57-b0cb-34957c773703,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,55f9383c-4bdf-4b0d-a19d-8355a49dfa9d,published,https://facebook.com/1472066402653754_122100490101559520
+#careeradvice #worklife #salarynegotiation #confidence",2026-11-24_2000_carousel,207d4493-3fe5-4d57-b0cb-34957c773703,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,55f9383c-4bdf-4b0d-a19d-8355a49dfa9d,published,https://facebook.com/1472066402653754_122100490101559520,,,
 2026-11-25,20:00,carousel,Raises,We don't have budget for raises this year.,"Ever been told this? 👇
 Share this with a coworker who needs it 🙌
 
@@ -28,7 +28,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #raises",2026-11-25_2000_carousel,7b4ba02d-5087-414e-923b-e1e2fb83ae9d,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,fbeae4f1-4cc7-4607-8af1-13706392b106,published,https://facebook.com/1472066402653754_122101426515559520
+#careeradvice #worklife #salarynegotiation #raises",2026-11-25_2000_carousel,7b4ba02d-5087-414e-923b-e1e2fb83ae9d,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,fbeae4f1-4cc7-4607-8af1-13706392b106,published,https://facebook.com/1472066402653754_122101426515559520,,,
 2026-11-26,20:00,carousel,Raises,Stop saying these 3 things when you ask for a raise,"Which one do you catch yourself saying? 👇
 Send this to the friend who undercharges 💬
 
@@ -43,7 +43,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #raises",2026-11-26_2000_carousel,8af1399a-4548-46c5-9c3d-fc26db479bfe,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,a11695dd-16b6-4e34-bb56-57a1c3fe08dc,published,https://facebook.com/1472066402653754_122102180745559520
+#careeradvice #worklife #salarynegotiation #raises",2026-11-26_2000_carousel,8af1399a-4548-46c5-9c3d-fc26db479bfe,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,a11695dd-16b6-4e34-bb56-57a1c3fe08dc,published,https://facebook.com/1472066402653754_122102180745559520,,,
 2026-11-27,20:00,carousel,Pricing,Can you do it cheaper?,"Leave a 🙋 if you've heard this at work…
 Share this with someone who's job hunting right now 🙌
 
@@ -58,7 +58,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #pricing",2026-11-27_2000_carousel,670cb527-8533-4c80-b688-7d985161b533,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,6510889c-e414-4399-b796-7673e7fd7131,in-progress,
+#careeradvice #worklife #salarynegotiation #pricing",2026-11-27_2000_carousel,670cb527-8533-4c80-b688-7d985161b533,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,6510889c-e414-4399-b796-7673e7fd7131,in-progress,,,,
 2026-11-28,20:00,carousel,Pricing,You undercharged again.,"Leave a 💬 if you feel this too…
 Send this to someone who needs these words this week 💬
 
@@ -73,7 +73,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #pricing",2026-11-28_2000_carousel,04583b68-89f6-45b5-8e5e-9e0efa7a7da1,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,5a38ce86-d6d2-4782-9446-0695bfb18e97,published,https://facebook.com/1472066402653754_122103829887559520
+#careeradvice #worklife #salarynegotiation #pricing",2026-11-28_2000_carousel,04583b68-89f6-45b5-8e5e-9e0efa7a7da1,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,5a38ce86-d6d2-4782-9446-0695bfb18e97,published,https://facebook.com/1472066402653754_122103829887559520,,,
 2026-11-29,20:00,carousel,Salary,What are your salary expectations?,"Leave a 💬 if this happened to you…
 Share this with a coworker who needs it 🙌
 
@@ -88,8 +88,8 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #salary",2026-11-29_2000_carousel,230f8a11-7f58-420e-a720-fdd04242a4da,failed: Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publ,,queue,,sent to phone,,,7a859d1d-f428-4ad1-b2a5-2ea0f73198f8,published,https://facebook.com/1472066402653754_122104698669559520
-2026-11-29,22:28 (resend),carousel,Salary,What are your salary expectations?,,resend_carousel,bb13e986-02f9-4994-a704-69f96315a3f9,published,https://www.tiktok.com/@saythis.instead,manual,,,,,,,
+#careeradvice #worklife #salarynegotiation #salary",2026-11-29_2000_carousel,230f8a11-7f58-420e-a720-fdd04242a4da,failed: Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publ,,queue,,sent to phone,,,7a859d1d-f428-4ad1-b2a5-2ea0f73198f8,published,https://facebook.com/1472066402653754_122104698669559520,,,
+2026-11-29,22:28 (resend),carousel,Salary,What are your salary expectations?,,resend_carousel,bb13e986-02f9-4994-a704-69f96315a3f9,published,https://www.tiktok.com/@saythis.instead,manual,,,,,,,,,,
 2026-11-30,20:00,carousel,Messages,Stop saying these 3 things in work messages,"Which one do you catch yourself saying? 👇
 Send this to the friend who undercharges 💬
 
@@ -104,7 +104,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #emails",2026-11-30_2000_carousel,a3881758-c396-4911-8f61-16c48f45808f,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,7cc1ead1-4816-466f-972b-b9070de35605,published,https://facebook.com/1472066402653754_122105452527559520
+#careeradvice #worklife #salarynegotiation #emails",2026-11-30_2000_carousel,a3881758-c396-4911-8f61-16c48f45808f,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,7cc1ead1-4816-466f-972b-b9070de35605,published,https://facebook.com/1472066402653754_122105452527559520,,,
 2026-12-01,12:15,carousel,Boundaries,"Hey, can you hop on real quick and help with this?","Leave a 💬 if this happened to you…
 Share this with a coworker who needs it 🙌
 
@@ -119,7 +119,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #boundaries",2026-12-01_1215_carousel,6b774f27-7d0e-4fea-8283-ab4155066b53,published,https://www.tiktok.com/@saythis.instead,queue,1d0bda72-b85f-49fd-96e9-17577e58c9a3,published,https://www.instagram.com/reel/Dgamea8J2vC/,,7d50b1f8-7b1d-4238-b4c2-22e241cfd05d,published,https://facebook.com/1472066402653754_122106014109559520
+#careeradvice #worklife #salarynegotiation #boundaries",2026-12-01_1215_carousel,6b774f27-7d0e-4fea-8283-ab4155066b53,published,https://www.tiktok.com/@saythis.instead,queue,1d0bda72-b85f-49fd-96e9-17577e58c9a3,published,https://www.instagram.com/reel/Dgamea8J2vC/,,7d50b1f8-7b1d-4238-b4c2-22e241cfd05d,published,https://facebook.com/1472066402653754_122106014109559520,,,
 2026-12-01,20:00,carousel,Money talk,Nobody tells you how lonely asking for money feels.,"Leave a 🙌 if you needed this today…
 Send this to the friend who undercharges 💬
 
@@ -134,7 +134,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #moneytalk",2026-12-01_2000_carousel,6ae91a27-4950-4aa8-b4b4-55d8744e8a51,published,https://www.tiktok.com/@saythis.instead,queue,2f346232-fa36-4a1d-af1c-77060e4b7209,published,https://www.instagram.com/reel/Dgbbq4es9X6/,,52bc985a-50c7-4842-9a2b-91bcf89190c7,published,https://facebook.com/1472066402653754_122106280791559520
+#careeradvice #worklife #salarynegotiation #moneytalk",2026-12-01_2000_carousel,6ae91a27-4950-4aa8-b4b4-55d8744e8a51,published,https://www.tiktok.com/@saythis.instead,queue,2f346232-fa36-4a1d-af1c-77060e4b7209,published,https://www.instagram.com/reel/Dgbbq4es9X6/,,52bc985a-50c7-4842-9a2b-91bcf89190c7,published,https://facebook.com/1472066402653754_122106280791559520,,,
 2026-12-02,12:15,carousel,Sales,I need to think about it.,"Leave a 🙋 if you've heard this at work…
 Send this to the friend who undercharges 💬
 
@@ -149,7 +149,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #sales",2026-12-02_1215_carousel,d7de7f7b-608a-4d16-b4ea-8e521a409c12,published,https://www.tiktok.com/@saythis.instead,queue,6f81089c-4cda-472c-83a8-f5de91ee10f1,published,https://www.instagram.com/reel/DgdLMNRyf_c/,,2c7a0eea-4ef1-4e91-810d-77eb273b2f7a,published,https://facebook.com/1472066402653754_122106971061559520
+#careeradvice #worklife #salarynegotiation #sales",2026-12-02_1215_carousel,d7de7f7b-608a-4d16-b4ea-8e521a409c12,published,https://www.tiktok.com/@saythis.instead,queue,6f81089c-4cda-472c-83a8-f5de91ee10f1,published,https://www.instagram.com/reel/DgdLMNRyf_c/,,2c7a0eea-4ef1-4e91-810d-77eb273b2f7a,published,https://facebook.com/1472066402653754_122106971061559520,,,
 2026-12-02,20:00,carousel,Negotiating,Stop saying these 3 things when you negotiate a price,"Leave a 🙌 if you're working on this too…
 Share this with someone who's job hunting right now 🙌
 
@@ -164,7 +164,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #negotiating",2026-12-02_2000_carousel,eaee7789-2ddc-44e9-9278-b88cdab20ba7,published,https://www.tiktok.com/@saythis.instead,queue,73c554f0-df34-4b0e-8374-bac0efc1a03a,published,https://www.instagram.com/reel/DgeAh1qh7Hm/,,a425c33c-db28-4c58-9d3f-6d3fd015bc8f,published,https://facebook.com/1472066402653754_122107263897559520
+#careeradvice #worklife #salarynegotiation #negotiating",2026-12-02_2000_carousel,eaee7789-2ddc-44e9-9278-b88cdab20ba7,published,https://www.tiktok.com/@saythis.instead,queue,73c554f0-df34-4b0e-8374-bac0efc1a03a,published,https://www.instagram.com/reel/DgeAh1qh7Hm/,,a425c33c-db28-4c58-9d3f-6d3fd015bc8f,published,https://facebook.com/1472066402653754_122107263897559520,,,
 2026-12-03,12:15,carousel,Overtime,Can you hop back online tonight?,"Ever been told this? 👇
 Share this with someone who's job hunting right now 🙌
 
@@ -179,7 +179,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #overtime",2026-12-03_1215_carousel,248dbb56-b5b8-45e0-b25a-822d08db0be2,published,https://www.tiktok.com/@saythis.instead,queue,e73c1373-c54e-4bc8-abdd-ed33f74dd994,published,https://www.instagram.com/reel/Dgfv_F1PZQm/,,70007d57-e7cd-4a10-a82a-1761f03407fc,published,https://facebook.com/1472066402653754_122108008503559520
+#careeradvice #worklife #salarynegotiation #overtime",2026-12-03_1215_carousel,248dbb56-b5b8-45e0-b25a-822d08db0be2,published,https://www.tiktok.com/@saythis.instead,queue,e73c1373-c54e-4bc8-abdd-ed33f74dd994,published,https://www.instagram.com/reel/Dgfv_F1PZQm/,,70007d57-e7cd-4a10-a82a-1761f03407fc,published,https://facebook.com/1472066402653754_122108008503559520,,,
 2026-12-03,20:00,carousel,Hard days,"If you cried in your car before work today, read this.","Leave a 🙌 if this is you…
 Send this to someone who needs these words this week 💬
 
@@ -194,7 +194,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #harddays",2026-12-03_2000_carousel,eaee66da-36ac-48c2-a1eb-9520b1d9e5e7,published,https://www.tiktok.com/@saythis.instead,queue,a50524c8-4d85-435c-b71d-f8804ce81c5a,published,https://www.instagram.com/reel/DgglOApBfdb/,,2e350719-ab6e-4732-a1cc-9501432a92b6,published,https://facebook.com/1472066402653754_122108233653559520
+#careeradvice #worklife #salarynegotiation #harddays",2026-12-03_2000_carousel,eaee66da-36ac-48c2-a1eb-9520b1d9e5e7,published,https://www.tiktok.com/@saythis.instead,queue,a50524c8-4d85-435c-b71d-f8804ce81c5a,published,https://www.instagram.com/reel/DgglOApBfdb/,,2e350719-ab6e-4732-a1cc-9501432a92b6,published,https://facebook.com/1472066402653754_122108233653559520,,,
 2026-12-04,12:15,carousel,Invoices,"Sorry, payment will be a little late.","Leave a 💬 if this happened to you…
 Send this to someone who needs these words this week 💬
 
@@ -209,7 +209,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #invoices",2026-12-04_1215_carousel,b405daf1-8793-47eb-92c7-cbedfd245240,failed: Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publ,,queue,1a24afbb-860b-4ae8-982d-818ced91e9e6,published,https://www.instagram.com/reel/DgiUyAfuHfC/,,34656d01-d7e7-4242-b28c-438faefbbffa,published,https://facebook.com/1472066402653754_122108623533559520
+#careeradvice #worklife #salarynegotiation #invoices",2026-12-04_1215_carousel,b405daf1-8793-47eb-92c7-cbedfd245240,failed: Tiktok post failed to publish: TikTok encountered a connection error while downloading the photo. Ensure the URL is publ,,queue,1a24afbb-860b-4ae8-982d-818ced91e9e6,published,https://www.instagram.com/reel/DgiUyAfuHfC/,,34656d01-d7e7-4242-b28c-438faefbbffa,published,https://facebook.com/1472066402653754_122108623533559520,,,
 2026-12-04,20:00,carousel,Saying no,Stop saying these 3 things when you say no,"Leave a 🙌 if you're working on this too…
 Share this with a coworker who needs it 🙌
 
@@ -224,7 +224,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #sayingno",2026-12-04_2000_carousel,58963f23-7149-4722-9e50-d0fb2392f7d8,published,https://www.tiktok.com/@saythis.instead,queue,7a1c9124-e257-4892-8297-340099e33195,published,https://www.instagram.com/reel/DgjKAgARKW9/,,819f4982-7c9e-4678-8b9f-aa28f8a98202,published,https://facebook.com/1472066402653754_122108815107559520
+#careeradvice #worklife #salarynegotiation #sayingno",2026-12-04_2000_carousel,58963f23-7149-4722-9e50-d0fb2392f7d8,published,https://www.tiktok.com/@saythis.instead,queue,7a1c9124-e257-4892-8297-340099e33195,published,https://www.instagram.com/reel/DgjKAgARKW9/,,819f4982-7c9e-4678-8b9f-aa28f8a98202,published,https://facebook.com/1472066402653754_122108815107559520,,,
 2026-12-05,12:15,carousel,Interviews,Do you have any questions for us?,"Leave a 🙋 if you've heard this at work…
 Share this with a coworker who needs it 🙌
 
@@ -239,7 +239,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #interviews",2026-12-05_1215_carousel,af7f2ff5-7615-4576-ac6f-007a0ee2c944,published,https://www.tiktok.com/@saythis.instead,queue,224ba60b-84a1-4ece-9bd7-a2e987ce5650,published,https://www.instagram.com/reel/Dgk5k2CT9E6/,,3a503798-4636-4fa9-b3a9-410e0491b3db,published,https://facebook.com/1472066402653754_122109228651559520
+#careeradvice #worklife #salarynegotiation #interviews",2026-12-05_1215_carousel,af7f2ff5-7615-4576-ac6f-007a0ee2c944,published,https://www.tiktok.com/@saythis.instead,queue,224ba60b-84a1-4ece-9bd7-a2e987ce5650,published,https://www.instagram.com/reel/Dgk5k2CT9E6/,,3a503798-4636-4fa9-b3a9-410e0491b3db,published,https://facebook.com/1472066402653754_122109228651559520,,,
 2026-12-05,20:00,carousel,Promotions,They gave the promotion to someone else.,"Leave a 💬 if you feel this too…
 Send this to the friend who undercharges 💬
 
@@ -254,7 +254,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #promotions",2026-12-05_2000_carousel,ec9352c6-451e-455f-bf4f-b03d7c0ec93d,published,https://www.tiktok.com/@saythis.instead,queue,e5109904-8797-4401-95ee-b3a59b30edab,published,https://www.instagram.com/reel/DgluzSGMHi4/,,fb18f1fa-cbc8-427e-a203-cc96031d7a4d,published,https://facebook.com/1472066402653754_122109346797559520
+#careeradvice #worklife #salarynegotiation #promotions",2026-12-05_2000_carousel,ec9352c6-451e-455f-bf4f-b03d7c0ec93d,published,https://www.tiktok.com/@saythis.instead,queue,e5109904-8797-4401-95ee-b3a59b30edab,published,https://www.instagram.com/reel/DgluzSGMHi4/,,fb18f1fa-cbc8-427e-a203-cc96031d7a4d,published,https://facebook.com/1472066402653754_122109346797559520,,,
 2026-12-06,12:15,carousel,Rent,Rent is going up next month.,"Ever been told this? 👇
 Send this to the friend who undercharges 💬
 
@@ -269,7 +269,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #rent",2026-12-06_1215_carousel,f53666c6-6377-48e3-8c42-6e073ee8ff8e,published,https://www.tiktok.com/@saythis.instead,queue,2634f0bc-cbda-46f5-a33c-7d6cb6823abd,published,https://www.instagram.com/reel/DgneXwEBPid/,,e41ecf60-d590-414d-a191-1944338456f6,published,https://facebook.com/1472066402653754_122109723999559520
+#careeradvice #worklife #salarynegotiation #rent",2026-12-06_1215_carousel,f53666c6-6377-48e3-8c42-6e073ee8ff8e,published,https://www.tiktok.com/@saythis.instead,queue,2634f0bc-cbda-46f5-a33c-7d6cb6823abd,published,https://www.instagram.com/reel/DgneXwEBPid/,,e41ecf60-d590-414d-a191-1944338456f6,published,https://facebook.com/1472066402653754_122109723999559520,,,
 2026-12-06,20:00,carousel,Interviews,Stop saying these 3 things in a job interview,"Leave a 🙌 if you're working on this too…
 Share this with someone who's job hunting right now 🙌
 
@@ -284,7 +284,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #interviews",2026-12-06_2000_carousel,e01b8f47-841c-40d9-8fa0-ed1ab6804c3e,published,https://www.tiktok.com/@saythis.instead,queue,cf78f39e-9dc3-42aa-9e00-5357c95a769c,published,https://www.instagram.com/reel/DgoTmMTMuHz/,,889af698-e933-4e25-bc21-955f0b457b5b,published,https://facebook.com/1472066402653754_122109838011559520
+#careeradvice #worklife #salarynegotiation #interviews",2026-12-06_2000_carousel,e01b8f47-841c-40d9-8fa0-ed1ab6804c3e,published,https://www.tiktok.com/@saythis.instead,queue,cf78f39e-9dc3-42aa-9e00-5357c95a769c,published,https://www.instagram.com/reel/DgoTmMTMuHz/,,889af698-e933-4e25-bc21-955f0b457b5b,published,https://facebook.com/1472066402653754_122109838011559520,,,
 2026-12-07,12:15,carousel,Feedback,Can we hop on a quick call?,"Leave a 💬 if this happened to you…
 Share this with someone who's job hunting right now 🙌
 
@@ -299,7 +299,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #feedback",2026-12-07_1215_carousel,259295a0-d936-4e2d-b541-6fe652e678d3,published,https://www.tiktok.com/@saythis.instead,queue,1443751e-8d0e-4391-b7b1-548bb1ac5e0a,published,https://www.instagram.com/reel/DgqDKjxAFJi/,,b502dbac-3c74-491e-b05a-cb243e49438b,published,https://facebook.com/1472066402653754_122110118691559520
+#careeradvice #worklife #salarynegotiation #feedback",2026-12-07_1215_carousel,259295a0-d936-4e2d-b541-6fe652e678d3,published,https://www.tiktok.com/@saythis.instead,queue,1443751e-8d0e-4391-b7b1-548bb1ac5e0a,published,https://www.instagram.com/reel/DgqDKjxAFJi/,,b502dbac-3c74-491e-b05a-cb243e49438b,published,https://facebook.com/1472066402653754_122110118691559520,,,
 2026-12-07,20:00,carousel,Money talk,Your parents never talked about money.,"Leave a 🙌 if you needed this today…
 Send this to someone who needs these words this week 💬
 
@@ -314,7 +314,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #moneytalk",2026-12-07_2000_carousel,c0dba840-a716-4c07-b563-b149fcf5ff7a,published,https://www.tiktok.com/@saythis.instead,queue,e023a901-d811-4325-806d-e33ad42107a6,published,https://www.instagram.com/reel/Dgq4Y8HA78W/,,257c1b8c-0acc-4d2a-8836-65f797e71c0b,published,https://facebook.com/1472066402653754_122110223589559520
+#careeradvice #worklife #salarynegotiation #moneytalk",2026-12-07_2000_carousel,c0dba840-a716-4c07-b563-b149fcf5ff7a,published,https://www.tiktok.com/@saythis.instead,queue,e023a901-d811-4325-806d-e33ad42107a6,published,https://www.instagram.com/reel/Dgq4Y8HA78W/,,257c1b8c-0acc-4d2a-8836-65f797e71c0b,published,https://facebook.com/1472066402653754_122110223589559520,,,
 2026-12-08,20:00,carousel,Asking,"Every time you didn't ask, you paid for it quietly.","Leave a 🙌 if you needed this today…
 Send this to someone who needs these words this week 💬
 
@@ -329,8 +329,8 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #asking",2026-12-08_2000_carousel,70a99d31-4290-4d19-907d-8d67331f7053,published,https://www.tiktok.com/@saythis.instead,queue,9258e25f-f8b3-4356-a54c-7e71862ea7bf,published,https://www.instagram.com/reel/DgtdNr5uhXC/,,783952ea-eed7-4232-ab15-bc9d0a46b321,published,https://facebook.com/1472066402653754_122110634733559520
-2026-12-09,12:15,carousel,,,,,recovered-see-blotato,in-progress,,recovered (run crashed before saving the log),,scheduled (reel),,,,scheduled,
+#careeradvice #worklife #salarynegotiation #asking",2026-12-08_2000_carousel,70a99d31-4290-4d19-907d-8d67331f7053,published,https://www.tiktok.com/@saythis.instead,queue,9258e25f-f8b3-4356-a54c-7e71862ea7bf,published,https://www.instagram.com/reel/DgtdNr5uhXC/,,783952ea-eed7-4232-ab15-bc9d0a46b321,published,https://facebook.com/1472066402653754_122110634733559520,,,
+2026-12-09,12:15,carousel,,,,,recovered-see-blotato,in-progress,,recovered (run crashed before saving the log),,scheduled (reel),,,,scheduled,,,,
 2026-12-09,20:00,translator,Scope creep,Can you add just one more small thing?,"Ever been told this? 👇
 Share this with a coworker who needs it 🙌
 
@@ -345,7 +345,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #freelance",2026-12-09_2000.mp4,e63ec56f-dee6-4768-85c2-dd801b5c8f0b,published,https://www.tiktok.com/@saythis.instead/video/7717489379366751519,claude,fe7e573b-0cd1-430a-8c40-5b43faa11509,published,https://www.instagram.com/reel/DgwCFLgR5ep/,,02ce7faf-8a35-4f2f-aa7e-60747dcd4353,published,https://facebook.com/reel/1496248285946609/
+#careeradvice #worklife #salarynegotiation #freelance",2026-12-09_2000.mp4,e63ec56f-dee6-4768-85c2-dd801b5c8f0b,published,https://www.tiktok.com/@saythis.instead/video/7717489379366751519,claude,fe7e573b-0cd1-430a-8c40-5b43faa11509,published,https://www.instagram.com/reel/DgwCFLgR5ep/,,02ce7faf-8a35-4f2f-aa7e-60747dcd4353,published,https://facebook.com/reel/1496248285946609/,,,
 2026-12-10,07:30,carousel,Sales,I found it cheaper somewhere else.,"Leave a 💬 if this happened to you…
 Send this to the friend who undercharges 💬
 
@@ -360,7 +360,7 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #sales",2026-12-10_0730_carousel,3daadc62-e6d5-4488-bfb9-645b26664021,published,https://www.tiktok.com/@saythis.instead,queue,a90dce97-c1d0-4695-b018-61b6c2428bb2,published,https://www.instagram.com/reel/DgxQ7w3h6l9/,,40de4c86-08e7-4b2a-87f9-cf38624dcd9d,published,https://facebook.com/1472066402653754_122111150847559520
+#careeradvice #worklife #salarynegotiation #sales",2026-12-10_0730_carousel,3daadc62-e6d5-4488-bfb9-645b26664021,published,https://www.tiktok.com/@saythis.instead,queue,a90dce97-c1d0-4695-b018-61b6c2428bb2,published,https://www.instagram.com/reel/DgxQ7w3h6l9/,,40de4c86-08e7-4b2a-87f9-cf38624dcd9d,published,https://facebook.com/1472066402653754_122111150847559520,,,
 2026-12-10,12:15,carousel,Workload,Can you take this on too?,"Leave a 🙋 if you've heard this at work…
 Share this with someone who's job hunting right now 🙌
 
@@ -375,7 +375,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #workload",2026-12-10_1215_carousel,cb985504-085f-45ca-8733-da86153b95b8,published,https://www.tiktok.com/@saythis.instead,queue,fcb7e845-7fc5-4aa4-b1b7-bbccf9a50c41,published,https://www.instagram.com/reel/DgxxnEYtBpy/,,5f5a464a-6230-483d-8ebd-31147e12130e,published,https://facebook.com/1472066402653754_122111247489559520
+#careeradvice #worklife #salarynegotiation #workload",2026-12-10_1215_carousel,cb985504-085f-45ca-8733-da86153b95b8,published,https://www.tiktok.com/@saythis.instead,queue,fcb7e845-7fc5-4aa4-b1b7-bbccf9a50c41,published,https://www.instagram.com/reel/DgxxnEYtBpy/,,5f5a464a-6230-483d-8ebd-31147e12130e,published,https://facebook.com/1472066402653754_122111247489559520,,,
 2026-12-10,20:00,carousel,Pricing,Stop saying these 3 things when a client asks for a discount,"Which one do you catch yourself saying? 👇
 Send this to someone who needs these words this week 💬
 
@@ -390,7 +390,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #freelancing",2026-12-10_2000_carousel,82591b73-6641-4196-a643-484e300d464c,published,https://www.tiktok.com/@saythis.instead,queue,3f7d5eb9-53aa-4e46-8574-9349dff93c38,published,https://www.instagram.com/reel/DgymzHpBUyE/,,91d5955c-afe0-498e-b65f-629aff6e3d61,published,https://facebook.com/1472066402653754_122111361801559520
+#careeradvice #worklife #salarynegotiation #freelancing",2026-12-10_2000_carousel,82591b73-6641-4196-a643-484e300d464c,published,https://www.tiktok.com/@saythis.instead,queue,3f7d5eb9-53aa-4e46-8574-9349dff93c38,published,https://www.instagram.com/reel/DgymzHpBUyE/,,91d5955c-afe0-498e-b65f-629aff6e3d61,published,https://facebook.com/1472066402653754_122111361801559520,,,
 2026-12-11,07:30,carousel,Raises,Let's revisit your raise in six months.,"Leave a 🙋 if you've heard this at work…
 Share this with someone who's job hunting right now 🙌
 
@@ -405,7 +405,7 @@ Share this with someone who's job hunting right now 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #raises",2026-12-11_0730_carousel,5fb081b9-3689-40c2-a5cd-d206ab0487ac,published,https://www.tiktok.com/@saythis.instead,queue,2464d9a4-1443-497d-a21d-4fd4a03d6085,published,https://www.instagram.com/reel/Dgz1usbgMN8/,,787cb57b-e632-4934-9c9a-66ea7179fd39,published,https://facebook.com/1472066402653754_122111555985559520
+#careeradvice #worklife #salarynegotiation #raises",2026-12-11_0730_carousel,5fb081b9-3689-40c2-a5cd-d206ab0487ac,published,https://www.tiktok.com/@saythis.instead,queue,2464d9a4-1443-497d-a21d-4fd4a03d6085,published,https://www.instagram.com/reel/Dgz1usbgMN8/,,787cb57b-e632-4934-9c9a-66ea7179fd39,published,https://facebook.com/1472066402653754_122111555985559520,,,
 2026-12-11,12:15,carousel,Boundaries,Stop saying these 3 things when you're overloaded,"Which one do you catch yourself saying? 👇
 Send this to someone who needs these words this week 💬
 
@@ -420,7 +420,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #boundaries",2026-12-11_1215_carousel,ce922ee8-d2a4-4aed-bab3-eb5b409ef0b0,published,https://www.tiktok.com/@saythis.instead,queue,09e46d29-fa49-4499-8fe5-36fd14ceb158,published,https://www.instagram.com/reel/Dg0WWOHwP_R/,,1f8939c1-a7ef-44fa-94be-2a88eb092799,published,https://facebook.com/1472066402653754_122111641419559520
+#careeradvice #worklife #salarynegotiation #boundaries",2026-12-11_1215_carousel,ce922ee8-d2a4-4aed-bab3-eb5b409ef0b0,published,https://www.tiktok.com/@saythis.instead,queue,09e46d29-fa49-4499-8fe5-36fd14ceb158,published,https://www.instagram.com/reel/Dg0WWOHwP_R/,,1f8939c1-a7ef-44fa-94be-2a88eb092799,published,https://facebook.com/1472066402653754_122111641419559520,,,
 2026-12-11,20:00,carousel,Invoices,The invoice you're scared to send.,"Leave a 🙌 if this is you…
 Share this with a coworker who needs it 🙌
 
@@ -435,7 +435,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #freelancing",2026-12-11_2000_carousel,1057bea2-7fce-448c-a4c2-9080247c4f04,published,https://www.tiktok.com/@saythis.instead,queue,ff69c94a-92b0-4e1c-8a25-2801598f9f2d,published,https://www.instagram.com/reel/Dg1LlMqvYnO/,,9582446e-abf3-4021-b3fb-53b3507168d2,in-progress,
+#careeradvice #worklife #salarynegotiation #freelancing",2026-12-11_2000_carousel,1057bea2-7fce-448c-a4c2-9080247c4f04,published,https://www.tiktok.com/@saythis.instead,queue,ff69c94a-92b0-4e1c-8a25-2801598f9f2d,published,https://www.instagram.com/reel/Dg1LlMqvYnO/,,9582446e-abf3-4021-b3fb-53b3507168d2,in-progress,,,,
 2026-12-12,07:30,carousel,Salary,Stop saying these 3 things when they make you an offer,"Which one do you catch yourself saying? 👇
 Send this to someone who needs these words this week 💬
 
@@ -450,7 +450,7 @@ Send this to someone who needs these words this week 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation",2026-12-12_0730_carousel,d87957eb-5d02-4590-bd68-c08b2feee1d6,draft sent,,queue,,sent to phone,,,70d38fe9-e0fd-41e9-aa7c-00ad3a2e0151,scheduled,
+#careeradvice #worklife #salarynegotiation",2026-12-12_0730_carousel,d87957eb-5d02-4590-bd68-c08b2feee1d6,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,70d38fe9-e0fd-41e9-aa7c-00ad3a2e0151,published,https://facebook.com/1472066402653754_122111923245559520,,,
 2026-12-12,12:15,carousel,Remote work,We need you to be more visible.,"Leave a 💬 if this happened to you…
 Share this with a coworker who needs it 🙌
 
@@ -465,7 +465,7 @@ Share this with a coworker who needs it 🙌
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #remotework",2026-12-12_1215_carousel,406ba69f-78be-4e69-9890-7f43df3f340d,draft sent,,queue,,sent to phone,,,f43c7b93-7b88-473c-b8e1-b29dc7b59fc9,scheduled,
+#careeradvice #worklife #salarynegotiation #remotework",2026-12-12_1215_carousel,406ba69f-78be-4e69-9890-7f43df3f340d,published,https://www.tiktok.com/@saythis.instead,queue,,sent to phone,,,f43c7b93-7b88-473c-b8e1-b29dc7b59fc9,published,https://facebook.com/1472066402653754_122111969151559520,,,
 2026-12-12,20:00,carousel,Scope creep,Can you just add one more small thing?,"Leave a 🙋 if you've heard this at work…
 Send this to the friend who undercharges 💬
 
@@ -480,4 +480,34 @@ Send this to the friend who undercharges 💬
 •
 •
 •
-#careeradvice #worklife #salarynegotiation #freelancing",2026-12-12_2000_carousel,6f256f7a-7533-4ae3-bfa5-ef219a02ad17,draft sent,,queue,,sent to phone,,,bd35905f-f622-4d51-9423-b470c2be71bf,scheduled,
+#careeradvice #worklife #salarynegotiation #freelancing",2026-12-12_2000_carousel,6f256f7a-7533-4ae3-bfa5-ef219a02ad17,in-progress,,queue,,sent to phone,,,bd35905f-f622-4d51-9423-b470c2be71bf,in-progress,,,,
+2026-12-12,19:00,v3 carousel | MONEY TALKS | formula 2,MONEY TALKS,WHO SET THE GIFT BUDGET? When the family gift swap gets expensive,"The most expensive part of the holidays is often one sentence in the family group chat.
+
+The family chat lights up.
+Everyone agrees to big gifts.
+You do the math and go quiet.
+
+Don't say: ""Sure, sounds fun! Count me in.""
+Say: ""I love the idea. I'm keeping gifts simple this year. Can we do a name draw instead?""
+
+SAVE this for your next holiday gift talk.
+SEND this to the sibling who always overspends at Christmas.
+
+🔸 Save it. Send it. Say it. @saythis.instead
+
+#moneytalks #holidaybudget #familyandmoney #personalfinance",,ccdaad9b-ad94-438e-af80-19375438b80f,scheduled,,v3_queue,885b340d-22f4-427f-89bd-f37cdf0d292f,scheduled,,,973a4b42-f7a9-4523-abd6-2ee713c492d2,scheduled,,,,
+2026-12-13,07:30,v3 carousel | ONE SENTENCE | formula 3,ONE SENTENCE,HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID NEXT SAVED HER SUNDAY.,"A weekend text from your boss feels like an order. Most of the time it's a question.
+
+Saturday night, her phone buzzes.
+Her manager wants her on Sunday.
+One calm reply got the work done and kept the day off.
+
+Don't say: ""Of course, no problem. What do you need?""
+Say: ""I'm not available Sunday. I can take the first two hours Monday morning. What's most urgent?""
+
+SAVE this for your next weekend work ask.
+SEND this to a friend whose boss texts on weekends.
+
+🔸 Save it. Send it. Say it. @saythis.instead
+
+#worklifebalance #boundariesatwork #careeradvice #managingup",,ccc85a6d-9cab-4a25-ac91-524899508dde,scheduled,,v3_queue,cfd637b0-3342-4ac2-9630-487fd0c54cf2,scheduled,,,8603100b-7ecb-4080-ae78-b6f19a997914,scheduled,,,,
