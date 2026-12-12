@@ -108,7 +108,19 @@
  ],
  "carousel_note": "To start, every slot posts a swipeable carousel (no videos): TikTok slides go to the inbox as a draft and the Instagram slides plus captions come to the ntfy app at post time (posted by hand with a sound); Facebook posts automatically.",
  "ramp_note": "Run engine/assign_slots.py with the launch date once the accounts exist; it writes real dates into ramp and the queue.",
- "brand": "Say This Instead",
+ "brand": {
+  "spec": "Brand spec v1 (Jacob, Dec 12, 2026)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade): deep, calm, unhurried",
+  "voice_model": "eleven_multilingual_v2",
+  "voice_settings": {
+   "stability": 0.6,
+   "similarity_boost": 0.8,
+   "style": 0.1,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
  "launch_date": "2026-11-24",
  "v2_start": "2026-12-14",
  "v2_note": "From Dec 14 (Jacob, Dec 12): 1 post a day from data/v2_queue.json via engine/daily_v2.py. Captions SAVE and SEND only, no keywords. TikTok gets drafts plus a phone reminder; Instagram native; Facebook copies it. Slot test: alternate 19:00 and 07:30 for 2 weeks, compare saves + sends per reach."
