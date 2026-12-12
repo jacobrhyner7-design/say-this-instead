@@ -50,11 +50,11 @@
   "enabled": true,
   "handle": "saythis.instead",
   "account_id": "87771",
-  "caption_add": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
+  "caption_add": "",
   "trial_formats": [],
   "trial_note": "Trial Reels off until the account meets Instagram's follower minimum (Lunar's trial failed 2026-11-11). To turn back on: trial_formats [\"feel\"].",
-  "caption_add_when_store_ready": "💬 Comment PLAYBOOK and I'll DM you 25 free scripts for raises, pricing and hard work talks.",
-  "reels_for_carousels": true,
+  "caption_add_when_store_ready": "",
+  "reels_for_carousels": false,
   "reels_note": "From Nov 30, 2026 (Jacob): Instagram posts auto-posted Reels of each script; TikTok and Facebook keep carousels."
  },
  "engagement": {
@@ -68,9 +68,10 @@
    "On its way to your DMs 🙌"
   ],
   "draft_replies_daily": true,
-  "first_comment": "Send this to someone who needs these words this week 💬",
+  "first_comment": "",
   "store_note": "store_url is the free Kit Playbook (25 scripts). Paid 75-script Playbook waits for traction.",
-  "keyword_test": "From Dec 2: Instagram and Facebook captions on even seeds carry the comment-keyword ask, odd seeds do not. Weekly review compares comments, keyword comments and follows between the two groups."
+  "keyword_test": "From Dec 2: Instagram and Facebook captions on even seeds carry the comment-keyword ask, odd seeds do not. Weekly review compares comments, keyword comments and follows between the two groups.",
+  "dm_keyword_note": "Keyword DM off (Jacob, Dec 11): no comment keywords until the account has traction and the auto-DM is tested."
  },
  "voice": {
   "provider_note": "ElevenLabs is used when the ELEVENLABS_API_KEY secret and eleven_voice_id are both set; otherwise the free edge voice.",
@@ -89,8 +90,8 @@
   "account_id": "65338",
   "page_id": "1472066402653754",
   "page_name": "Say This Instead",
-  "caption_add": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook",
-  "caption_add_when_store_ready": "💬 Free: 25 word-for-word scripts for raises, pricing and hard work talks: https://lunar-scripts.kit.com/playbook"
+  "caption_add": "",
+  "caption_add_when_store_ready": ""
  },
  "day_overrides": {
   "note": "Publish-time changes by weekday (Monday=0 ... Saturday=5). The slot keeps its content; only the posting time moves.",
@@ -108,5 +109,7 @@
  "carousel_note": "To start, every slot posts a swipeable carousel (no videos): TikTok slides go to the inbox as a draft and the Instagram slides plus captions come to the ntfy app at post time (posted by hand with a sound); Facebook posts automatically.",
  "ramp_note": "Run engine/assign_slots.py with the launch date once the accounts exist; it writes real dates into ramp and the queue.",
  "brand": "Say This Instead",
- "launch_date": "2026-11-24"
+ "launch_date": "2026-11-24",
+ "v2_start": "2026-12-14",
+ "v2_note": "From Dec 14 (Jacob, Dec 12): 1 post a day from data/v2_queue.json via engine/daily_v2.py. Captions SAVE and SEND only, no keywords. TikTok gets drafts plus a phone reminder; Instagram native; Facebook copies it. Slot test: alternate 19:00 and 07:30 for 2 weeks, compare saves + sends per reach."
 }

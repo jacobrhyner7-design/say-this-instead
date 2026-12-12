@@ -198,6 +198,13 @@ def main():
     if not dry:
         refresh_statuses(rows)
 
+    if cfg.get("v2_start") and day >= cfg["v2_start"]:
+        # Dec 14 on: one post a day from data/v2_queue.json (engine/daily_v2.py); the old 3-a-day queue is retired
+        import daily_v2
+        daily_v2.run(cfg, day, tz, dry, rows)
+        if not dry:
+            write_log(rows)
+        return
     times, ramping = cfg["post_times"], False
     for step in cfg.get("ramp", []):  # warm-up: fewer posts a day while the account is new
         if day <= step["until"]:
