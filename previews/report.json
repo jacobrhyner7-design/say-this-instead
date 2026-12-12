@@ -1,0 +1,18 @@
+{
+ "voice": {
+  "name": "Brian - Deep, Resonant and Comforting",
+  "labels": {
+   "gender": "male",
+   "use_case": "social_media",
+   "descriptive": "classy",
+   "age": "middle_aged",
+   "accent": "american",
+   "language": "en"
+  },
+  "category": "premade"
+ },
+ "2026-12-16": {
+  "duration": 17.878572,
+  "errors": []
+ }
+}
