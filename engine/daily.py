@@ -201,6 +201,10 @@ def main():
 
     if cfg.get("v3_start") and day >= cfg["v3_start"]:
         # Dec 14 on: brand spec v1, one post a day from data/v3_queue.json (engine/daily_v3.py)
+        if not cfg.get("v3_approved") and not dry:
+            print("Brand v1 posts wait for Jacob's OK on the first renders (config v3_approved). Nothing posted.")
+            write_log(rows)
+            return
         import daily_v3
         daily_v3.run(cfg, day, tz, dry, rows)
         if not dry:

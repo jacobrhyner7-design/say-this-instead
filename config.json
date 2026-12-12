@@ -129,5 +129,6 @@
   "enabled": true,
   "account_id": "",
   "note": "Say This Instead channel: found in Blotato by name once Jacob connects it. Until then reels skip YouTube and the log says so."
- }
+ },
+ "v3_approved": false
 }
