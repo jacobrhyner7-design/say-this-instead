@@ -123,12 +123,12 @@
   }
  },
  "launch_date": "2026-11-24",
- "v3_start": "2026-12-14",
- "v3_note": "Brand spec v1 (Jacob, Dec 12): 1 post a day from data/v3_queue.json via engine/daily_v3.py, IG + FB Page native + TikTok auto post + YouTube Shorts for reels. Slot test 19:00 vs 07:30 for 2 weeks.",
+ "v3_start": "2026-12-12",
+ "v3_note": "Brand spec v1, approved by Jacob Dec 12 2026 and started that night (19:00). 1 post a day from data/v3_queue.json via engine/daily_v3.py: IG + FB Page native + TikTok auto post + YouTube Shorts for reels. Slot test 19:00 vs 07:30.",
  "youtube": {
   "enabled": true,
   "account_id": "",
   "note": "Say This Instead channel: found in Blotato by name once Jacob connects it. Until then reels skip YouTube and the log says so."
  },
- "v3_approved": false
+ "v3_approved": true
 }
