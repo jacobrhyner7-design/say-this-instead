@@ -48,6 +48,7 @@ jobs:
           BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
         run: python engine/ig_engage.py draft
       - name: Keep today's videos for review (14 days)
+        continue-on-error: true   # a full artifact quota must never stop the log save (Dec 12)
         uses: actions/upload-artifact@v4
         with:
           name: videos-${{ github.run_number }}
