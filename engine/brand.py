@@ -217,18 +217,28 @@ def swipe_lines(c, x, y, lines, font, lh, ink=TEXT, progress=1.0):
     return y + len(lines) * lh
 
 
+PROPER = {d.lower(): d for d in ("Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March "
+                                  "April May June July August September October November December Christmas "
+                                  "Thanksgiving Sam I I\u2019m I\u2019d I\u2019ll I\u2019ve").split()}
+
+
 def sentence_case(t):
+    """Sentence case for titles, keeping days, months, holidays, names and 'I' capitalised, and capitalising the
+    first word of a sentence or of a quote."""
     t = smart(t).lower()
     out, cap = [], True
     for w in t.split(" "):
-        core = w.lstrip("‘“(")
-        if re.fullmatch(r"(i|i’m|i’d|i’ll|i’ve)[.,?!’”]*", core) or re.search(r"\d", core):
-            w = w.replace(core, core[:1].upper() + core[1:]) if not re.search(r"\d", core) else w.upper()
-        if cap and core:
-            i = len(w) - len(core)
-            w = w[:i] + w[i].upper() + w[i + 1:]
-        cap = bool(re.search(r"[.?!][’”]?$", w))
-        out.append(w)
+        m = re.match(r"^([\u2018\u201c(]*)(.*?)([.,?!:;\u2019\u201d)]*)$", w)
+        pre, core, post = m.groups() if m else ("", w, "")
+        base = core
+        if base in PROPER:
+            core = PROPER[base]
+        elif re.search(r"\d", core):
+            core = core.upper()
+        if (cap or pre) and core:
+            core = core[0].upper() + core[1:]
+        cap = bool(re.search(r"[.?!]", post))
+        out.append(pre + core + post)
     return " ".join(out)
 
 
