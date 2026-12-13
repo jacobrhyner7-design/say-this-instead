@@ -51,6 +51,8 @@ class Canvas:
 
     def text(self, xy, s, font, fill, tracking=0.0, count=True, anchor="la"):
         s = smart(s)
+        if "saythis.instead" in s.lower() or "@saythis" in s.lower():
+            raise SystemExit("Brand rule: no SAYTHIS.INSTEAD mark or handle on any slide (Jacob, Dec 12)")
         x, y = xy
         if tracking:
             width = self.tracked_len(s, font, tracking)
@@ -107,18 +109,8 @@ def fit(text, name, hi, lo, width, max_lines):
     return F(name, lo), wrap(text, F(name, lo), width)
 
 
-def mark(c, x, y, color, center=False):
-    """The brand mark: a 44 x 10 HIGHLIGHT bar, 14 px gap, SAYTHIS.INSTEAD in Inter SemiBold 22, tracking 12%."""
-    f = F("inter_sb", 22)
-    tw = Canvas.tracked_len("SAYTHIS.INSTEAD", f, 0.12)
-    total = 44 + 14 + tw
-    if center:
-        x = W / 2 - total / 2
-    c.d.rounded_rectangle([x, y - 5, x + 44, y + 5], radius=5, fill=HIGHLIGHT)
-    c.text((x + 58, y), "SAYTHIS.INSTEAD", f, color, tracking=0.12, count=False, anchor="lm")
+# No logo mark, handle, labels or slide counter anywhere on posts (Jacob, Dec 12: "it screams AI").
 
-
-# ---------------------------------------------------------------- cover
 
 def grade(img):
     """Same dark, warm grade on every cover."""
