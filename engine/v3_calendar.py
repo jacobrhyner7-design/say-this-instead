@@ -1,6 +1,9 @@
 """Say This Instead calendar Dec 14 to 27, brand spec v1. Writes data/v3_queue.json."""
 import json, sys
 
+# Scene bank (Jacob, Dec 13): rotate kitchen table with bills, hands on phone, parked car at night, elevator,
+# coffee cups across a table, empty conference room, couch at night, window with a phone call, office desk.
+# No more than 2 office-chair-from-behind scenes per week (Mon to Sun).
 SC = ("Cinematic film still, vertical {ar}. The picture must clearly show this exact situation: {scene}. "
       "Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. "
       "The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. "
@@ -72,7 +75,7 @@ P = [
       scene="someone arriving late to a meeting and apologizing. Seen from behind, a person stands in the doorway of a meeting room with a coat over one arm and one hand raised in an apologetic gesture, facing into the room; the backs of the seated colleagues' heads and shoulders are in the foreground, out of focus; a wall clock is visible"),
  dict(date="2026-12-16", time="19:00", kind="reel", source="2026-12-14", formula=6,
       style="A", keyword="WHAT THEY HEAR", subtitle="when you ask 'any chance of a raise?'",
-      scene="asking timidly for a raise. Seen from behind, an employee sits small and hunched in a chair facing a desk in a glass office at dusk, shoulders raised; across the desk only the manager's crossed arms and torso are visible, head cut off by the top edge of the frame"),
+      scene="asking timidly for a raise. Inside an office elevator, seen from behind, a person stands close to the doors holding one folded sheet of paper against their chest, shoulders tight, the lit floor buttons beside them, on the way up to the manager's floor"),
  dict(date="2026-12-17", time="07:30", kind="carousel", template="script", series="MONEY TALKS", formula=2,
       style="A", keyword="WHO PAYS FOR THE SALAD?", subtitle="When the group wants to split it evenly",
       speaker="YOUR FRIEND", quote="Let's just split it evenly, it's easier!",
@@ -102,10 +105,10 @@ P = [
       lead="The polite follow-up is the one most likely to get ignored.",
       story=["The invoice is two weeks late.", "You don't want to sound pushy.", "So you write the email that makes it easy to wait another week."],
       tags=["#freelancing", "#smallbusiness", "#getpaid", "#freelancetips"],
-      scene="a freelancer chasing an overdue invoice. A freelancer sits at a home desk at night facing a laptop with an email open (screen blurred), a printed invoice on the desk with a red circle stamp on it, a calendar on the wall"),
+      scene="a freelancer chasing an overdue invoice. Kitchen table at night, seen from above and behind the shoulder: only the freelancer's hands, one on a laptop trackpad with an email draft open (screen blurred), next to a printed invoice with a red circle stamp, a stack of household bills and a cold mug of coffee under a warm pendant lamp"),
  dict(date="2026-12-19", time="07:30", kind="reel", source="2026-12-15", formula=6,
       style="A", keyword="WHAT THE ROOM HEARS", subtitle="when you open with three sorries",
-      scene="someone arriving late to a meeting. Seen from behind, a person half steps into a meeting room doorway, their back to the camera; the long table inside is lined with seated colleagues shown only from the shoulders down, their heads out of frame or turned away, out of focus"),
+      scene="someone about to speak to a room after arriving late. Seen from behind, a person stands alone at the head of an empty conference room at dusk, one hand resting on the back of a chair, coat over the other arm, a long table of empty chairs and a wall clock ahead of them, city lights through the windows"),
  dict(date="2026-12-20", time="19:00", kind="carousel", template="script", series="ONE SENTENCE", formula=3,
       style="B", story_title="HIS MANAGER SAID 'THE BUDGET IS FROZEN.' WHAT HE SAID NEXT KEPT HIS RAISE ON THE TABLE.",
       highlight=["BUDGET IS FROZEN.'", "KEPT HIS RAISE"],
@@ -183,7 +186,7 @@ P = [
       scene="a boss piling one more project on a full plate. Seen from behind, an employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message; a hand reaches in from the edge of the frame dropping one more thick folder on the pile, the boss's body out of frame"),
  dict(date="2026-12-26", time="19:00", kind="reel", source="2026-12-22", formula=4,
       style="A", keyword="THE NO-WORRIES TRAP", subtitle="How being nice turns into staying late",
-      scene="being too nice at work and staying late. A person sits alone at their desk in an empty dark open-plan office at night, coat still on the chair, every other desk dark, a wall clock showing late"),
+      scene="being too nice at work and staying late. Inside a parked car in a dim office parking garage at night, seen from the back seat over the driver's shoulder: hands resting on the steering wheel, a laptop bag and a takeout bag on the passenger seat, the dashboard clock glowing, the engine off; the rearview mirror is angled away and shows nothing"),
  dict(date="2026-12-27", time="07:30", kind="carousel", template="script", series="ONE SENTENCE", formula=3,
       style="B", story_title="A CLIENT ASKED 'CAN YOU DO IT CHEAPER?' WHAT SHE SAID NEXT KEPT HER RATE.",
       highlight=["DO IT CHEAPER?'", "KEPT HER RATE."],

@@ -238,56 +238,54 @@ def sentence_case(t):
 # ---------------------------------------------------------------- cover
 
 def cover(p, H, picture):
-    """Editorial cover: the still, a soft ink fade at the bottom, the title set like a magazine cover.
-    No series label, no mark (Jacob, Dec 12)."""
+    """Gift-budget cover style (Jacob, Dec 13, restored): series label, big Anton ALL CAPS keyword in HIGHLIGHT
+    (112 to 128 px), DM Serif subtitle, all centred and anchored to the bottom. No mark, no corner titles."""
     src = Image.open(picture).convert("RGB")
     s = max(W / src.width, H / src.height)
     src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
     left, top = (src.width - W) // 2, (src.height - H) // 2
     img = grade(src.crop((left, top, left + W, top + H)))
-    g0 = 560 if H == 1350 else 900
+    g0 = 520 if H == 1350 else 860               # INK gradient: 0% at g0 to 88% at the bottom
     a = Image.new("L", (1, H), 0)
-    for yy in range(H):
-        t = max(0.0, (yy - g0) / (H - g0))
-        a.putpixel((0, yy), int(255 * 0.90 * (t ** 1.4)))
-    img = Image.composite(Image.new("RGB", (W, H), INK), img, a.resize((W, H)))
-    img = grain(img, 4)
+    for y in range(H):
+        a.putpixel((0, y), 0 if y < g0 else int(255 * 0.88 * (y - g0) / (H - g0)))
+    img = grain(Image.composite(Image.new("RGB", (W, H), INK), img, a.resize((W, H))), 3)
     c = Canvas(img, (X0, X1, 0, H) if H == 1350 else (X0, X1, 260, 1480))
-    base = 1240 if H == 1350 else 1400
+    base = 1240 if H == 1350 else 1400           # baseline of the last title line
     if p.get("style") == "B":
-        title = sentence_case(p["story_title"])
-        f, ls = fit(title, "serif", 84, 66, X1 - X0, 6)
-        fi = F("serif_i", f.size)
-        hl = set()
+        title = smart(p["story_title"])
+        f, ls = fit(title, "anton", 84, 72, X1 - X0, 6)
         toks = title.split()
-        low = [t.lower() for t in toks]
+        flags = [False] * len(toks)
         for ph in p.get("highlight", []):
-            pt = sentence_case(ph).lower().split()
-            for i in range(len(low) - len(pt) + 1):
-                if low[i:i + len(pt)] == pt:
-                    hl.update(range(i, i + len(pt)))
-        lh = int(f.size * 1.08)
-        y = base - lh * (len(ls) - 1)
+            pt = smart(ph).split()
+            for i in range(len(toks) - len(pt) + 1):
+                if toks[i:i + len(pt)] == pt:
+                    for j in range(i, i + len(pt)):
+                        flags[j] = True
+        lh = int(f.size * 1.05)
         k = 0
+        y = base - lh * (len(ls) - 1)
+        title_top = y - f.size
         for i, ln in enumerate(ls):
-            x = X0
+            x = W / 2 - f.getlength(ln) / 2
             for w in ln.split():
-                on = k in hl
-                ff = fi if on else f
-                c.text((x, y + i * lh), w, ff, HIGHLIGHT if on else WHITE, anchor="ls")
-                x += ff.getlength(smart(w) + " ")
+                c.text((x, y + i * lh), w, f, HIGHLIGHT if flags[k] else WHITE, anchor="ls")
                 k += 1
+                x += f.getlength(w + " ")
     else:
-        fs, ss = fit(p["subtitle"], "inter", 40, 34, X1 - X0, 2)
-        sl = int(fs.size * 1.3)
+        fs, ss = fit(p["subtitle"], "serif", 72, 60, X1 - X0, 2)
+        sl = int(fs.size * 1.12)
         y = base - sl * (len(ss) - 1)
         for i, ln in enumerate(ss):
-            c.text((X0, y + i * sl), sentence_case(ln) if ln == ss[0] else ln, fs, CREAM, anchor="ls")
-        fk, ks = fit(sentence_case(p["keyword"]), "serif", 116, 92, X1 - X0, 3)
-        kl = int(fk.size * 1.02)
-        ky = y - fs.size - 34 - kl * (len(ks) - 1)
+            c.text((W / 2, y + i * sl), ln, fs, WHITE, anchor="ms")
+        fk, ks = fit(p["keyword"].upper(), "anton", 128, 112, X1 - X0, 3)
+        kl = int(fk.size * 1.0)
+        ky = y - fs.size * 0.95 - 18 - kl * (len(ks) - 1)
         for i, ln in enumerate(ks):
-            c.text((X0, ky + i * kl), ln, fk, WHITE, anchor="ls")
+            c.text((W / 2, ky + i * kl), ln, fk, HIGHLIGHT, anchor="ms")
+        title_top = ky - fk.size
+    c.text((W / 2, title_top - 34), p["series"], F("inter_sb", 24), CREAM, tracking=0.14, count=False, anchor="ms")
     return c
 
 
@@ -406,34 +404,21 @@ def card(c, p, rows):
 # ---------------------------------------------------------------- slides
 
 def cta(H, p):
+    """Anton 96 px HIGHLIGHT "SAVE THIS" / "SEND IT" with DM Serif lines underneath (Jacob, Dec 13, restored)."""
     c = Canvas(grain(Image.new("RGB", (W, H), INK), 4), (X0, X1, 0, H))
-    f = F("serif", 70)
-    lh = int(f.size * 1.18)
-    a = wrap(f"Save this for your next {p['save_moment']}.", f, X1 - X0 - 30)
-    b = wrap(f"Send it to {p['send_to']}.", f, X1 - X0 - 30)
-    total = (len(a) + len(b)) * lh + 90 + 60
-    y = (H - total) // 2 + int(f.size * 0.82)
-
-    def block(lines, lead, y):
-        # highlight the lead words ("Save this", "Send it") on the first line
-        first = lines[0]
-        lw = f.getlength(lead)
-        from PIL import ImageChops
-        layer = Image.new("RGB", c.img.size, (255, 255, 255))
-        r = _rng(lead)
-        ImageDraw.Draw(layer).polygon([(X0 - 10, y - 0.68 * f.size + r.uniform(-2, 2)), (X0 + lw + 12, y - 0.70 * f.size),
-                                       (X0 + lw + 16, y + 0.20 * f.size), (X0 - 8, y + 0.22 * f.size)], fill=HIGHLIGHT)
-        c.img.paste(Image.composite(Image.new("RGB", c.img.size, HIGHLIGHT), c.img,
-                                    ImageChops.invert(layer.convert("L")).point(lambda v: 255 if v > 8 else 0)))
-        c.text((X0, y), lead, f, INK, anchor="ls")
-        c.text((X0 + f.getlength(lead + " "), y), first[len(lead) + 1:], f, CREAM, anchor="ls")
-        for i, ln in enumerate(lines[1:], 1):
-            c.text((X0, y + i * lh), ln, f, CREAM, anchor="ls")
-        return y + len(lines) * lh
-
-    y = block(a, "Save this", y) + 90
-    y = block(b, "Send it", y) + 40
-    c.text((X0, y), TAGLINE, F("serif_i", 36), STRIKE_GRAY, anchor="ls", count=False)
+    big, small = F("anton", 96), F("serif", 54)
+    s1 = wrap(f"for your next {p['save_moment']}.", small, X1 - X0)
+    s2 = wrap(f"to {p['send_to']}.", small, X1 - X0)
+    total = 96 + 18 + len(s1) * 64 + 70 + 96 + 18 + len(s2) * 64 + 80 + 50
+    y = (H - total) // 2 + 70
+    c.text((W / 2, y), "SAVE THIS", big, HIGHLIGHT, anchor="ms"); y += 18 + 54
+    for ln in s1:
+        c.text((W / 2, y), ln, small, CREAM, anchor="ms"); y += 64
+    y += 70 + 96 - 54
+    c.text((W / 2, y), "SEND IT", big, HIGHLIGHT, anchor="ms"); y += 18 + 54
+    for ln in s2:
+        c.text((W / 2, y), ln, small, CREAM, anchor="ms"); y += 64
+    c.text((W / 2, y + 50), TAGLINE, F("serif_i", 40), CREAM, anchor="ms", count=False)
     return c
 
 
