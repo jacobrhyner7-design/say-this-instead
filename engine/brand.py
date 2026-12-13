@@ -152,7 +152,7 @@ def grain(img, amount=5):
     return Image.fromarray(np.clip(a + n, 0, 255).astype(np.uint8))
 
 
-def pen_strike(d, x0, x1, y, seed, color=REDPEN):
+def pen_strike(d, x0, x1, y, seed, color=REDPEN, width=6):
     """A hand-drawn red pen stroke: slight slope, small wobble, rounded ends."""
     r = _rng(seed)
     slope = r.uniform(-4, 4)
@@ -162,10 +162,11 @@ def pen_strike(d, x0, x1, y, seed, color=REDPEN):
         pts.append((x, y + slope * (t - 0.5) + r.uniform(-1.4, 1.4)))
         x += 28
     pts.append((x1, y + slope * 0.5 + r.uniform(-1, 1)))
-    d.line(pts, fill=color, width=6, joint="curve")
-    d.line([(px, py + 1.5) for px, py in pts[1:-1]], fill=color, width=3, joint="curve")
+    d.line(pts, fill=color, width=width, joint="curve")
+    d.line([(px, py + 1.5) for px, py in pts[1:-1]], fill=color, width=max(2, width // 2), joint="curve")
+    e = width / 2
     for px, py in (pts[0], pts[-1]):
-        d.ellipse([px - 3, py - 3, px + 3, py + 3], fill=color)
+        d.ellipse([px - e, py - e, px + e, py + e], fill=color)
 
 
 def strike_lines(c, x, y, lines, font, lh, color=STRIKE_GRAY):
@@ -176,7 +177,7 @@ def strike_lines(c, x, y, lines, font, lh, color=STRIKE_GRAY):
         yy = y + i * lh
         c.text((x, yy), ln, font, color, anchor="ls")
         w = font.getlength(smart(ln))
-        pen_strike(c.d, x - 10, x + w + 10, yy + mid, ln)
+        pen_strike(c.d, x - 10, x + w + 10, yy + mid, ln, width=max(3, round(font.size / 11)))
     return y + len(lines) * lh
 
 
@@ -309,26 +310,29 @@ def stack(c, items):
             f = F("inter_m", 28); plan.append((kind, [txt], f, 40, 34))
         elif kind == "context":
             f, ls = fit(txt, "serif_i", 44, 38, width, 3); plan.append((kind, ls, f, int(f.size * 1.25), 0))
-        elif kind == "bad":
-            f, ls = fit(f"“{txt}”", "serif", 70, 56, width - 30, 5); plan.append((kind, ls, f, int(f.size * 1.2), 0))
+        elif kind == "bad":      # Jacob, Dec 13: Inter 64 to 72
+            f, ls = fit(f"“{txt}”", "inter_m", 72, 64, width - 30, 7); plan.append((kind, ls, f, int(f.size * 1.24), 0))
+        elif kind == "bad_small":  # slide 4: the struck line, small, above the better line
+            f, ls = fit(f"“{txt}”", "inter_m", 36, 32, width - 30, 4); plan.append((kind, ls, f, int(f.size * 1.4), 56))
         elif kind == "good":
-            f, ls = fit(txt, "serif", 70, 54, width - 40, 6); plan.append((kind, ls, f, int(f.size * 1.32), 0))
+            f, ls = fit(txt, "inter_sb", 72, 64, width - 40, 8); plan.append((kind, ls, f, int(f.size * 1.36), 0))
         elif kind == "them":
             f, ls = fit(f"“{txt}”", "serif_i", 54, 44, width, 4); plan.append((kind, ls, f, int(f.size * 1.2), 70))
         elif kind == "why":
             f, ls = fit(txt, "serif", 66, 52, width, 6); plan.append((kind, ls, f, int(f.size * 1.18), 0))
         elif kind == "script_name":
-            f = F("serif_i", 32); plan.append((kind, [txt], f, 44, 6))
+            f = F("serif_i", 36); plan.append((kind, [txt], f, 48, 8))
         elif kind == "script_them":
-            f, ls = fit(f"“{txt}”", "serif", 44, 38, width, 3); plan.append((kind, ls, f, int(f.size * 1.22), 44))
+            f, ls = fit(f"“{txt}”", "serif", 52, 42, width, 3); plan.append((kind, ls, f, int(f.size * 1.22), 50))
         elif kind == "script_you":
-            f, ls = fit(txt, "serif", 46, 38, width - 30, 4); plan.append((kind, ls, f, int(f.size * 1.36), 44))
+            f, ls = fit(txt, "inter_sb", 54, 42, width - 30, 5); plan.append((kind, ls, f, int(f.size * 1.36), 50))
     total = sum(len(ls) * lh + gap for _, ls, _, lh, gap in plan)
     top, bot = c.body
-    y = top + max(0, (bot - top - total) // 2)
+    # optical centre: a touch above the middle so the block sits balanced, not dropped
+    y = top + max(0, int((bot - top - total) * 0.44))
     for kind, ls, f, lh, gap in plan:
         yb = y + int(f.size * 0.82)          # first baseline
-        if kind == "bad":
+        if kind in ("bad", "bad_small"):
             strike_lines(c, X0 + 8, yb, ls, f, lh)
         elif kind in ("good", "script_you"):
             swipe_lines(c, X0 + 14, yb, ls, f, lh)
@@ -355,20 +359,23 @@ def card(c, p, rows):
     width = X1 - X0
     pad = 50
     inner = width - pad * 2
-    f_in, f_bad, f_good = F("serif", 44), F("serif", 46), F("serif", 48)
     head = []
     if p.get("card") == "email":
         head = ["To  " + p.get("card_to", ""), "Re  " + p.get("card_subject", "")]
     else:
         head = [p.get("card_from", "")]
-    laid = []
-    for who, txt, style in rows:
-        f = {"in": f_in, "bad": f_bad, "good": f_good}[style]
-        ls = wrap(smart(txt), f, inner - 40)
-        laid.append((who, ls, f, style, int(f.size * 1.34)))
-    h = pad + len(head) * 42 + 36 + sum(40 + len(ls) * lh + 40 for _, ls, _, _, lh in laid) + pad - 40
     top, bot = c.body
-    y0 = top + max(0, (bot - top - h) // 2)
+    for big in range(72, 46, -2):     # Jacob, Dec 13: bad and better lines Inter 64 to 72 where they fit
+        f_in, f_bad, f_good, f_small = F("serif", min(46, big - 18)), F("inter_m", big), F("inter_sb", big), F("inter_m", 36)
+        laid = []
+        for who, txt, style in rows:
+            f = {"in": f_in, "bad": f_bad, "good": f_good, "bad_small": f_small}[style]
+            ls = wrap(smart(txt), f, inner - 40)
+            laid.append((who, ls, f, style, int(f.size * (1.4 if style == "bad_small" else 1.34))))
+        h = pad + len(head) * 42 + 36 + sum((0 if who is None else 40) + len(ls) * lh + 40 for who, ls, _, _, lh in laid) + pad - 40
+        if h <= bot - top:
+            break
+    y0 = top + max(0, int((bot - top - h) * 0.44))
     # soft shadow, then the card
     sh = Image.new("L", c.img.size, 0)
     ImageDraw.Draw(sh).rounded_rectangle([X0 + 4, y0 + 14, X1 + 4, y0 + h + 14], radius=30, fill=60)
@@ -381,10 +388,11 @@ def card(c, p, rows):
     c.d.line([(X0 + pad, y + 10), (X1 - pad, y + 10)], fill=PAPER, width=2)
     y += 36
     for who, ls, f, style, lh in laid:
-        c.text((X0 + pad, y), who, F("inter_m", 24), TEXT_2, count=False)
-        y += 40
+        if who is not None:
+            c.text((X0 + pad, y), who, F("inter_m", 24), TEXT_2, count=False)
+            y += 40
         yb = y + int(f.size * 0.82)
-        if style == "bad":
+        if style in ("bad", "bad_small"):
             strike_lines(c, X0 + pad + 8, yb, ls, f, lh)
         elif style == "good":
             swipe_lines(c, X0 + pad + 14, yb, ls, f, lh)
@@ -437,14 +445,14 @@ def slides(p, H, picture):
         first = [(them, p["incoming"], "in")] if p.get("incoming") else []
         out.append(stack(paper(H), [("quote", p["quote"]), ("speaker", p["speaker"]), ("context", p["context"])]))
         out.append(card(paper(H), p, first + [("You, about to send", p["dont"], "bad")]))
-        out.append(card(paper(H), p, first + [("You", p["say"], "good")]))
+        out.append(card(paper(H), p, first + [("Not this", f"“{p['dont']}”", "bad_small"), ("You", p["say"], "good")]))
         out.append(card(paper(H), p, [(them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
         out.append(stack(paper(H), [("why", p["why"])]))
         out.append(card(paper(H), p, [("You", p["say"], "good"), (them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
     else:
         out.append(stack(paper(H), [("quote", p["quote"]), ("speaker", p["speaker"]), ("context", p["context"])]))
         out.append(stack(paper(H), [("bad", p["dont"])]))
-        out.append(stack(paper(H), [("good", p["say"])]))
+        out.append(stack(paper(H), [("bad_small", p["dont"]), ("good", p["say"])]))
         out.append(stack(paper(H), [("them", p["push_them"]), ("good", p["push_you"])]))
         out.append(stack(paper(H), [("why", p["why"])]))
         out.append(stack(paper(H), [("script_name", "You"), ("script_you", p["say"]), ("script_name", "Them"),
@@ -623,7 +631,7 @@ def render_reel(p, out_mp4, picture, voice_fn=None, music=None, workdir=None):
         c.text((X0 + 50, yb), txt_case(p["speaker"]), F("inter_m", 30), STRIKE_GRAY, anchor="ls", count=False)
 
     def dont_layer(c, prog):
-        f, ls = fit(f"\u201c{p['dont']}\u201d", "serif", 68, 54, X1 - X0 - 30, 5)
+        f, ls = fit(f"\u201c{p['dont']}\u201d", "inter_m", 72, 60, X1 - X0 - 30, 6)
         lh = int(f.size * 1.2)
         y0 = top_for(len(ls), lh) + int(f.size * 0.82)
         xh = f.getbbox("x", anchor="ls"); mid = (xh[1] + xh[3]) / 2
@@ -634,10 +642,10 @@ def render_reel(p, out_mp4, picture, voice_fn=None, music=None, workdir=None):
             c.text((X0 + 8, yy), ln, f, STRIKE_GRAY, anchor="ls")
             done = max(0.0, min(1.0, (prog * full - sum(widths[:i])) / widths[i]))
             if done > 0.02:
-                pen_strike(c.d, X0 - 2, X0 - 2 + widths[i] * done, yy + mid, ln)
+                pen_strike(c.d, X0 - 2, X0 - 2 + widths[i] * done, yy + mid, ln, width=max(3, round(f.size / 11)))
 
     def say_layer(c, prog):
-        f, ls = fit(p["say"], "serif", 68, 52, X1 - X0 - 40, 6)
+        f, ls = fit(p["say"], "inter_sb", 72, 58, X1 - X0 - 40, 7)
         lh = int(f.size * 1.32)
         y0 = top_for(len(ls), lh) + int(f.size * 0.82)
         n = len(ls)

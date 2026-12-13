@@ -2,9 +2,10 @@
 import json, sys
 
 SC = ("Cinematic film still, vertical {ar}. The picture must clearly show this exact situation: {scene}. "
-      "Framing rule for every cover: the main person is always in frame from the chest or waist up, seen from behind "
-      "or over the shoulder, head and shoulders clearly visible; other people in the scene can face the camera "
-      "(faces may show). Never just hands, never an empty room. Warm amber practical "
+      "Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. "
+      "The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. "
+      "Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far "
+      "out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical "
       "lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted "
       "desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the "
       "upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, "
@@ -54,7 +55,7 @@ P = [
       lead="Most raise talks are lost in the first sentence, before any number comes up.",
       story=["You finally booked the meeting.", "You sit down, and your manager waits.", "Your first words tell them if this is a request or a proposal."],
       tags=["#salarynegotiation", "#askforaraise", "#careeradvice", "#payraise"],
-      scene="a raise conversation. An employee sits across a desk from their manager in a glass office at dusk, holding one sheet of paper with a short list on it, sitting upright and ready to make a case, while the manager leans back and listens"),
+      scene="a raise conversation. Over-the-shoulder view from behind an employee sitting upright at a desk in a glass office at dusk, holding one sheet of paper with a short list on it; across the desk only the manager's torso, tie and folded hands are visible, the manager's head cut off by the top edge of the frame"),
  dict(date="2026-12-15", time="07:30", kind="carousel", template="script", series="WORDS THAT COST YOU", formula=4,
       style="A", keyword="THE SORRY TAX", subtitle="Why apologizing at work costs you",
       speaker="YOUR TEAM", quote="Oh good, you made it. We just started.",
@@ -68,10 +69,10 @@ P = [
       lead="Three sorries in a row don't make you look polite. They make the room look at you.",
       story=["You walk in late.", "Every head turns.", "What you say in the next five seconds sets how they see you all meeting."],
       tags=["#careeradvice", "#workplacetips", "#communicationskills", "#confidenceatwork"],
-      scene="someone arriving late to a meeting and apologizing. A person stands in the doorway of a meeting room with a coat over one arm and one hand raised in an apologetic gesture, while the colleagues seated at the long table have all turned to look at them; a wall clock is visible"),
+      scene="someone arriving late to a meeting and apologizing. Seen from behind, a person stands in the doorway of a meeting room with a coat over one arm and one hand raised in an apologetic gesture, facing into the room; the backs of the seated colleagues' heads and shoulders are in the foreground, out of focus; a wall clock is visible"),
  dict(date="2026-12-16", time="19:00", kind="reel", source="2026-12-14", formula=6,
       style="A", keyword="WHAT THEY HEAR", subtitle="when you ask 'any chance of a raise?'",
-      scene="asking timidly for a raise. An employee sits small and hunched across a desk from their manager in a glass office at dusk, shoulders raised, while the manager sits with arms crossed"),
+      scene="asking timidly for a raise. Seen from behind, an employee sits small and hunched in a chair facing a desk in a glass office at dusk, shoulders raised; across the desk only the manager's crossed arms and torso are visible, head cut off by the top edge of the frame"),
  dict(date="2026-12-17", time="07:30", kind="carousel", template="script", series="MONEY TALKS", formula=2,
       style="A", keyword="WHO PAYS FOR THE SALAD?", subtitle="When the group wants to split it evenly",
       speaker="YOUR FRIEND", quote="Let's just split it evenly, it's easier!",
@@ -85,7 +86,7 @@ P = [
       lead="Splitting evenly sounds fair until you see what you actually ordered.",
       story=["The bill lands in the middle of the table.", "Someone says the easy thing.", "Everyone nods, and your budget takes the hit."],
       tags=["#moneytalks", "#personalfinance", "#budgeting", "#moneytips"],
-      scene="splitting a restaurant bill evenly when you ordered the least. At a dinner table at night, the main person has only a small salad and a glass of water in front of them, while the friends around the table have steaks, big plates and cocktails, and a bill folder sits in the middle of the table"),
+      scene="splitting a restaurant bill evenly when you ordered the least. Close view over the main person's shoulder at a dinner table at night: their hands rest beside a small salad and a glass of water, while the friends' hands and plates of steak and cocktails fill the rest of the table, and a bill folder sits in the middle; no faces in frame, only shoulders, arms and hands"),
  dict(date="2026-12-18", time="19:00", kind="carousel", template="replyall", series="REPLY ALL", formula=7,
       style="A", keyword="STOP SAYING 'JUST CHECKING IN.'", subtitle="Say this instead",
       speaker="YOUR INBOX", quote="Invoice #208: two weeks overdue.",
@@ -104,7 +105,7 @@ P = [
       scene="a freelancer chasing an overdue invoice. A freelancer sits at a home desk at night facing a laptop with an email open (screen blurred), a printed invoice on the desk with a red circle stamp on it, a calendar on the wall"),
  dict(date="2026-12-19", time="07:30", kind="reel", source="2026-12-15", formula=6,
       style="A", keyword="WHAT THE ROOM HEARS", subtitle="when you open with three sorries",
-      scene="someone arriving late to a meeting while everyone stares. A person stands in a meeting room doorway, half stepping in, while everyone at the table has turned toward them"),
+      scene="someone arriving late to a meeting. Seen from behind, a person half steps into a meeting room doorway, their back to the camera; the long table inside is lined with seated colleagues shown only from the shoulders down, their heads out of frame or turned away, out of focus"),
  dict(date="2026-12-20", time="19:00", kind="carousel", template="script", series="ONE SENTENCE", formula=3,
       style="B", story_title="HIS MANAGER SAID 'THE BUDGET IS FROZEN.' WHAT HE SAID NEXT KEPT HIS RAISE ON THE TABLE.",
       highlight=["BUDGET IS FROZEN.'", "KEPT HIS RAISE"],
@@ -119,7 +120,7 @@ P = [
       lead="\"The budget is frozen\" sounds final. It usually isn't the end of the conversation.",
       story=["He walked in ready for a yes.", "He got a freeze instead.", "One calm sentence turned a no into a plan."],
       tags=["#askforaraise", "#careeradvice", "#salarynegotiation", "#careergrowth"],
-      scene="a manager telling an employee the budget is frozen. A man sits across a desk from his manager in a glass office at dusk while the manager closes a folder and slides it aside; snow is falling over the city outside the window"),
+      scene="a manager telling an employee the budget is frozen. Over-the-shoulder view from behind a man sitting at a desk in a glass office at dusk; across the desk only the manager's hands are visible, closing a folder and sliding it aside, the manager's head out of frame; snow falls over the city outside the window"),
  dict(date="2026-12-21", time="07:30", kind="carousel", template="script", series="THE RAISE ROOM", formula=5,
       style="A", keyword="THE ONE REPLY", subtitle="that decides your job offer",
       speaker="THE RECRUITER", quote="We'd love to offer you the role! How does that sound?",
@@ -147,7 +148,7 @@ P = [
       lead="\"No worries\" is the nicest way to sign up for a late night.",
       story=["Your coworker forgot the handoff.", "You want to be kind.", "So you say the two words that move their deadline onto your evening."],
       tags=["#workplacetips", "#boundariesatwork", "#careeradvice", "#communicationskills"],
-      scene="a coworker apologizing for a missed handoff. A person sits at their desk in an office in the afternoon looking up at a coworker who stands beside the desk with a hand on their chest in an apologetic gesture, an unfinished presentation on the monitor"),
+      scene="a coworker apologizing for a missed handoff. Seen from behind, a person sits at their desk in an office in the afternoon, turned slightly toward a coworker who stands beside the desk shown only from the chest down with a hand on their chest in an apologetic gesture; an unfinished presentation on the monitor (screen blurred)"),
  dict(date="2026-12-23", time="07:30", kind="reel", source="2026-12-21", formula=2,
       style="A", keyword="WHO SPEAKS FIRST?", subtitle="The moment the offer lands",
       scene="the moment a job offer lands on a phone call. A person stands at a kitchen counter at night with a phone to their ear, other hand flat on the counter, taking a breath before replying"),
@@ -164,7 +165,7 @@ P = [
       lead="Saying no to family about money feels impossible until you have the words.",
       story=["The text comes in late at night.", "You know how the last loan went.", "You want to help without starting it all again."],
       tags=["#moneytalks", "#familyandmoney", "#boundaries", "#personalfinance"],
-      scene="a family member asking to borrow money by text. A person sits on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a framed family photo on the side table"),
+      scene="a family member asking to borrow money by text. Over-the-shoulder view from behind a person on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a warm lamp on the side table"),
  dict(date="2026-12-25", time="07:30", kind="carousel", template="replyall", series="REPLY ALL", formula=6,
       style="A", keyword="WHAT YOUR BOSS HEARS", subtitle="when you reply 'sure, I can do that'",
       speaker="YOUR BOSS", quote="Can you take on the January launch too? Need it by Friday.",
@@ -179,7 +180,7 @@ P = [
       lead="\"Sure, I can do that\" sounds like a yes. Your boss hears \"I have room for more.\"",
       story=["Your plate is already full.", "A new project shows up in chat.", "The fastest reply is the one that costs you every weekend this month."],
       tags=["#workplacetips", "#careeradvice", "#worklifebalance", "#managingup"],
-      scene="a boss piling one more project on a full plate. An employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message, while the boss is visible through a glass office wall in the background"),
+      scene="a boss piling one more project on a full plate. Seen from behind, an employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message; a hand reaches in from the edge of the frame dropping one more thick folder on the pile, the boss's body out of frame"),
  dict(date="2026-12-26", time="19:00", kind="reel", source="2026-12-22", formula=4,
       style="A", keyword="THE NO-WORRIES TRAP", subtitle="How being nice turns into staying late",
       scene="being too nice at work and staying late. A person sits alone at their desk in an empty dark open-plan office at night, coat still on the chair, every other desk dark, a wall clock showing late"),
@@ -197,7 +198,7 @@ P = [
       lead="\"Can you do it cheaper?\" is a test. The first answer sets every price after it.",
       story=["She priced the project fairly.", "The client loved it and asked for less.", "One sentence kept the rate and the client."],
       tags=["#freelancing", "#pricing", "#smallbusiness", "#freelancetips"],
-      scene="a client asking a freelancer to lower her price. A woman freelancer sits upright across a cafe table from a client at dusk; the client slides a printed proposal back across the table with a pen on it"),
+      scene="a client asking a freelancer to lower her price. Over-the-shoulder view from behind a woman freelancer sitting upright at a cafe table at dusk; across the table only the client's hands are visible, sliding a printed proposal back toward her with a pen on it, the client's head out of frame"),
 ]
 
 
