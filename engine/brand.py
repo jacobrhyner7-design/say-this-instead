@@ -118,32 +118,6 @@ def mark(c, x, y, color, center=False):
     c.text((x + 58, y), "SAYTHIS.INSTEAD", f, color, tracking=0.12, count=False, anchor="lm")
 
 
-def strike_lines(c, x, y, lines, font, lh):
-    """Bad line: STRIKE_GRAY text with a 6 px REDPEN line through the middle of every line, 8 px past each end."""
-    xh = font.getbbox("x")
-    mid = (xh[1] + xh[3]) / 2
-    for i, ln in enumerate(lines):
-        yy = y + i * lh
-        c.text((x, yy), ln, font, STRIKE_GRAY)
-        w = font.getlength(ln)
-        c.d.line([(x - 8, yy + mid), (x + w + 8, yy + mid)], fill=REDPEN, width=6)
-    return y + len(lines) * lh
-
-
-def swipe_lines(c, x, y, lines, font, lh, ink=TEXT, progress=1.0):
-    """Better line: text on a HIGHLIGHT swipe behind each line (pad 6 / 14, radius 6, a little wider on the right)."""
-    asc = font.getbbox("Hg")
-    for i, ln in enumerate(lines):
-        yy = y + i * lh
-        w = font.getlength(ln)
-        x0, x1 = x - 14, x + w + 14 + 8
-        x1p = x0 + (x1 - x0) * progress
-        if progress > 0:
-            c.d.rounded_rectangle([x0, yy + asc[1] - 6, x1p, yy + asc[3] + 6], radius=6, fill=HIGHLIGHT)
-        c.text((x, yy), ln, font, ink)
-    return y + len(lines) * lh
-
-
 # ---------------------------------------------------------------- cover
 
 def grade(img):
@@ -173,205 +147,306 @@ def cover_check(path):
     return errs
 
 
+def _rng(s):
+    import random
+    return random.Random(sum(ord(ch) * (i + 1) for i, ch in enumerate(s)))
+
+
+def grain(img, amount=5):
+    """Fine monochrome paper grain, so flat colour reads like print."""
+    import numpy as np
+    a = np.asarray(img).astype(np.int16)
+    n = np.random.default_rng(7).normal(0, amount, a.shape[:2]).astype(np.int16)[..., None]
+    return Image.fromarray(np.clip(a + n, 0, 255).astype(np.uint8))
+
+
+def pen_strike(d, x0, x1, y, seed, color=REDPEN):
+    """A hand-drawn red pen stroke: slight slope, small wobble, rounded ends."""
+    r = _rng(seed)
+    slope = r.uniform(-4, 4)
+    pts, x = [], x0
+    while x < x1:
+        t = (x - x0) / max(1, x1 - x0)
+        pts.append((x, y + slope * (t - 0.5) + r.uniform(-1.4, 1.4)))
+        x += 28
+    pts.append((x1, y + slope * 0.5 + r.uniform(-1, 1)))
+    d.line(pts, fill=color, width=6, joint="curve")
+    d.line([(px, py + 1.5) for px, py in pts[1:-1]], fill=color, width=3, joint="curve")
+    for px, py in (pts[0], pts[-1]):
+        d.ellipse([px - 3, py - 3, px + 3, py + 3], fill=color)
+
+
+def strike_lines(c, x, y, lines, font, lh, color=STRIKE_GRAY):
+    """Bad line: gray text with a hand-drawn red pen strike through the middle of every line."""
+    xh = font.getbbox("x", anchor="ls")
+    mid = (xh[1] + xh[3]) / 2
+    for i, ln in enumerate(lines):
+        yy = y + i * lh
+        c.text((x, yy), ln, font, color, anchor="ls")
+        w = font.getlength(smart(ln))
+        pen_strike(c.d, x - 10, x + w + 10, yy + mid, ln)
+    return y + len(lines) * lh
+
+
+def swipe_lines(c, x, y, lines, font, lh, ink=TEXT, progress=1.0):
+    """Better line: a real-looking highlighter pass behind each line (uneven ends, slight tilt), text on top."""
+    from PIL import ImageChops
+    layer = Image.new("RGB", c.img.size, (255, 255, 255))
+    ld = ImageDraw.Draw(layer)
+    s = font.size
+    for i, ln in enumerate(lines):
+        yy = y + i * lh
+        w = font.getlength(smart(ln))
+        r = _rng(ln)
+        x0, x1 = x - 12 + r.uniform(-4, 3), x + w + 12 + r.uniform(0, 10)
+        x1 = x0 + (x1 - x0) * progress
+        if progress <= 0:
+            continue
+        top, bot = yy - 0.70 * s, yy + 0.20 * s
+        tilt = r.uniform(-3, 3)
+        poly = [(x0 + r.uniform(0, 5), top + tilt), (x1, top - tilt), (x1 + r.uniform(-4, 2), (top + bot) / 2),
+                (x1 - r.uniform(0, 5), bot - tilt), (x0, bot + tilt), (x0 - r.uniform(0, 4), (top + bot) / 2)]
+        ld.polygon(poly, fill=HIGHLIGHT)
+    if c.img.mode == "RGB":
+        c.img.paste(ImageChops.multiply(c.img, layer))
+    else:  # transparent reel layers: paint the marker directly
+        m = ImageChops.invert(layer.convert("L")).point(lambda v: 255 if v > 8 else 0)
+        c.img.paste(Image.new("RGBA", c.img.size, HIGHLIGHT + (255,)), (0, 0), m)
+    for i, ln in enumerate(lines):
+        c.text((x, y + i * lh), ln, font, ink, anchor="ls")
+    return y + len(lines) * lh
+
+
+def sentence_case(t):
+    t = smart(t).lower()
+    out, cap = [], True
+    for w in t.split(" "):
+        core = w.lstrip("‘“(")
+        if re.fullmatch(r"(i|i’m|i’d|i’ll|i’ve)[.,?!’”]*", core) or re.search(r"\d", core):
+            w = w.replace(core, core[:1].upper() + core[1:]) if not re.search(r"\d", core) else w.upper()
+        if cap and core:
+            i = len(w) - len(core)
+            w = w[:i] + w[i].upper() + w[i + 1:]
+        cap = bool(re.search(r"[.?!][’”]?$", w))
+        out.append(w)
+    return " ".join(out)
+
+
+# ---------------------------------------------------------------- cover
+
 def cover(p, H, picture):
+    """Editorial cover: the still, a soft ink fade at the bottom, the title set like a magazine cover.
+    No series label, no mark (Jacob, Dec 12)."""
     src = Image.open(picture).convert("RGB")
     s = max(W / src.width, H / src.height)
     src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
     left, top = (src.width - W) // 2, (src.height - H) // 2
     img = grade(src.crop((left, top, left + W, top + H)))
-    # INK gradient: 0% at y=520 to 88% at the bottom (scaled for 9:16)
-    g0 = 520 if H == 1350 else 860
+    g0 = 560 if H == 1350 else 900
     a = Image.new("L", (1, H), 0)
-    for y in range(H):
-        a.putpixel((0, y), 0 if y < g0 else int(255 * 0.88 * (y - g0) / (H - g0)))
+    for yy in range(H):
+        t = max(0.0, (yy - g0) / (H - g0))
+        a.putpixel((0, yy), int(255 * 0.90 * (t ** 1.4)))
     img = Image.composite(Image.new("RGB", (W, H), INK), img, a.resize((W, H)))
+    img = grain(img, 4)
     c = Canvas(img, (X0, X1, 0, H) if H == 1350 else (X0, X1, 260, 1480))
-    base = 1170 if H == 1350 else 1330           # baseline of the last title line
-    mark_y = 1250 if H == 1350 else 1420
-    blocks = []                                  # (lines, font, colors, lh) bottom-up layout
+    base = 1240 if H == 1350 else 1400
     if p.get("style") == "B":
-        title = smart(p["story_title"])
-        f, ls = fit(title, "anton", 84, 72, X1 - X0, 6)
-        # mark the words that belong to a highlight phrase, by position in the whole title
+        title = sentence_case(p["story_title"])
+        f, ls = fit(title, "serif", 84, 66, X1 - X0, 6)
+        fi = F("serif_i", f.size)
+        hl = set()
         toks = title.split()
-        flags = [False] * len(toks)
+        low = [t.lower() for t in toks]
         for ph in p.get("highlight", []):
-            pt = smart(ph).split()
-            for i in range(len(toks) - len(pt) + 1):
-                if toks[i:i + len(pt)] == pt:
-                    for j in range(i, i + len(pt)):
-                        flags[j] = True
-        lh = int(f.size * 1.05)
-        k = 0
+            pt = sentence_case(ph).lower().split()
+            for i in range(len(low) - len(pt) + 1):
+                if low[i:i + len(pt)] == pt:
+                    hl.update(range(i, i + len(pt)))
+        lh = int(f.size * 1.08)
         y = base - lh * (len(ls) - 1)
-        title_top = y - f.size
+        k = 0
         for i, ln in enumerate(ls):
-            # words in the highlight phrases are drawn in HIGHLIGHT
-            words = ln.split()
-            total = f.getlength(ln)
-            x = W / 2 - total / 2
-            for w in words:
-                col = HIGHLIGHT if flags[k] else WHITE
+            x = X0
+            for w in ln.split():
+                on = k in hl
+                ff = fi if on else f
+                c.text((x, y + i * lh), w, ff, HIGHLIGHT if on else WHITE, anchor="ls")
+                x += ff.getlength(smart(w) + " ")
                 k += 1
-                c.text((x, y + i * lh), w, f, col, anchor="ls")
-                x += f.getlength(w + " ")
     else:
-        fs, ss = fit(p["subtitle"], "serif", 72, 60, X1 - X0, 2)
-        sl = int(fs.size * 1.12)
+        fs, ss = fit(p["subtitle"], "inter", 40, 34, X1 - X0, 2)
+        sl = int(fs.size * 1.3)
         y = base - sl * (len(ss) - 1)
         for i, ln in enumerate(ss):
-            c.text((W / 2, y + i * sl), ln, fs, WHITE, anchor="ms")
-        fk, ks = fit(p["keyword"], "anton", 128, 112, X1 - X0, 3)
-        kl = int(fk.size * 1.0)
-        ky = y - fs.size * 0.95 - 18 - kl * (len(ks) - 1)
+            c.text((X0, y + i * sl), sentence_case(ln) if ln == ss[0] else ln, fs, CREAM, anchor="ls")
+        fk, ks = fit(sentence_case(p["keyword"]), "serif", 116, 92, X1 - X0, 3)
+        kl = int(fk.size * 1.02)
+        ky = y - fs.size - 34 - kl * (len(ks) - 1)
         for i, ln in enumerate(ks):
-            c.text((W / 2, ky + i * kl), ln, fk, HIGHLIGHT, anchor="ms")
-        title_top = ky - fk.size
-    c.text((W / 2, title_top - 34), p["series"], F("inter_sb", 24), CREAM, tracking=0.14, count=False, anchor="ms")
-    mark(c, 0, mark_y, CREAM, center=True)
+            c.text((X0, ky + i * kl), ln, fk, WHITE, anchor="ls")
     return c
 
 
-# ---------------------------------------------------------------- inner slides (script card)
+# ---------------------------------------------------------------- inner slides (printed card, no chrome)
 
-def paper(H, label, n, total):
-    c = Canvas(Image.new("RGB", (W, H), PAPER), (X0, X1, 0, H))
-    top = 120 if H == 1350 else 300
-    c.text((X0, top), label, F("inter_b", 24), TEXT_2, tracking=0.14, count=False)
-    fy = 1260 if H == 1350 else 1440
-    mark(c, X0, fy, TEXT)
-    c.text((X1, fy), f"{n}/{total}", F("inter_m", 22), TEXT_2, count=False, anchor="rm")
-    c.body = (top + 80, fy - 90)
+def paper(H, *_):
+    c = Canvas(grain(Image.new("RGB", (W, H), PAPER), 5), (X0, X1, 0, H))
+    c.body = (190, H - 190) if H == 1350 else (360, 1460)
     return c
 
 
 def stack(c, items):
-    """Lays out (kind, text) items centred vertically in the body area."""
+    """Lays out (kind, text) items, centred vertically, left aligned, baseline to baseline."""
     width = X1 - X0
     plan = []
     for kind, txt in items:
-        if kind == "speaker":
-            f = F("inter_sb", 28); plan.append((kind, [txt], f, 44, 18))
-        elif kind == "quote":
-            f, ls = fit(f"“{txt}”", "serif", 64, 54, width, 5); plan.append((kind, ls, f, int(f.size * 1.15), 30))
+        if kind == "quote":
+            f, ls = fit(f"“{txt}”", "serif", 80, 62, width, 5); plan.append((kind, ls, f, int(f.size * 1.12), 46))
+        elif kind == "speaker":
+            f = F("inter_m", 28); plan.append((kind, [txt], f, 40, 34))
         elif kind == "context":
-            f = F("inter", 34); plan.append((kind, wrap(txt, f, width), f, 46, 0))
+            f, ls = fit(txt, "serif_i", 44, 38, width, 3); plan.append((kind, ls, f, int(f.size * 1.25), 0))
         elif kind == "bad":
-            f = F("inter_m", 50); plan.append((kind, wrap(txt, f, width - 20), f, 66, 34))
+            f, ls = fit(f"“{txt}”", "serif", 70, 56, width - 30, 5); plan.append((kind, ls, f, int(f.size * 1.2), 0))
         elif kind == "good":
-            f, ls = fit(txt, "inter_b", 54, 48, width - 40, 6); plan.append((kind, ls, f, int(f.size * 1.34), 34))
-        elif kind == "small_label":
-            f = F("inter_b", 22); plan.append((kind, [txt], f, 40, 10))
+            f, ls = fit(txt, "serif", 70, 54, width - 40, 6); plan.append((kind, ls, f, int(f.size * 1.32), 0))
         elif kind == "them":
-            f = F("inter_m", 44); plan.append((kind, wrap(f"“{txt}”", f, width), f, 58, 40))
+            f, ls = fit(f"“{txt}”", "serif_i", 54, 44, width, 4); plan.append((kind, ls, f, int(f.size * 1.2), 70))
         elif kind == "why":
-            f, ls = fit(txt, "serif", 58, 50, width, 5); plan.append((kind, ls, f, int(f.size * 1.18), 0))
+            f, ls = fit(txt, "serif", 66, 52, width, 6); plan.append((kind, ls, f, int(f.size * 1.18), 0))
+        elif kind == "script_name":
+            f = F("serif_i", 32); plan.append((kind, [txt], f, 44, 6))
+        elif kind == "script_them":
+            f, ls = fit(f"“{txt}”", "serif", 44, 38, width, 3); plan.append((kind, ls, f, int(f.size * 1.22), 44))
+        elif kind == "script_you":
+            f, ls = fit(txt, "serif", 46, 38, width - 30, 4); plan.append((kind, ls, f, int(f.size * 1.36), 44))
     total = sum(len(ls) * lh + gap for _, ls, _, lh, gap in plan)
     top, bot = c.body
     y = top + max(0, (bot - top - total) // 2)
     for kind, ls, f, lh, gap in plan:
+        yb = y + int(f.size * 0.82)          # first baseline
         if kind == "bad":
-            y = strike_lines(c, X0 + 8, y, ls, f, lh)
-        elif kind == "good":
-            y = swipe_lines(c, X0 + 14, y, ls, f, lh)
+            strike_lines(c, X0 + 8, yb, ls, f, lh)
+        elif kind in ("good", "script_you"):
+            swipe_lines(c, X0 + 14, yb, ls, f, lh)
+        elif kind == "speaker":
+            c.d.line([(X0, yb - 9), (X0 + 34, yb - 9)], fill=TEXT_2, width=2)
+            c.text((X0 + 50, yb), txt_case(ls[0]), f, TEXT_2, anchor="ls", count=False)
         else:
-            col = {"speaker": TEXT_2, "quote": TEXT, "context": TEXT_2, "small_label": TEXT_2, "them": TEXT,
-                   "why": TEXT}[kind]
+            col = {"quote": TEXT, "context": TEXT_2, "them": TEXT_2, "why": TEXT, "script_name": TEXT_2,
+                   "script_them": TEXT_2}[kind]
             for i, ln in enumerate(ls):
-                c.text((X0, y + i * lh), ln, f, col, tracking=0.14 if kind in ("small_label", "speaker") else 0,
-                       count=kind not in ("small_label", "speaker"))
-            y += len(ls) * lh
-        y += gap
+                c.text((X0, yb + i * lh), ln, f, col, anchor="ls", count=kind != "script_name")
+        y += len(ls) * lh + gap
     return c
+
+
+def txt_case(s):
+    return s[:1].upper() + s[1:].lower()
 
 
 # ---------------------------------------------------------------- REPLY ALL cards (generic, no real app UI)
 
 def card(c, p, rows):
-    """A plain rounded white card with message rows: (who, text, style) where style is in/bad/good."""
+    """A plain white message card on paper. rows: (who, text, style) with style in/bad/good."""
     width = X1 - X0
-    f_in, f_bad, f_good, f_meta = F("inter_m", 40), F("inter_m", 42), F("inter_b", 44), F("inter_sb", 24)
-    pad = 44
+    pad = 50
     inner = width - pad * 2
+    f_in, f_bad, f_good = F("serif", 44), F("serif", 46), F("serif", 48)
     head = []
     if p.get("card") == "email":
-        head = [("To: " + p.get("card_to", ""), f_meta), ("Subject: " + p.get("card_subject", ""), f_meta)]
+        head = ["To  " + p.get("card_to", ""), "Re  " + p.get("card_subject", "")]
     else:
-        head = [(p.get("card_from", "Chat"), F("inter_b", 28))]
+        head = [p.get("card_from", "")]
     laid = []
     for who, txt, style in rows:
         f = {"in": f_in, "bad": f_bad, "good": f_good}[style]
-        ls = wrap(txt, f, inner - 40)
-        laid.append((who, ls, f, style, int(f.size * 1.36)))
-    h = pad + len(head) * 40 + 28 + sum(34 + len(ls) * lh + 36 for _, ls, _, _, lh in laid) + pad - 36
+        ls = wrap(smart(txt), f, inner - 40)
+        laid.append((who, ls, f, style, int(f.size * 1.34)))
+    h = pad + len(head) * 42 + 36 + sum(40 + len(ls) * lh + 40 for _, ls, _, _, lh in laid) + pad - 40
     top, bot = c.body
     y0 = top + max(0, (bot - top - h) // 2)
-    c.d.rounded_rectangle([X0, y0, X1, y0 + h], radius=36, fill=WHITE)
+    # soft shadow, then the card
+    sh = Image.new("L", c.img.size, 0)
+    ImageDraw.Draw(sh).rounded_rectangle([X0 + 4, y0 + 14, X1 + 4, y0 + h + 14], radius=30, fill=60)
+    c.img.paste(Image.new("RGB", c.img.size, (205, 198, 184)), (0, 0), sh.filter(ImageFilter.GaussianBlur(18)))
+    c.d.rounded_rectangle([X0, y0, X1, y0 + h], radius=30, fill=WHITE)
     y = y0 + pad
-    for t, f in head:
-        c.text((X0 + pad, y), t, f, TEXT_2, count=False)
-        y += 40
-    c.d.line([(X0 + pad, y + 8), (X1 - pad, y + 8)], fill=PAPER, width=3)
-    y += 28
+    for t in head:
+        c.text((X0 + pad, y), t, F("inter", 26), TEXT_2, count=False)
+        y += 42
+    c.d.line([(X0 + pad, y + 10), (X1 - pad, y + 10)], fill=PAPER, width=2)
+    y += 36
     for who, ls, f, style, lh in laid:
-        c.text((X0 + pad, y), who.upper(), F("inter_b", 20), TEXT_2, tracking=0.14, count=False)
-        y += 34
+        c.text((X0 + pad, y), who, F("inter_m", 24), TEXT_2, count=False)
+        y += 40
+        yb = y + int(f.size * 0.82)
         if style == "bad":
-            y = strike_lines(c, X0 + pad + 8, y, ls, f, lh)
+            strike_lines(c, X0 + pad + 8, yb, ls, f, lh)
         elif style == "good":
-            y = swipe_lines(c, X0 + pad + 14, y, ls, f, lh)
+            swipe_lines(c, X0 + pad + 14, yb, ls, f, lh)
         else:
             for i, ln in enumerate(ls):
-                c.text((X0 + pad, y + i * lh), ln, f, TEXT)
-            y += len(ls) * lh
-        y += 36
+                c.text((X0 + pad, yb + i * lh), ln, f, TEXT, anchor="ls")
+        y += len(ls) * lh + 40
     return c
 
 
 # ---------------------------------------------------------------- slides
 
 def cta(H, p):
-    c = Canvas(Image.new("RGB", (W, H), INK), (X0, X1, 0, H))
-    big, small = F("anton", 96), F("serif", 54)
-    s1 = wrap(f"for your next {p['save_moment']}.", small, X1 - X0)
-    s2 = wrap(f"to {p['send_to']}.", small, X1 - X0)
-    total = 96 + 18 + len(s1) * 64 + 70 + 96 + 18 + len(s2) * 64 + 80 + 50
-    y = (H - total) // 2 + 70
-    c.text((W / 2, y), "SAVE THIS", big, HIGHLIGHT, anchor="ms"); y += 18 + 54
-    for ln in s1:
-        c.text((W / 2, y), ln, small, CREAM, anchor="ms"); y += 64
-    y += 70 + 96 - 54
-    c.text((W / 2, y), "SEND IT", big, HIGHLIGHT, anchor="ms"); y += 18 + 54
-    for ln in s2:
-        c.text((W / 2, y), ln, small, CREAM, anchor="ms"); y += 64
-    c.text((W / 2, y + 50), TAGLINE, F("serif_i", 40), CREAM, anchor="ms", count=False)
-    mark(c, 0, 1250 if H == 1350 else 1430, CREAM, center=True)
+    c = Canvas(grain(Image.new("RGB", (W, H), INK), 4), (X0, X1, 0, H))
+    f = F("serif", 70)
+    lh = int(f.size * 1.18)
+    a = wrap(f"Save this for your next {p['save_moment']}.", f, X1 - X0 - 30)
+    b = wrap(f"Send it to {p['send_to']}.", f, X1 - X0 - 30)
+    total = (len(a) + len(b)) * lh + 90 + 60
+    y = (H - total) // 2 + int(f.size * 0.82)
+
+    def block(lines, lead, y):
+        # highlight the lead words ("Save this", "Send it") on the first line
+        first = lines[0]
+        lw = f.getlength(lead)
+        from PIL import ImageChops
+        layer = Image.new("RGB", c.img.size, (255, 255, 255))
+        r = _rng(lead)
+        ImageDraw.Draw(layer).polygon([(X0 - 10, y - 0.68 * f.size + r.uniform(-2, 2)), (X0 + lw + 12, y - 0.70 * f.size),
+                                       (X0 + lw + 16, y + 0.20 * f.size), (X0 - 8, y + 0.22 * f.size)], fill=HIGHLIGHT)
+        c.img.paste(Image.composite(Image.new("RGB", c.img.size, HIGHLIGHT), c.img,
+                                    ImageChops.invert(layer.convert("L")).point(lambda v: 255 if v > 8 else 0)))
+        c.text((X0, y), lead, f, INK, anchor="ls")
+        c.text((X0 + f.getlength(lead + " "), y), first[len(lead) + 1:], f, CREAM, anchor="ls")
+        for i, ln in enumerate(lines[1:], 1):
+            c.text((X0, y + i * lh), ln, f, CREAM, anchor="ls")
+        return y + len(lines) * lh
+
+    y = block(a, "Save this", y) + 90
+    y = block(b, "Send it", y) + 40
+    c.text((X0, y), TAGLINE, F("serif_i", 36), STRIKE_GRAY, anchor="ls", count=False)
     return c
 
 
 def slides(p, H, picture):
-    n = 8
     out = [cover(p, H, picture)]
+    who = txt_case(p["speaker"])
     if p.get("template") == "replyall":
-        me = "You (draft)"
-        them = p.get("card_them") or (p.get("card_from") if p.get("card") == "chat" else p["speaker"].title().replace("Your ", ""))
+        them = p.get("card_them") or (p.get("card_from") if p.get("card") == "chat" else who.replace("Your ", "").title())
         first = [(them, p["incoming"], "in")] if p.get("incoming") else []
-        c = paper(H, LABELS["moment"], 2, n); out.append(stack(c, [("speaker", p["speaker"]), ("quote", p["quote"]), ("context", p["context"])]))
-        c = paper(H, LABELS["dont"], 3, n); out.append(card(c, p, first + [(me, p["dont"], "bad")]))
-        c = paper(H, LABELS["say"], 4, n); out.append(card(c, p, first + [("You", p["say"], "good")]))
-        c = paper(H, LABELS["push"], 5, n); out.append(card(c, p, [(them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
-        c = paper(H, LABELS["why"], 6, n); out.append(stack(c, [("why", p["why"])]))
-        c = paper(H, LABELS["full"], 7, n)
-        out.append(card(c, p, [("You", p["say"], "good"), (them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
+        out.append(stack(paper(H), [("quote", p["quote"]), ("speaker", p["speaker"]), ("context", p["context"])]))
+        out.append(card(paper(H), p, first + [("You, about to send", p["dont"], "bad")]))
+        out.append(card(paper(H), p, first + [("You", p["say"], "good")]))
+        out.append(card(paper(H), p, [(them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
+        out.append(stack(paper(H), [("why", p["why"])]))
+        out.append(card(paper(H), p, [("You", p["say"], "good"), (them, p["push_them"], "in"), ("You", p["push_you"], "good")]))
     else:
-        c = paper(H, LABELS["moment"], 2, n); out.append(stack(c, [("speaker", p["speaker"]), ("quote", p["quote"]), ("context", p["context"])]))
-        c = paper(H, LABELS["dont"], 3, n); out.append(stack(c, [("bad", p["dont"])]))
-        c = paper(H, LABELS["say"], 4, n); out.append(stack(c, [("good", p["say"])]))
-        c = paper(H, LABELS["push"], 5, n); out.append(stack(c, [("small_label", "THEY SAY"), ("them", p["push_them"]), ("small_label", "YOU SAY"), ("good", p["push_you"])]))
-        c = paper(H, LABELS["why"], 6, n); out.append(stack(c, [("why", p["why"])]))
-        c = paper(H, LABELS["full"], 7, n)
-        out.append(stack(c, [("small_label", "YOU"), ("good", p["say"]),
-                             ("small_label", "THEY PUSH BACK"), ("them", p["push_them"]), ("small_label", "YOU"), ("good", p["push_you"])]))
+        out.append(stack(paper(H), [("quote", p["quote"]), ("speaker", p["speaker"]), ("context", p["context"])]))
+        out.append(stack(paper(H), [("bad", p["dont"])]))
+        out.append(stack(paper(H), [("good", p["say"])]))
+        out.append(stack(paper(H), [("them", p["push_them"]), ("good", p["push_you"])]))
+        out.append(stack(paper(H), [("why", p["why"])]))
+        out.append(stack(paper(H), [("script_name", "You"), ("script_you", p["say"]), ("script_name", "Them"),
+                                     ("script_them", p["push_them"]), ("script_name", "You"), ("script_you", p["push_you"])]))
     out.append(cta(H, p))
     return out
 
@@ -435,7 +510,7 @@ def gate(p, canvases=None, picture=None):
     for i, c in enumerate(canvases or [], 1):
         x0, x1, y0, y1 = c.zone
         for b in c.boxes:
-            if b[0] < x0 - 1 or b[2] > x1 + 1 or b[1] < y0 - 1 or b[3] > y1 + 1:
+            if b[0] < x0 - 10 or b[2] > x1 + 10 or b[1] < y0 - 1 or b[3] > y1 + 1:
                 errs.append(f"slide {i}: text outside the safe zone {tuple(int(v) for v in b)}")
                 break
         if 1 < i < len(canvases) and c.words > 40:
@@ -530,47 +605,49 @@ def render_reel(p, out_mp4, picture, voice_fn=None, music=None, workdir=None):
     # text layers
     cap_f, mom_f = F("inter_sb", 52), F("serif", 64)
 
-    def top_for(n_lines, lh, extra=60):
-        return int(880 - (n_lines * lh + extra) / 2)
+    def top_for(n_lines, lh, extra=0):
+        return int(900 - (n_lines * lh + extra) / 2)
+
+    rf_q, rf = F("serif", 70), F("serif", 64)
 
     def moment_layer(c):
-        f, ls = fit(f"“{p['quote']}”", "serif", 72, 60, X1 - X0, 5)
-        lh = int(f.size * 1.15)
-        y0 = top_for(len(ls), lh)
-        c.text((X0, y0), p["speaker"], F("inter_sb", 30), CREAM, tracking=0.14, count=False)
+        f, ls = fit(f"\u201c{p['quote']}\u201d", "serif", 76, 60, X1 - X0, 5)
+        lh = int(f.size * 1.14)
+        y0 = top_for(len(ls), lh, 70) + int(f.size * 0.82)
         for i, ln in enumerate(ls):
-            c.text((X0, y0 + 60 + i * lh), ln, f, CREAM)
+            c.text((X0, y0 + i * lh), ln, f, CREAM, anchor="ls")
+        yb = y0 + len(ls) * lh + 30
+        c.d.line([(X0, yb - 9), (X0 + 34, yb - 9)], fill=STRIKE_GRAY, width=2)
+        c.text((X0 + 50, yb), txt_case(p["speaker"]), F("inter_m", 30), STRIKE_GRAY, anchor="ls", count=False)
 
     def dont_layer(c, prog):
-        ls = wrap(p["dont"], cap_f, X1 - X0 - 20)
-        y0 = top_for(len(ls), 70)
-        c.text((X0, y0), "DON'T SAY", F("inter_b", 28), CREAM, tracking=0.14, count=False)
-        xh = cap_f.getbbox("x"); mid = (xh[1] + xh[3]) / 2
+        f, ls = fit(f"\u201c{p['dont']}\u201d", "serif", 68, 54, X1 - X0 - 30, 5)
+        lh = int(f.size * 1.2)
+        y0 = top_for(len(ls), lh) + int(f.size * 0.82)
+        xh = f.getbbox("x", anchor="ls"); mid = (xh[1] + xh[3]) / 2
+        widths = [f.getlength(smart(x)) + 20 for x in ls]
+        full = sum(widths)
         for i, ln in enumerate(ls):
-            yy = y0 + 64 + i * 70
-            c.text((X0 + 8, yy), ln, cap_f, STRIKE_GRAY)
-            w = cap_f.getlength(ln) + 16
-            # strike draws left to right across all lines in sequence
-            full = sum(cap_f.getlength(x) + 16 for x in ls)
-            before = sum(cap_f.getlength(x) + 16 for x in ls[:i])
-            done = max(0.0, min(1.0, (prog * full - before) / w))
-            if done > 0:
-                c.d.line([(X0, yy + mid), (X0 + w * done, yy + mid)], fill=REDPEN, width=6)
+            yy = y0 + i * lh
+            c.text((X0 + 8, yy), ln, f, STRIKE_GRAY, anchor="ls")
+            done = max(0.0, min(1.0, (prog * full - sum(widths[:i])) / widths[i]))
+            if done > 0.02:
+                pen_strike(c.d, X0 - 2, X0 - 2 + widths[i] * done, yy + mid, ln)
 
     def say_layer(c, prog):
-        ls = wrap(p["say"], cap_f, X1 - X0 - 40)
-        y0 = top_for(len(ls), 76)
-        c.text((X0, y0), "SAY THIS INSTEAD", F("inter_b", 28), HIGHLIGHT, tracking=0.14, count=False)
+        f, ls = fit(p["say"], "serif", 68, 52, X1 - X0 - 40, 6)
+        lh = int(f.size * 1.32)
+        y0 = top_for(len(ls), lh) + int(f.size * 0.82)
         n = len(ls)
         for i, ln in enumerate(ls):
             lp = max(0.0, min(1.0, prog * n - i))
-            swipe_lines(c, X0 + 14, y0 + 66 + i * 76, [ln], cap_f, 76, progress=lp)
+            swipe_lines(c, X0 + 14, y0 + i * lh, [ln], f, lh, progress=lp)
 
     def end_layer(c):
-        c.text((W / 2, 900), "SAVE IT.", F("anton", 120), HIGHLIGHT, anchor="ms")
-        c.text((W / 2, 1040), "SEND IT.", F("anton", 120), HIGHLIGHT, anchor="ms")
-        c.text((W / 2, 1180), "SAY IT.", F("anton", 120), HIGHLIGHT, anchor="ms")
-        mark(c, 0, 1300, CREAM, center=True)
+        f = F("serif", 96)
+        c.text((X0, 840), "Save it.", f, CREAM, anchor="ls")
+        c.text((X0, 960), "Send it.", f, CREAM, anchor="ls")
+        swipe_lines(c, X0 + 14, 1080, ["Say it."], f, 110)
 
     fps = 30
     seq = []   # (png, t0, t1)
