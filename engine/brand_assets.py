@@ -1,139 +1,74 @@
-"""Profile and YouTube assets in the brand system (spec v1 sections 1 to 3)."""
-import math, os, sys
-import cairocffi as cairo
+"""Profile and YouTube assets in the premium style (Jacob, Dec 13): paper and ink, DM Serif Display,
+the hand-drawn highlighter. No logo mark, no handle, no icons."""
+import os, sys
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import brand
-from brand import INK, INK_2, CREAM, HIGHLIGHT, REDPEN, STRIKE_GRAY, F, smart
+from brand import INK, PAPER, CREAM, TEXT, STRIKE_GRAY, HIGHLIGHT, F, Canvas, grain, swipe_lines
 
 OUT = os.path.join(brand.ROOT, "brand_assets")
 os.makedirs(OUT, exist_ok=True)
 
 
-def rgb(c):
-    return tuple(v / 255 for v in c)
-
-
-def rrect(ctx, x, y, w, h, r):
-    ctx.new_sub_path()
-    ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0)
-    ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
-    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
-    ctx.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
-    ctx.close_path()
-
-
-def bubble_mark(ctx, cx, cy, s):
-    """Speech bubble outline (CREAM), a short gray line with a red strike, a thicker yellow bar under it.
-    s is the bubble width."""
-    w, h = s, s * 0.72
-    x, y = cx - w / 2, cy - h / 2 - s * 0.05
-    lw = s * 0.055
-    ctx.set_line_width(lw)
-    ctx.set_source_rgb(*rgb(CREAM))
-    r = h * 0.28
-    # bubble body with a tail at bottom left
-    ctx.new_path()
-    ctx.move_to(x + r, y)
-    ctx.line_to(x + w - r, y); ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0)
-    ctx.line_to(x + w, y + h - r); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
-    ctx.line_to(x + w * 0.40, y + h)
-    ctx.line_to(x + w * 0.20, y + h + s * 0.17)
-    ctx.line_to(x + w * 0.24, y + h)
-    ctx.line_to(x + r, y + h); ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
-    ctx.line_to(x, y + r); ctx.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
-    ctx.close_path()
-    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-    ctx.stroke()
-    # gray line + red strike
-    gx0, gx1, gy = x + w * 0.24, x + w * 0.62, y + h * 0.38
-    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-    ctx.set_source_rgb(*rgb(STRIKE_GRAY)); ctx.set_line_width(s * 0.075)
-    ctx.move_to(gx0, gy); ctx.line_to(gx1, gy); ctx.stroke()
-    ctx.set_source_rgb(*rgb(REDPEN)); ctx.set_line_width(s * 0.026)
-    ctx.move_to(gx0 - s * 0.06, gy + s * 0.012); ctx.line_to(gx1 + s * 0.06, gy - s * 0.012); ctx.stroke()
-    # thicker yellow bar
-    ctx.set_source_rgb(*rgb(HIGHLIGHT))
-    rrect(ctx, x + w * 0.22, y + h * 0.58, w * 0.56, s * 0.13, s * 0.03); ctx.fill()
-
-
-def surface(w, h, bg=INK):
-    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, w, h)
-    ctx = cairo.Context(surf)
-    ctx.set_source_rgb(*rgb(bg)); ctx.paint()
-    return surf, ctx
-
-
-def to_pil(surf):
-    w, h = surf.get_width(), surf.get_height()
-    return Image.frombuffer("RGBA", (w, h), bytes(surf.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+def word_on_marker(img, word, size, cx, cy, ink=TEXT):
+    c = Canvas(img, (0, img.width, 0, img.height))
+    f = F("serif", size)
+    w = f.getlength(word)
+    x = cx - w / 2
+    base = cy + size * 0.30
+    swipe_lines(c, x, base, [word], f, size, ink=ink)
+    return c.img
 
 
 def avatar(size=1080, name="avatar_1080.png"):
-    surf, ctx = surface(size, size)
-    ctx.set_source_rgb(*rgb(INK)); ctx.arc(size / 2, size / 2, size / 2, 0, 2 * math.pi); ctx.fill()
-    bubble_mark(ctx, size / 2, size / 2, size * 0.56)
-    img = to_pil(surf)
+    img = grain(Image.new("RGB", (size, size), PAPER), 4)
+    img = word_on_marker(img, "Say", int(size * 0.36), size / 2, size / 2)
     img.save(os.path.join(OUT, name))
     return img
 
 
-def highlight_cover(word):
+def highlight_cover(word, fname):
     W, H = 1080, 1920
-    surf, ctx = surface(W, H)
-    ctx.set_source_rgb(*rgb(INK_2)); ctx.arc(W / 2, H / 2, 330, 0, 2 * math.pi); ctx.fill()
-    ctx.set_source_rgb(*rgb(HIGHLIGHT)); rrect(ctx, W / 2 - 120, H / 2 - 120, 240, 36, 10); ctx.fill()
-    img = to_pil(surf)
-    d = ImageDraw.Draw(img)
-    f = F("inter_b", 76 if len(word) > 8 else 92)
-    while f.getlength(word) > 500:
-        f = F("inter_b", f.size - 4)
-    d.text((W / 2, H / 2 + 40), word, font=f, fill=CREAM, anchor="mm")
-    fn = os.path.join(OUT, f"highlight_{word.lower().replace(' ', '_')}.png")
-    img.save(fn)
+    img = grain(Image.new("RGB", (W, H), PAPER), 4)
+    size = 200
+    while F("serif", size).getlength(word) > 640:
+        size -= 4
+    img = word_on_marker(img, word, size, W / 2, H / 2)
+    img.save(os.path.join(OUT, f"highlight_{fname}.png"))
     return img
 
 
 def yt_banner():
     W, H = 2560, 1440
-    surf, ctx = surface(W, H)
-    # safe area 1546 x 423, centered
-    big, sub = F("anton", 140), F("serif", 46)
-    t = "The exact words for the moments that cost you money."
-    text_w = max(big.getlength("SAY THIS INSTEAD"), sub.getlength(t))
-    group = 250 + 60 + text_w
-    left = (W - group) / 2
-    bubble_mark(ctx, left + 125, 712, 230)
-    img = to_pil(surf)
-    d = ImageDraw.Draw(img)
-    x = left + 310
-    d.text((x, 702), "SAY THIS INSTEAD", font=big, fill=CREAM, anchor="ls")
-    d.text((x, 776), t, font=sub, fill=CREAM, anchor="ls")
-    # signature: strike + highlight on the tagline
-    tf = F("inter_b", 40)
-    words = ["Save it.", "Send it.", "Say it."]
+    img = grain(Image.new("RGB", (W, H), INK), 4)
+    c = Canvas(img, (0, W, 0, H))
+    big, sub, tag = F("serif", 150), F("serif_i", 52), F("serif", 54)
+    t1, t2 = "Say This Instead", "The exact words for the moments that cost you money."
+    width = max(big.getlength(t1), sub.getlength(t2))
+    x = (W - width) / 2
+    c.text((x, 690), t1, big, CREAM, anchor="ls", count=False)
+    c.text((x, 776), t2, sub, STRIKE_GRAY, anchor="ls", count=False)
     tx = x
-    for i, w in enumerate(words):
-        wl = tf.getlength(w)
-        if i == 2:
-            d.rounded_rectangle([tx - 12, 808, tx + wl + 18, 864], radius=6, fill=HIGHLIGHT)
-            d.text((tx, 850), w, font=tf, fill=brand.TEXT, anchor="ls")
+    for i, w in enumerate(["Save it.", "Send it.", "Say it."]):
+        if i == 2:   # marker painted directly (a multiply pass vanishes on ink)
+            ww = tag.getlength(w)
+            c.d.polygon([(tx - 10, 868 - 0.70 * tag.size), (tx + ww + 16, 868 - 0.73 * tag.size),
+                         (tx + ww + 12, 868 + 0.20 * tag.size), (tx - 12, 868 + 0.22 * tag.size)], fill=HIGHLIGHT)
+            c.text((tx, 868), w, tag, INK, anchor="ls", count=False)
         else:
-            d.text((tx, 850), w, font=tf, fill=CREAM, anchor="ls")
-        tx += wl + 26
-    img.save(os.path.join(OUT, "youtube_banner_2560x1440.png"))
-    # guide copy to check the safe area
-    g = img.copy(); gd = ImageDraw.Draw(g)
-    gd.rectangle([(W - 1546) / 2, (H - 423) / 2, (W + 1546) / 2, (H + 423) / 2], outline=REDPEN, width=4)
-    g.save("/tmp/v3/banner_guide.png")
-    return img
+            c.text((tx, 868), w, tag, CREAM, anchor="ls", count=False)
+        tx += tag.getlength(w + "  ")
+    c.img.save(os.path.join(OUT, "youtube_banner_2560x1440.png"))
+    g = c.img.copy()
+    ImageDraw.Draw(g).rectangle([(W - 1546) / 2, (H - 423) / 2, (W + 1546) / 2, (H + 423) / 2], outline=(224, 69, 58), width=4)
+    g.save("/tmp/v4/banner_guide.png")
 
 
 if __name__ == "__main__":
     a = avatar()
     avatar(800, "youtube_avatar_800.png")
-    a.resize((110, 110), Image.LANCZOS).save("/tmp/v3/avatar_110.png")
-    for w in ("START HERE", "SCRIPTS", "REPLY ALL"):
-        highlight_cover(w)
+    a.resize((110, 110), Image.LANCZOS).save("/tmp/v4/avatar_110.png")
+    for w, fn in (("Start here", "start_here"), ("Scripts", "scripts"), ("Reply all", "reply_all")):
+        highlight_cover(w, fn)
     yt_banner()
     print(sorted(os.listdir(OUT)))
