@@ -77,7 +77,7 @@
  {
   "date": "2026-12-14",
   "time": "19:00",
-  "kind": "carousel",
+  "kind": "reel",
   "template": "script",
   "series": "THE RAISE ROOM",
   "formula": 1,
@@ -108,7 +108,8 @@
   ],
   "scene": "a raise conversation. Over-the-shoulder view from behind an employee sitting upright at a desk in a glass office at dusk, holding one sheet of paper with a short list on it; across the desk only the manager's torso, tie and folded hands are visible, the manager's head cut off by the top edge of the frame",
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a raise conversation. Over-the-shoulder view from behind an employee sitting upright at a desk in a glass office at dusk, holding one sheet of paper with a short list on it; across the desk only the manager's torso, tie and folded hands are visible, the manager's head cut off by the top edge of the frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cover_file": "v3/c01.jpg"
+  "cover_file": "v3/c01.jpg",
+  "cut_from": "2026-12-14 carousel (Asking or telling?)"
  },
  {
   "date": "2026-12-15",

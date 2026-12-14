@@ -40,14 +40,10 @@ def music_for(p):
 def render(p):
     folder = os.path.join(OUT, f"v3_{p['date']}_{p['time'].replace(':', '')}")
     pic = os.path.join(ROOT, "engine", "scenes", p["cover_file"])
-    if p["kind"] == "reel":
-        import brand_voice
+    if p["kind"] == "reel":   # Jacob, Dec 14: 7 to 12 s reel cut from that day's carousel, no voice
         os.makedirs(folder, exist_ok=True)
-        r = brand.render_reel(p, os.path.join(folder, "reel.mp4"), pic, voice_fn=brand_voice.tts,
-                              music=music_for(p), workdir=os.path.join(folder, "work"))
-        if not os.environ.get("ELEVENLABS_API_KEY"):
-            r["errors"].append("no ElevenLabs key: the reel would have no brand voice")
-        return r
+        return brand.render_short_reel(p, os.path.join(folder, "reel.mp4"), pic, music=music_for(p),
+                                       workdir=os.path.join(folder, "work"))
     return brand.render_carousel(p, folder, pic)
 
 

@@ -690,3 +690,91 @@ def render_reel(p, out_mp4, picture, voice_fn=None, music=None, workdir=None):
     subprocess.run(cmd, check=True)
     return {"reel": out_mp4, "duration": total, "errors": gate(p, None, picture) +
             ([f"reel {total:.1f}s is outside 12 to 20 s"] if not 12 <= total <= 20.5 else [])}
+
+
+def render_short_reel(p, out_mp4, picture, music=None, workdir=None):
+    """The 7 pm reel (Jacob, Dec 14): 7 to 12 s, cut from that day's carousel. Cover scene + hook (2.2 s),
+    the struck-out line (3.2 s, red pen draws across), the better line (4.4 s, highlighter wipes on), and the
+    SAVE THIS / SEND IT end card (2.0 s). No voice; music low underneath."""
+    wd = workdir or tempfile.mkdtemp()
+    os.makedirs(wd, exist_ok=True)
+    H, fps = 1920, 30
+    hook_d, dont_d, say_d, end_d = 2.2, 3.2, 4.4, 2.0
+    t_dont, t_say, t_end = hook_d, hook_d + dont_d, hook_d + dont_d + say_d
+    total = t_end + end_d
+    src = Image.open(picture).convert("RGB")
+    s = max(W / src.width, H / src.height)
+    src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
+    l, tp = (src.width - W) // 2, (src.height - H) // 2
+    bg = grade(src.crop((l, tp, l + W, tp + H)))
+    Image.blend(bg, Image.new("RGB", (W, H), INK), 0.66).save(os.path.join(wd, "bg1.jpg"), quality=95)
+    cover(p, H, picture).img.save(os.path.join(wd, "hook.png"))
+    cta(H, p).img.save(os.path.join(wd, "end.png"))
+
+    def top_for(n_lines, lh):
+        return int(900 - n_lines * lh / 2)
+
+    def dont_layer(c, prog):
+        f, ls = fit(f"“{p['dont']}”", "inter_m", 72, 60, X1 - X0 - 30, 6)
+        lh = int(f.size * 1.2)
+        y0 = top_for(len(ls), lh) + int(f.size * 0.82)
+        xh = f.getbbox("x", anchor="ls"); mid = (xh[1] + xh[3]) / 2
+        widths = [f.getlength(smart(x)) + 20 for x in ls]
+        full = sum(widths)
+        for i, ln in enumerate(ls):
+            yy = y0 + i * lh
+            c.text((X0 + 8, yy), ln, f, STRIKE_GRAY, anchor="ls")
+            done = max(0.0, min(1.0, (prog * full - sum(widths[:i])) / widths[i]))
+            if done > 0.02:
+                pen_strike(c.d, X0 - 2, X0 - 2 + widths[i] * done, yy + mid, ln, width=max(3, round(f.size / 11)))
+
+    def say_layer(c, prog):
+        fs = F("inter_m", 34)
+        f, ls = fit(p["say"], "inter_sb", 72, 58, X1 - X0 - 40, 7)
+        lh = int(f.size * 1.32)
+        y0 = top_for(len(ls), lh) + int(f.size * 0.82)
+        # the struck line, small, above (same contrast as slide 4)
+        sm, sl = fit(f"“{p['dont']}”", "inter_m", 34, 30, X1 - X0 - 30, 3)
+        sy = y0 - int(f.size * 0.82) - 60 - (len(sl) - 1) * int(sm.size * 1.4)
+        strike_lines(c, X0 + 8, sy, sl, sm, int(sm.size * 1.4))
+        for i, ln in enumerate(ls):
+            lp = max(0.0, min(1.0, prog * len(ls) - i))
+            swipe_lines(c, X0 + 14, y0 + i * lh, [ln], f, lh, progress=lp)
+
+    seq = []
+    def add(img, t0, t1, name):
+        fp = os.path.join(wd, name + ".png"); img.save(fp); seq.append((fp, t0, t1))
+    lead, n = 0.3, int(0.5 * fps)                      # strike and highlight draw over 0.5 s
+    add(_layer(lambda c: dont_layer(c, 0)).img, t_dont, t_dont + lead, "dont_pre")
+    for k in range(n + 1):
+        t0 = t_dont + lead + k / fps
+        add(_layer(lambda c: dont_layer(c, k / n)).img, t0, (t0 + 1 / fps) if k < n else t_say, f"dont{k:02d}")
+    add(_layer(lambda c: say_layer(c, 0)).img, t_say, t_say + lead, "say_pre")
+    for k in range(n + 1):
+        t0 = t_say + lead + k / fps
+        add(_layer(lambda c: say_layer(c, k / n)).img, t0, (t0 + 1 / fps) if k < n else t_end, f"say{k:02d}")
+    frames = int(total * fps)
+    inputs = ["-loop", "1", "-i", os.path.join(wd, "bg1.jpg"),
+              "-loop", "1", "-t", f"{hook_d:.2f}", "-i", os.path.join(wd, "hook.png"),
+              "-loop", "1", "-i", os.path.join(wd, "end.png")]
+    fl = [f"[0:v]scale=1188:2112,zoompan=z='1+0.06*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={fps}[bg]",
+          f"[bg][1:v]overlay=0:0:enable='lt(t,{hook_d})'[h]",
+          f"[h][2:v]overlay=0:0:enable='gte(t,{t_end})'[v0]"]
+    last = "v0"
+    for i, (fp, t0, t1) in enumerate(seq):
+        inputs += ["-loop", "1", "-i", fp]
+        fl.append(f"[{last}][{i + 3}:v]overlay=0:0:enable='between(t,{t0:.3f},{t1 - 0.001:.3f})'[v{i + 1}]")
+        last = f"v{i + 1}"
+    a = []
+    if music:
+        inputs += ["-stream_loop", "-1", "-i", music]
+        a = [f"[{len(seq) + 3}:a]volume=0.30,afade=t=in:d=0.4,afade=t=out:st={total - 1:.2f}:d=1,atrim=0:{total:.2f}[aout]"]
+    cmd = ["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fl + a), "-map", f"[{last}]"] + \
+          (["-map", "[aout]", "-c:a", "aac", "-b:a", "160k"] if a else []) + \
+          ["-t", f"{total:.2f}", "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_mp4]
+    subprocess.run(cmd, check=True)
+    errs = gate(p, None, picture)
+    if not 7 <= total <= 12:
+        errs.append(f"reel {total:.1f}s is outside 7 to 12 s")
+    return {"reel": out_mp4, "duration": total, "errors": errs}
