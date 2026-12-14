@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "carousel",
+  "template": "script",
+  "series": "THE RAISE ROOM",
+  "formula": 5,
+  "style": "A",
+  "keyword": "THE TITLE TALK",
+  "subtitle": "When your work outgrew your title",
+  "speaker": "YOUR MANAGER",
+  "quote": "You've really been running the vendor projects lately.",
+  "context": "You have, for months. Your title still says assistant.",
+  "dont": "Would it be possible to maybe get a better title at some point?",
+  "say": "Thanks. I'd like my title to match the work. Can we make Vendor Manager official this quarter?",
+  "push_them": "Titles are hard to change mid-year.",
+  "push_you": "What would you need to see from me to put it in this quarter?",
+  "why": "\"At some point\" has no date. A named title and a quarter give your manager something to approve.",
+  "save_moment": "next one-on-one",
+  "send_to": "the friend doing a bigger job than their title says",
+  "lead": "If your title is behind your work, the fix is one specific sentence.",
+  "story": [
+   "You run the projects now.",
+   "Your title hasn't noticed.",
+   "One clear ask can close that gap."
+  ],
+  "tags": [
+   "#careergrowth",
+   "#promotion",
+   "#careeradvice",
+   "#managingup"
+  ],
+  "scene": "asking a manager to update a job title over coffee. Coffee cups across a small cafe table: seen over the main person's shoulder, their hands rest on a notebook with a short list, while across the table only the manager's hands are visible around a mug, the manager's head out of frame",
+  "cover_file": "v3/b01.jpg",
+  "backup": true,
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: asking a manager to update a job title over coffee. Coffee cups across a small cafe table: seen over the main person's shoulder, their hands rest on a notebook with a short list, while across the table only the manager's hands are visible around a mug, the manager's head out of frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "template": "script",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'DOES THAT MAKE SENSE?'",
+  "subtitle": "Say this instead",
+  "speaker": "YOU, PRESENTING",
+  "quote": "So we'd move the launch, if that makes sense?",
+  "context": "Ten people on the call. You've asked it three times.",
+  "dont": "Sorry, does that make sense? I don't know if that makes sense.",
+  "say": "We move the launch to March. Here's why. What questions do you have?",
+  "push_them": "Are you sure March is realistic?",
+  "push_you": "Yes. The two risks are covered on the next slide. Want me to walk through them?",
+  "why": "\"Does that make sense?\" asks them to grade you. \"What questions do you have?\" invites the next step.",
+  "save_moment": "next presentation",
+  "send_to": "the coworker who undersells their own plan",
+  "lead": "The question at the end of your idea decides how confident it sounds.",
+  "story": [
+   "Your plan is good.",
+   "Then you end every point with a question.",
+   "And the room starts to doubt it."
+  ],
+  "tags": [
+   "#publicspeaking",
+   "#communicationskills",
+   "#careeradvice",
+   "#confidenceatwork"
+  ],
+  "scene": "presenting a plan and undercutting it. Seen from behind, a person stands at a whiteboard in a small meeting room at dusk, marker in hand, a simple timeline sketched on the board, the backs of a few seated people's heads and shoulders out of focus in the foreground",
+  "cover_file": "v3/b02.jpg",
+  "backup": true,
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: presenting a plan and undercutting it. Seen from behind, a person stands at a whiteboard in a small meeting room at dusk, marker in hand, a simple timeline sketched on the board, the backs of a few seated people's heads and shoulders out of focus in the foreground. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ }
+]

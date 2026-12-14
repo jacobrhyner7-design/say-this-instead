@@ -4,6 +4,7 @@ on:
   schedule:
     # 10:45 UTC = 4:45am Central in winter (5:45am in summer). Schedules that day's 7:30am, 1pm, 8:30pm posts.
     - cron: "45 10 * * *"
+    - cron: "5 22 * * *"   # 4:05pm CT check, 3 hours before the 7pm reel (Jacob, Dec 14)
   workflow_dispatch:
     inputs:
       dry_run:

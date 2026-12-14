@@ -1,6 +1,9 @@
 """Say This Instead posting on brand spec v1 (Jacob, Dec 12, 2026), from Mon Dec 14.
 
-One post a day from data/v3_queue.json at its own date and time (7:00pm / 7:30am CT alternating).
+Two posts a day from data/v3_queue.json (Jacob, Dec 14): 7:30am CT carousel, 7:00pm CT reel (7 to 12 s,
+cut from that day's carousel). Never skip a slot: a post that fails the quality gate is swapped for an
+approved backup from data/v3_backups.json (same kind), and the failed post goes to data/v3_fix.json to be
+fixed and used in the next open slot. Jacob gets a notification either way.
   Carousel (8 slides): Instagram carousel 1080x1350, Facebook Page native multi-photo post (same slides,
     same caption, same time), TikTok photo post from the 1080x1920 slides.
   Reel (12 to 20 s, brand voice): Instagram Reel, Facebook Page Reel, TikTok video, YouTube Short.
@@ -47,6 +50,29 @@ def render(p):
     return brand.render_carousel(p, folder, pic)
 
 
+def use_backup(failed, errs, dry):
+    """Swap a post that failed the gate for the first approved backup of the same kind that passes.
+    The backup takes the failed post's date and time; the failed post goes to data/v3_fix.json."""
+    path = os.path.join(DATA, "v3_backups.json")
+    backups = json.load(open(path)) if os.path.exists(path) else []
+    for i, b in enumerate(backups):
+        if b.get("kind") != failed["kind"]:
+            continue
+        cand = dict(b, date=failed["date"], time=failed["time"])
+        r = render(cand)
+        if r["errors"]:
+            print("backup failed the gate too:", b.get("keyword"), r["errors"])
+            continue
+        if not dry:
+            json.dump(backups[:i] + backups[i + 1:], open(path, "w"), indent=1, ensure_ascii=False)
+            fpath = os.path.join(DATA, "v3_fix.json")
+            fix = json.load(open(fpath)) if os.path.exists(fpath) else []
+            fix.append(dict(failed, gate_errors=errs))
+            json.dump(fix, open(fpath, "w"), indent=1, ensure_ascii=False)
+        return cand, r
+    return None, None
+
+
 def run(cfg, day, tz, dry, rows):
     queue = json.load(open(os.path.join(DATA, "v3_queue.json")))
     tomorrow = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat()
@@ -64,12 +90,22 @@ def run(cfg, day, tz, dry, rows):
                "caption": "", "file": "", "submission_id": "", "status": "rendered", "url": "", "source": "v3_queue"}
         r = render(p)
         if r["errors"]:
-            row["status"] = "held: " + "; ".join(r["errors"])[:160]
-            rows.append(row)
-            print(p["date"], p["time"], row["status"])
+            failed, errs = p, r["errors"]
+            p, r = use_backup(failed, errs, dry)
+            if p is None:
+                row["status"] = "held: " + "; ".join(errs)[:160]
+                rows.append(row)
+                print(failed["date"], failed["time"], row["status"], "(no backup passed)")
+                if not dry:
+                    notify(cfg, f"Say This Instead {failed['date']} {failed['time']}: NO POST", "Quality gate failed and no backup passed: " + "; ".join(errs))
+                continue
+            fmt = f"v3 {p['kind']} | {p['series']} | formula {p['formula']} | backup"
+            hook = p.get("story_title") or f"{p['keyword']} {p['subtitle']}"
+            row.update({"format": fmt, "topic": p["series"], "hook": hook})
+            print(failed["date"], failed["time"], "failed the gate:", "; ".join(errs), "| posting backup:", hook)
             if not dry:
-                notify(cfg, f"Say This Instead {p['date']} {p['time']} held", "Quality gate failed: " + "; ".join(r["errors"]))
-            continue
+                notify(cfg, f"Say This Instead {failed['date']} {failed['time']}: backup posted",
+                       f"Quality gate failed ({'; '.join(errs)}). Posted backup '{hook}' instead. The original is in data/v3_fix.json for the next open slot.")
         cap = brand.caption(p)
         row["caption"] = cap
         when = dt.datetime.fromisoformat(f"{p['date']}T{p['time']}").replace(tzinfo=tz)
