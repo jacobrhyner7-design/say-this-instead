@@ -574,6 +574,280 @@
      "note": "all recent posts show no views"
     }
    }
+  },
+  "2026-12-14": {
+   "week_of": "2026-12-14",
+   "window": "2026-12-07 to 2026-12-13",
+   "collected_at": "2026-12-14T18:00Z",
+   "page": "Say This Instead",
+   "followers": {
+    "tiktok": 3,
+    "tiktok_total_likes": 92,
+    "instagram": 2,
+    "facebook": 0,
+    "youtube": 0
+   },
+   "tiktok_7d": {
+    "views": "2K",
+    "views_change": "+16.1%",
+    "profile_views": 1,
+    "likes": 37,
+    "comments": 2,
+    "shares": 0,
+    "for_you_pct": 98
+   },
+   "tiktok_note": "Signed in as @saythis.instead. 6 of the last 7 posts (Dec 11 8:05pm onward, plus Dec 10 evening) show 0 views.",
+   "instagram_7d": {
+    "account": "saythis.instead",
+    "views": 445,
+    "viewers": 380,
+    "interactions": 13,
+    "accounts_engaged": 2,
+    "profile_visits": 2,
+    "reels_share_of_views_pct": 100,
+    "top_views": [
+     112,
+     51,
+     17,
+     13,
+     13,
+     11,
+     9,
+     7,
+     5,
+     5,
+     3
+    ],
+    "note": "all reach came from reels; v3 native carousels (/p/) got 0 to 3 views"
+   },
+   "facebook_7d": {
+    "views": 206,
+    "daily_views": [
+     0,
+     1,
+     140,
+     60,
+     0,
+     0,
+     5
+    ],
+    "interactions": 10,
+    "follows": 0
+   },
+   "youtube": {
+    "channel": "@saythisinsteadofficial",
+    "subscribers": 0,
+    "uploads": 0
+   },
+   "kit": {
+    "form": "Say This Instead Playbook",
+    "visitors_90d": 4,
+    "subscribers_90d": 0,
+    "conversion_pct": 0
+   },
+   "v3_posts": [
+    {
+     "date": "2026-12-12",
+     "slot": "19:00",
+     "series": "MONEY TALKS",
+     "formula": 2,
+     "kind": "carousel",
+     "title": "WHO SET THE GIFT BUDGET? When the family gift swap gets expensive",
+     "tiktok": {
+      "views": 0,
+      "total_play_s": 39,
+      "avg_watch_s": 19.53,
+      "full_watch_pct": 50,
+      "new_followers": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 3,
+      "viewers": 1,
+      "follower_view_pct": 100,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "note": "not listed in Business Suite content table"
+     },
+     "reach": 1,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-13",
+     "slot": "07:30",
+     "series": "ONE SENTENCE",
+     "formula": 3,
+     "kind": "carousel",
+     "title": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID NEXT SAVED HER SUNDAY.",
+     "tiktok": {
+      "views": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 0,
+      "viewers": null,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 2,
+      "viewers": 1,
+      "interactions": 0
+     },
+     "reach": 1,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    }
+   ],
+   "posts": [
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-07 12:25pm",
+     "format": "carousel",
+     "hook": "Can we hop on a quick call?",
+     "views": 218,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-07 8:11pm",
+     "format": "carousel",
+     "hook": "Your parents never talked about money.",
+     "views": 0,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-08 8:21pm",
+     "format": "carousel",
+     "hook": "Every time you didn't ask, you paid for it quietly.",
+     "views": 197,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-09 1:21pm",
+     "format": "carousel",
+     "hook": "Saying your price without apologizing",
+     "views": 191,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-09 8:42pm",
+     "format": "translator",
+     "hook": "Can you add just one more small thing?",
+     "views": 135,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-10 7:31am",
+     "format": "carousel",
+     "hook": "I found it cheaper somewhere else.",
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-10 12:25pm",
+     "format": "carousel",
+     "hook": "Can you take this on too?",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-10 8:14pm",
+     "format": "carousel",
+     "hook": "Stop saying 3 things: client discount",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-11 7:31am",
+     "format": "carousel",
+     "hook": "Let's revisit your raise in six months.",
+     "views": 195,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-11 12:16pm",
+     "format": "carousel",
+     "hook": "Stop saying 3 things: overloaded",
+     "views": 198,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-11 8:05pm",
+     "format": "carousel",
+     "hook": "The invoice you're scared to send.",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-12 9:06am",
+     "format": "carousel",
+     "hook": "Stop saying 3 things: offer",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-12 12:16pm",
+     "format": "carousel",
+     "hook": "We need you to be more visible.",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-12 7:00pm",
+     "format": "v3 carousel",
+     "hook": "WHO SET THE GIFT BUDGET?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "platform": "tiktok",
+     "posted_local": "2026-12-13 7:30am",
+     "format": "v3 carousel",
+     "hook": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.'",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   ]
   }
  }
 }
