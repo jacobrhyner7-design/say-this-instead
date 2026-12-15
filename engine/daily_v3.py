@@ -49,7 +49,7 @@ def render(p):
         os.makedirs(folder, exist_ok=True)
         return brand.render_short_reel(p, os.path.join(folder, "reel.mp4"), pic, music=music_for(p),
                                        workdir=os.path.join(folder, "work"))
-    return brand.render_carousel(p, folder, pic)
+    return brand.render_carousel(p, folder, pic, music=music_for(dict(p, date=p["date"] + "c")))
 
 
 def use_backup(failed, errs, dry):
@@ -133,8 +133,19 @@ def run(cfg, day, tz, dry, rows):
         else:
             ig_urls = [upload(f) for f in r["ig"]]
             tt_urls = [upload(f) for f in r["tt"]]
-            jobs = {"ig": lambda: schedule_carousel("instagram", ig_urls, cap, when_s, cfg, title=hook),
-                    "fb": lambda: schedule_carousel("facebook", ig_urls, cap, when_s, cfg, title=hook),
+            # slide 1 as a video with our music (Jacob, Dec 15); photos only if the platform refuses the mix
+            mixed = ([upload(r["cover_video"])] + ig_urls[1:]) if r.get("cover_video") else ig_urls
+
+            def with_music(platform):
+                try:
+                    return schedule_carousel(platform, mixed, cap, when_s, cfg, title=hook)
+                except (SystemExit, Exception) as e:
+                    if mixed is ig_urls:
+                        raise
+                    print(platform, "refused the video cover slide, posting photos only:", str(e)[:150])
+                    return schedule_carousel(platform, ig_urls, cap, when_s, cfg, title=hook)
+            jobs = {"ig": lambda: with_music("instagram"),
+                    "fb": lambda: with_music("facebook"),
                     "tt": lambda d: schedule_carousel("tiktok", tt_urls, cap, when_s, cfg, title=hook, draft=d)}
         for key, sid, st in (("ig", "ig_submission_id", "ig_status"), ("fb", "fb_submission_id", "fb_status")):
             if key == "fb" and not cfg.get("facebook", {}).get("enabled"):

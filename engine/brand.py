@@ -516,7 +516,26 @@ def gate(p, canvases=None, picture=None):
 
 # ---------------------------------------------------------------- render a carousel
 
-def render_carousel(p, outdir, picture):
+def render_cover_video(p, picture, out_mp4, music, seconds=6.0, H=1350):
+    """Slide 1 as a 6 s video: the cover with a slow push-in and our premium track (Jacob, Dec 15), so the
+    carousel opens with music on Instagram and Facebook. 1080x1350, H.264 + AAC."""
+    still = out_mp4[:-4] + ".jpg"
+    cover(p, H, picture).img.convert("RGB").save(still, quality=95)
+    fps, n = 30, int(seconds * 30)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", still]
+    if music:
+        cmd += ["-i", music]
+    fl = f"[0:v]scale={int(W * 1.1)}:{int(H * 1.1)},zoompan=z='1+0.04*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={fps}[v]"
+    if music:
+        fl += f";[1:a]volume=0.85,afade=t=in:d=0.2,afade=t=out:st={seconds - 1:.1f}:d=1,atrim=0:{seconds}[a]"
+    cmd += ["-filter_complex", fl, "-map", "[v]"] + (["-map", "[a]", "-c:a", "aac", "-b:a", "160k"] if music else []) + \
+           ["-t", f"{seconds}", "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+            "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_mp4]
+    subprocess.run(cmd, check=True)
+    return out_mp4
+
+
+def render_carousel(p, outdir, picture, music=None):
     os.makedirs(outdir, exist_ok=True)
     ig, tt, errs = [], [], []
     for H, key, store in ((1350, "ig", ig), (1920, "tt", tt)):
@@ -527,7 +546,10 @@ def render_carousel(p, outdir, picture):
             f = os.path.join(outdir, f"{key}_{i:02d}.jpg")
             c.img.save(f, quality=93)
             store.append(f)
-    return {"ig": ig, "tt": tt, "errors": errs}
+    out = {"ig": ig, "tt": tt, "errors": errs}
+    if music:
+        out["cover_video"] = render_cover_video(p, picture, os.path.join(outdir, "ig_01_video.mp4"), music)
+    return out
 
 
 # ---------------------------------------------------------------- reel
