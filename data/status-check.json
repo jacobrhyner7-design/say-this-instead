@@ -1,99 +1,14 @@
 [
   {
-    "date": "2026-12-11",
-    "time": "07:30",
-    "hook": "Let's revisit your raise in six months.",
+    "date": "2026-12-13",
+    "time": "07:30 (replaced, casing fix)",
+    "hook": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID",
     "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
-    },
-    "instagram": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.instagram.com/reel/Dgz1usbgMN8/"
-    },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122111555985559520"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "time": "12:15",
-    "hook": "Stop saying these 3 things when you're overloaded",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
-    },
-    "instagram": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.instagram.com/reel/Dg0WWOHwP_R/"
-    },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122111641419559520"
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "time": "20:00",
-    "hook": "The invoice you're scared to send.",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
-    },
-    "instagram": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.instagram.com/reel/Dg1LlMqvYnO/"
-    },
-    "facebook": {
       "status": "in-progress",
       "error": null,
       "url": null
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "time": "07:30",
-    "hook": "Stop saying these 3 things when they make you an offer",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
     },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122111923245559520"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "time": "12:15",
-    "hook": "We need you to be more visible.",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead"
-    },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122111969151559520"
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:00",
-    "hook": "Can you just add one more small thing?",
-    "tiktok": {
+    "instagram": {
       "status": "in-progress",
       "error": null,
       "url": null
@@ -102,32 +17,132 @@
       "status": "in-progress",
       "error": null,
       "url": null
-    }
-  },
-  {
-    "date": "2026-12-12",
-    "time": "19:00",
-    "hook": "WHO SET THE GIFT BUDGET? When the family gift swap gets expe",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead/photo/7718587206134418701"
-    },
-    "instagram": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.instagram.com/p/Dg3pn54jmsB/"
-    },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122112057879559520"
     }
   },
   {
     "date": "2026-12-13",
     "time": "07:30",
     "hook": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead/photo/7718780180474498334"
+    },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/p/Dg4_YZXlJmZ/"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/1472066402653754_122112212685559520"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "time": "19:00 (replaced, Dec 13 feedback)",
+    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
+    "tiktok": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "time": "19:00 (replaced, cover style restored)",
+    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
+    "tiktok": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "time": "19:00 (carousel replaced by reel, new schedule)",
+    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
+    "tiktok": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "time": "07:30",
+    "hook": "THE SORRY TAX Why apologizing at work costs you",
+    "tiktok": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "time": "19:00",
+    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead/video/7719329447479872799"
+    },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dg8zTorMCCp/"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/reel/1464250822007346/"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "time": "19:00",
+    "hook": "THE SORRY TAX Why apologizing at work costs you",
     "tiktok": {
       "status": "scheduled",
       "error": null,
