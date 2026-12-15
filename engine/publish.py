@@ -53,7 +53,7 @@ def account_by_handle(platform, handle):
     raise SystemExit(f"@{handle} is not connected on {platform} in Blotato yet. Connected: {names}")
 
 
-def schedule_instagram(media_url, caption, when_utc_iso, cfg, trial=False, first_comment=None):
+def schedule_instagram(media_url, caption, when_utc_iso, cfg, trial=False, first_comment=None, cover_url=None):
     """Same video as a Reel. First comment goes up with the post (the share ask).
     trial=True sends it as a Trial Reel: shown to non-followers first, auto-shared to followers if it does well."""
     ig = cfg["instagram"]
@@ -62,6 +62,8 @@ def schedule_instagram(media_url, caption, when_utc_iso, cfg, trial=False, first
         target["firstComment"] = first_comment[:2200]
     if trial:
         target["trial"] = {"graduationStrategy": "SS_PERFORMANCE"}
+    if cover_url:  # the reel cover as the Instagram thumbnail (Jacob, Dec 15)
+        target["coverImageUrl"] = cover_url
     body = {
         "post": {
             "accountId": ig.get("account_id") or account_by_handle("instagram", ig["handle"]),
@@ -175,7 +177,7 @@ def youtube_account_id(cfg):
     return None
 
 
-def schedule_youtube(media_url, description, title, when_utc_iso, cfg):
+def schedule_youtube(media_url, description, title, when_utc_iso, cfg, thumbnail_url=None):
     """A reel as a YouTube Short (1080x1920, under 60 s). Title is the cover hook."""
     acct = youtube_account_id(cfg)
     if not acct:
@@ -189,4 +191,10 @@ def schedule_youtube(media_url, description, title, when_utc_iso, cfg):
                                 "shouldNotifySubscribers": True, "isMadeForKids": False,
                                 "containsSyntheticMedia": True}},
             "scheduledTime": when_utc_iso}
+    if thumbnail_url:  # the reel cover as the Short's thumbnail (Jacob, Dec 15); retry without it if refused
+        body["post"]["target"]["thumbnailUrl"] = thumbnail_url
+        try:
+            return _call("POST", "/posts", body)["postSubmissionId"]
+        except (SystemExit, Exception):
+            body["post"]["target"].pop("thumbnailUrl", None)
     return _call("POST", "/posts", body)["postSubmissionId"]

@@ -36,8 +36,10 @@ def notify(cfg, title, body, when_utc=None):
 
 
 def music_for(p):
-    fs = sorted(f for f in os.listdir(MUSIC) if f.endswith(".m4a") and f.split("_")[0] in ("uplift", "nostalgia", "comfort"))
-    return os.path.join(MUSIC, fs[sum(map(ord, p["date"])) % len(fs)]) if fs else None
+    """Say This Instead's own beds (Jacob, Dec 15): premium, dark, luxury, confident. engine/music/premium."""
+    d = os.path.join(ROOT, "engine", "music", "premium")
+    fs = sorted(f for f in os.listdir(d) if f.endswith(".m4a")) if os.path.isdir(d) else []
+    return os.path.join(d, fs[sum(map(ord, p["date"])) % len(fs)]) if fs else None
 
 
 def render(p):
@@ -122,10 +124,12 @@ def run(cfg, day, tz, dry, rows):
         auto = cfg.get("tiktok", {}).get("auto_post", True)
         if p["kind"] == "reel":
             media = upload(r["reel"])
-            jobs = {"ig": lambda: schedule_instagram(media, cap, when_s, cfg),
+            thumb = upload(r["thumb"]) if r.get("thumb") else None   # cover = thumbnail (Jacob, Dec 15)
+            jobs = {"ig": lambda: schedule_instagram(media, cap, when_s, cfg, cover_url=thumb),
                     "fb": lambda: schedule_facebook(media, cap, when_s, cfg),
                     "tt": lambda d: schedule(r["reel"], cap, when_s, cfg, media_url=media, draft=d),
-                    "yt": lambda: schedule_youtube(media, brand.yt_description(p), brand.yt_title(p), when_s, cfg)}
+                    "yt": lambda: schedule_youtube(media, brand.yt_description(p), brand.yt_title(p), when_s, cfg,
+                                                  thumbnail_url=thumb)}
         else:
             ig_urls = [upload(f) for f in r["ig"]]
             tt_urls = [upload(f) for f in r["tt"]]

@@ -708,7 +708,10 @@ def render_short_reel(p, out_mp4, picture, music=None, workdir=None):
     l, tp = (src.width - W) // 2, (src.height - H) // 2
     bg = grade(src.crop((l, tp, l + W, tp + H)))
     Image.blend(bg, Image.new("RGB", (W, H), INK), 0.66).save(os.path.join(wd, "bg1.jpg"), quality=95)
-    cover(p, H, picture).img.save(os.path.join(wd, "hook.png"))
+    hook_img = cover(p, H, picture).img
+    hook_img.save(os.path.join(wd, "hook.png"))
+    thumb = os.path.splitext(out_mp4)[0] + "_thumb.jpg"   # the cover is the thumbnail everywhere (Jacob, Dec 15)
+    hook_img.convert("RGB").save(thumb, quality=90)
     cta(H, p).img.save(os.path.join(wd, "end.png"))
 
     def top_for(n_lines, lh):
@@ -768,7 +771,7 @@ def render_short_reel(p, out_mp4, picture, music=None, workdir=None):
     a = []
     if music:
         inputs += ["-stream_loop", "-1", "-i", music]
-        a = [f"[{len(seq) + 3}:a]volume=0.30,afade=t=in:d=0.4,afade=t=out:st={total - 1:.2f}:d=1,atrim=0:{total:.2f}[aout]"]
+        a = [f"[{len(seq) + 3}:a]volume=0.85,afade=t=in:d=0.2,afade=t=out:st={total - 1:.2f}:d=1,atrim=0:{total:.2f}[aout]"]
     cmd = ["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fl + a), "-map", f"[{last}]"] + \
           (["-map", "[aout]", "-c:a", "aac", "-b:a", "160k"] if a else []) + \
           ["-t", f"{total:.2f}", "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
@@ -777,4 +780,4 @@ def render_short_reel(p, out_mp4, picture, music=None, workdir=None):
     errs = gate(p, None, picture)
     if not 7 <= total <= 12:
         errs.append(f"reel {total:.1f}s is outside 7 to 12 s")
-    return {"reel": out_mp4, "duration": total, "errors": errs}
+    return {"reel": out_mp4, "thumb": thumb, "duration": total, "errors": errs}
