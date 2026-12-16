@@ -137,6 +137,8 @@ def run(cfg, day, tz, dry, rows):
             mixed = ([upload(r["cover_video"])] + ig_urls[1:]) if r.get("cover_video") else ig_urls
 
             def with_music(platform):
+                if not cfg.get("carousel_video", {}).get(platform, True):   # platform posts photos only
+                    return schedule_carousel(platform, ig_urls, cap, when_s, cfg, title=hook)
                 try:
                     return schedule_carousel(platform, mixed, cap, when_s, cfg, title=hook)
                 except (SystemExit, Exception) as e:

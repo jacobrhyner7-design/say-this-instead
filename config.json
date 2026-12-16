@@ -131,5 +131,10 @@
     "note": "Say This Instead channel: found in Blotato by name once Jacob connects it. Until then reels skip YouTube and the log says so.",
     "account_note": "Blotato \"Jacob Rhyner (Say This Instead)\", channel @saythisinsteadofficial, connected Dec 14, 2026"
   },
-  "v3_approved": true
+  "v3_approved": true,
+  "carousel_video": {
+    "instagram": true,
+    "facebook": false,
+    "_note": "Dec 16: Facebook turned the video+photo carousel into a reel of slide 1 only, so Facebook gets photos only"
+  }
 }
