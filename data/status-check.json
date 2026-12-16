@@ -1,125 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "time": "07:30 (replaced, casing fix)",
-    "hook": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID",
-    "tiktok": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "instagram": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "facebook": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    }
-  },
-  {
-    "date": "2026-12-13",
-    "time": "07:30",
-    "hook": "HER MANAGER TEXTED 'WE NEED YOU THIS WEEKEND.' WHAT SHE SAID",
-    "tiktok": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.tiktok.com/@saythis.instead/photo/7718780180474498334"
-    },
-    "instagram": {
-      "status": "published",
-      "error": null,
-      "url": "https://www.instagram.com/p/Dg4_YZXlJmZ/"
-    },
-    "facebook": {
-      "status": "published",
-      "error": null,
-      "url": "https://facebook.com/1472066402653754_122112212685559520"
-    }
-  },
-  {
-    "date": "2026-12-14",
-    "time": "19:00 (replaced, Dec 13 feedback)",
-    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
-    "tiktok": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "instagram": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "facebook": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    }
-  },
-  {
-    "date": "2026-12-14",
-    "time": "19:00 (replaced, cover style restored)",
-    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
-    "tiktok": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "instagram": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "facebook": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    }
-  },
-  {
-    "date": "2026-12-14",
-    "time": "19:00 (carousel replaced by reel, new schedule)",
-    "hook": "ASKING OR TELLING? How you open the raise talk decides it",
-    "tiktok": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "instagram": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    },
-    "facebook": {
-      "status": "in-progress",
-      "error": null,
-      "url": null
-    }
-  },
-  {
-    "date": "2026-12-15",
-    "time": "07:30",
-    "hook": "THE SORRY TAX Why apologizing at work costs you",
-    "tiktok": {
-      "status": "scheduled",
-      "error": null,
-      "url": null
-    },
-    "instagram": {
-      "status": "scheduled",
-      "error": null,
-      "url": null
-    },
-    "facebook": {
-      "status": "scheduled",
-      "error": null,
-      "url": null
-    }
-  },
-  {
     "date": "2026-12-14",
     "time": "19:00",
     "hook": "ASKING OR TELLING? How you open the raise talk decides it",
@@ -141,8 +21,128 @@
   },
   {
     "date": "2026-12-15",
+    "time": "19:00 (replaced, premium music + cover thumbnail)",
+    "hook": "THE SORRY TAX Why apologizing at work costs you",
+    "tiktok": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "time": "07:30 (replaced, music cover slide)",
+    "hook": "SAME JOB, MORE PAY The day you find out",
+    "tiktok": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "in-progress",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "time": "19:00",
+    "hook": "SAME JOB, MORE PAY The day you find out",
+    "tiktok": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-15",
     "time": "19:00",
     "hook": "THE SORRY TAX Why apologizing at work costs you",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead/video/7719700508008516895"
+    },
+    "instagram": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dg_X9TcARnt/"
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/reel/1187531467076162/"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "time": "07:30",
+    "hook": "SAME JOB, MORE PAY The day you find out",
+    "tiktok": {
+      "status": "published",
+      "error": null,
+      "url": "https://www.tiktok.com/@saythis.instead/photo/7719893587256757534"
+    },
+    "instagram": {
+      "status": "failed",
+      "error": "Error posting to Instagram: We restrict certain activity to protect our community. Tell us if you think we made a mistake.",
+      "url": null
+    },
+    "facebook": {
+      "status": "published",
+      "error": null,
+      "url": "https://facebook.com/reel/1183836044506410/"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "time": "07:30",
+    "hook": "WHO PAYS FOR THE SALAD? When the group wants to split it eve",
+    "tiktok": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "instagram": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    },
+    "facebook": {
+      "status": "scheduled",
+      "error": null,
+      "url": null
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "time": "19:00",
+    "hook": "WHO PAYS FOR THE SALAD? When the group wants to split it eve",
     "tiktok": {
       "status": "scheduled",
       "error": null,
