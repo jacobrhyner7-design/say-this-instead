@@ -75,6 +75,41 @@ def use_backup(failed, errs, dry):
     return None, None
 
 
+def headline(p):
+    return (p.get("story_title") or f"{p.get('keyword')} {p.get('subtitle')}").strip().upper()
+
+
+def _words(t):
+    import re
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", (t or "").lower().replace("'", "")).split())
+
+
+def neighbour_errors(queue, p):
+    """Jacob, Dec 16: the same cover may never sit on back-to-back posts. A post fails the gate if the slot before
+    or after it uses the same cover picture or the same cover headline (a reel needs its own picture and title,
+    even when it is cut from that day's carousel). Also no picture reused within 7 days."""
+    qs = sorted(queue, key=lambda q: (q["date"], q["time"]))
+    i = next(k for k, q in enumerate(qs) if q["date"] == p["date"] and q["time"] == p["time"])
+    errs = []
+    for j in (i - 1, i + 1):
+        if 0 <= j < len(qs):
+            n = qs[j]
+            if n.get("cover_file") == p.get("cover_file"):
+                errs.append(f"same cover picture as {n['date']} {n['time']}")
+            if headline(n) == headline(p):
+                errs.append(f"same cover headline as {n['date']} {n['time']}")
+            a, b = _words(p.get("keyword") or p.get("story_title")), _words(headline(n))
+            c, e = _words(n.get("keyword") or n.get("story_title")), _words(headline(p))
+            if (a and a in b) or (c and c in e):
+                errs.append(f"cover title repeats the title of {n['date']} {n['time']}")
+    d0 = dt.date.fromisoformat(p["date"])
+    for n in qs:
+        if n is not qs[i] and n.get("cover_file") == p.get("cover_file") and abs((dt.date.fromisoformat(n["date"]) - d0).days) < 7:
+            errs.append(f"cover picture reused within 7 days ({n['date']} {n['time']})")
+            break
+    return sorted(set(errs))
+
+
 def run(cfg, day, tz, dry, rows):
     queue = json.load(open(os.path.join(DATA, "v3_queue.json")))
     tomorrow = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat()
@@ -91,6 +126,7 @@ def run(cfg, day, tz, dry, rows):
         row = {"date": p["date"], "time_ct": p["time"], "format": fmt, "topic": p["series"], "hook": hook,
                "caption": "", "file": "", "submission_id": "", "status": "rendered", "url": "", "source": "v3_queue"}
         r = render(p)
+        r["errors"] = r["errors"] + neighbour_errors(queue, p)
         if r["errors"]:
             failed, errs = p, r["errors"]
             p, r = use_backup(failed, errs, dry)
