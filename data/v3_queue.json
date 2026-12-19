@@ -1108,5 +1108,79 @@
   "subtitle": "When a client asks for a discount",
   "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
   "carousel_story_title": "A CLIENT ASKED 'CAN YOU DO IT CHEAPER?' WHAT SHE SAID NEXT KEPT HER RATE."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2026-12-28",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "keyword": "'I THINK MAYBE...'",
+  "subtitle": "Three phrases that shrink you in meetings",
+  "cover_file": "v4/r28.jpg",
+  "hook_text": "I think maybe we should...",
+  "hook_vo": "Stop starting with “I think maybe” in meetings.",
+  "swaps": [
+   [
+    "I think maybe we should...",
+    "I recommend we..."
+   ],
+   [
+    "Sorry, this might be a dumb question.",
+    "Quick question:"
+   ],
+   [
+    "Does anyone else feel like...?",
+    "Here's what I'm seeing."
+   ]
+  ],
+  "share": "Save this for your next meeting / Send to a coworker",
+  "lead": "Three meeting phrases that make a good idea sound unsure, and what to say instead.",
+  "tags": [
+   "#careeradvice",
+   "#communicationskills",
+   "#meetings",
+   "#worktips"
+  ]
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2026-12-29",
+  "series": "REPLY ALL",
+  "formula": 7,
+  "keyword": "'PER MY LAST EMAIL'",
+  "subtitle": "Follow-ups that get answers, not eye rolls",
+  "cover_file": "v4/r29.jpg",
+  "hook_text": "Per my last email...",
+  "hook_vo": "Stop writing “per my last email.”",
+  "swaps": [
+   [
+    "Per my last email...",
+    "Here's the key point again:"
+   ],
+   [
+    "Just following up on this.",
+    "Can you confirm by Friday?"
+   ],
+   [
+    "Hope this makes sense.",
+    "Happy to walk through it live."
+   ]
+  ],
+  "share": "Save this for your next email / Send to a coworker",
+  "lead": "Three follow-up lines that get answers without the passive aggression.",
+  "tags": [
+   "#emailtips",
+   "#careeradvice",
+   "#worklife",
+   "#communicationskills"
+  ]
  }
 ]

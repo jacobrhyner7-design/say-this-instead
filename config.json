@@ -136,5 +136,13 @@
     "instagram": true,
     "facebook": false,
     "_note": "Dec 16: Facebook turned the video+photo carousel into a reel of slide 1 only, so Facebook gets photos only"
+  },
+  "sti_reel_v4": {
+    "from_date": "2026-12-28",
+    "review_first": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "_note": "Jacob, Dec 19: reels after the current queue (last old-style reel Dec 27 19:00) use engine/reel_v4.py. The first two wait for his approval in data/v4_approved.json; if not approved in time, a backup reel posts."
   }
 }

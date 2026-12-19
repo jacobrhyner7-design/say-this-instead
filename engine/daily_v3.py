@@ -45,11 +45,34 @@ def music_for(p):
 def render(p):
     folder = os.path.join(OUT, f"v3_{p['date']}_{p['time'].replace(':', '')}")
     pic = os.path.join(ROOT, "engine", "scenes", p["cover_file"])
+    if p["kind"] == "reel" and p.get("format") == "v4":   # Jacob, Dec 19: new reel format (reel_v4.py)
+        import reel_v4
+        os.makedirs(folder, exist_ok=True)
+        r = reel_v4.render(p, os.path.join(folder, "reel.mp4"), pic, music=music_for(p), workdir=os.path.join(folder, "work"))
+        r.setdefault("errors", [])
+        r["errors"] += review_errors(p)
+        return r
     if p["kind"] == "reel":   # Jacob, Dec 14: 7 to 12 s reel cut from that day's carousel, no voice
         os.makedirs(folder, exist_ok=True)
         return brand.render_short_reel(p, os.path.join(folder, "reel.mp4"), pic, music=music_for(p),
                                        workdir=os.path.join(folder, "work"))
     return brand.render_carousel(p, folder, pic, music=music_for(dict(p, date=p["date"] + "c")))
+
+
+def review_errors(p):
+    """Jacob, Dec 19: the first two v4 reels are not scheduled until he approves them (data/v4_approved.json)."""
+    rv = CFG_V4.get("review_first", [])
+    if p.get("date") not in rv:
+        return []
+    ap = os.path.join(DATA, "v4_approved.json")
+    ok = json.load(open(ap)) if os.path.exists(ap) else []
+    return [] if p["date"] in ok else ["waiting for Jacob's review (v4 reel)"]
+
+
+try:
+    CFG_V4 = json.load(open(os.path.join(ROOT, "config.json"))).get("sti_reel_v4", {})
+except Exception:
+    CFG_V4 = {}
 
 
 def use_backup(failed, errs, dry):
@@ -67,7 +90,7 @@ def use_backup(failed, errs, dry):
             continue
         if not dry:
             json.dump(backups[:i] + backups[i + 1:], open(path, "w"), indent=1, ensure_ascii=False)
-            fpath = os.path.join(DATA, "v3_fix.json")
+            fpath = os.path.join(DATA, "v4_held.json" if any("review" in e for e in errs) else "v3_fix.json")
             fix = json.load(open(fpath)) if os.path.exists(fpath) else []
             fix.append(dict(failed, gate_errors=errs))
             json.dump(fix, open(fpath, "w"), indent=1, ensure_ascii=False)
@@ -144,7 +167,11 @@ def run(cfg, day, tz, dry, rows):
             if not dry:
                 notify(cfg, f"Say This Instead {failed['date']} {failed['time']}: backup posted",
                        f"Quality gate failed ({'; '.join(errs)}). Posted backup '{hook}' instead. The original is in data/v3_fix.json for the next open slot.")
-        cap = brand.caption(p)
+        if p.get("format") == "v4":
+            import reel_v4
+            cap = reel_v4.caption(p)
+        else:
+            cap = brand.caption(p)
         row["caption"] = cap
         when = dt.datetime.fromisoformat(f"{p['date']}T{p['time']}").replace(tzinfo=tz)
         if when < now + dt.timedelta(minutes=10):
