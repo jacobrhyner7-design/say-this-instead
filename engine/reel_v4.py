@@ -155,7 +155,7 @@ def comp(frame, L, alpha=1.0, dy=0):
 
 def _label(d, text, color, y):
     f = F("anton", 44); w = f.getlength(text)
-    d.text(((W - w) / 2, y), text, font=f, fill=color + (255,), anchor="ls")
+    d.text(((W - w) / 2, y), text, font=f, fill=color + (255,), anchor="ls", stroke_width=4, stroke_fill=INK + (255,))
 
 
 def phrase_layers(text, kind, y_mid, seed, small=False):
@@ -172,7 +172,10 @@ def phrase_layers(text, kind, y_mid, seed, small=False):
     T = Layer(); rows = []
     for i, ln in enumerate(ls):
         w = f.getlength(smart(ln)); x = (W - w) / 2; y = top + i * lh
-        T.d.text((x, y), smart(ln), font=f, fill=col + (255,), anchor="ls")
+        if kind == "dont":   # dark outline so the words read over a bright screen or lamp in the scene
+            T.d.text((x, y), smart(ln), font=f, fill=col + (255,), anchor="ls", stroke_width=max(3, f.size // 16), stroke_fill=INK + (255,))
+        else:
+            T.d.text((x, y), smart(ln), font=f, fill=col + (255,), anchor="ls")
         xh = f.getbbox("x", anchor="ls")
         rows.append((x, y, w, f.size, (xh[1] + xh[3]) / 2))
     return T.done(), rows, f
