@@ -14,7 +14,7 @@ Queue item fields (kind "reel", "format": "v4"):
   hook_text  "Sorry for the delay!"                     the weak phrase on screen at frame 0
   hook_vo    "Stop saying 'sorry for the delay' at work." the first spoken line
   swaps      [["Sorry for the delay!", "Thanks for your patience."], ...]   2 or 3 pairs
-  share      "Save this for your next email / Send to a coworker"
+  share      "SAVE THIS · SEND TO A COWORKER" (one line on the recap card)
   plus keyword / subtitle / cover_file (the reel's own cover image, Dec 16 rule), lead, tags.
 """
 import json, os, subprocess, tempfile
@@ -26,7 +26,7 @@ import brand as B
 from brand import F, fit, smart, pen_strike, W, X0, X1, INK, CREAM, HIGHLIGHT, REDPEN, STRIKE_GRAY
 
 H, FPS, SR = 1920, 30, 44100
-MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 2.0
+MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 1.8
 GAP = 0.12                      # breath between spoken pieces
 
 
@@ -81,10 +81,44 @@ def _words_for(text, mp3, dur):
     return [[w, dur * i / max(1, len(words))] for i, w in enumerate(words)]
 
 
+def eleven_speaker(voice_id, model="eleven_multilingual_v2", stability=0.50, similarity=0.78, speed=1.08, strict=False):
+    """An ElevenLabs voice with fixed settings (Jacob, Dec 19 voice test: Chris, Brian, Daniel)."""
+    import voice as V
+
+    def speak(text, out_mp3, hook=False):
+        old = dict(V.VCFG)
+        V.VCFG.update({"eleven_voice_id": voice_id, "eleven_model": model,
+                       "eleven_settings": {"stability": stability, "similarity_boost": similarity, "style": 0.0,
+                                           "use_speaker_boost": True, "speed": speed}})
+        V.VCFG["hook_settings"] = V.VCFG["eleven_settings"]
+        try:
+            if strict:   # voice tests: never fall back to another voice silently
+                got = V._eleven(text, out_mp3, hook)
+                if not got:
+                    raise RuntimeError(f"ElevenLabs gave no audio for voice {voice_id}")
+                return got
+            return V.speak(text, out_mp3, hook)
+        finally:
+            V.VCFG.clear(); V.VCFG.update(old)
+    return speak
+
+
+def brand_speaker():
+    """The locked Say This Instead reel voice from config.json (sti_reel_v4.voice), else the page default."""
+    try:
+        v = json.load(open(os.path.join(B.ROOT, "config.json"))).get("sti_reel_v4", {}).get("voice")
+    except Exception:
+        v = None
+    if v and v.get("voice_id"):
+        return eleven_speaker(v["voice_id"], v.get("model", "eleven_multilingual_v2"), v.get("stability", 0.5),
+                              v.get("similarity", 0.78), v.get("speed", 1.08))
+    import voice as V
+    return V.speak
+
+
 def voice_track(pieces, wd, voice_fn=None):
     """pieces: list of text. Returns audio (np), [(start, end)], word list [(word, t)]."""
-    import voice as V
-    speak = voice_fn or V.speak
+    speak = voice_fn or brand_speaker()
     out, spans, words, t = [], [], [], 0.0
     for i, text in enumerate(pieces):
         mp3 = os.path.join(wd, f"vo{i}.mp3")
@@ -96,8 +130,9 @@ def voice_track(pieces, wd, voice_fn=None):
         for w, s in _words_for(text, mp3, d):
             words.append((w, t + s, i))
         spans.append((t, t + d)); out.append(a)
-        gap = np.zeros(int(GAP * SR), np.float32)
-        out.append(gap); t += d + GAP
+        g = 0.38 if text.lower().startswith("say") else GAP   # let each better line land before the next beat
+        gap = np.zeros(int(g * SR), np.float32)
+        out.append(gap); t += d + g
     return np.concatenate(out), spans, words
 
 
@@ -110,18 +145,19 @@ def _bg(picture):
     bg = np.asarray(B.grade(src.crop((l, tp, l + W, tp + H)))).astype(np.float32)
     ink = np.array(INK, np.float32)
     g = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
-    shade = 0.40 + 0.25 * np.abs(g - 0.45) * 2                  # darker band where the words sit, darker edges
+    shade = 0.34 + 0.25 * np.abs(g - 0.45) * 2                  # darker band where the words sit, darker edges
     bg = bg * (1 - shade) + ink * shade
     return cv2.cvtColor(np.clip(bg, 0, 255).astype(np.uint8), cv2.COLOR_RGB2BGR)
 
 
 def _push(bg, beat, u):
-    """Continuous camera push; direction changes on every beat so each beat reads as a new shot."""
+    """Continuous Ken Burns move, about 7% zoom plus a slow pan on every beat (Jacob, Dec 19: the frame must always be
+    moving). The direction changes on each beat, so every swap reads as a new shot."""
     dirs = [(0, -1), (1, 0), (0, 1), (-1, 0), (1, -1), (-1, 1)]
     dx, dy = dirs[beat % len(dirs)]
-    z0 = 1.06 + 0.03 * (beat % 2)
-    z = z0 + 0.05 * u
-    cx, cy = W / 2 + dx * 30 * u, H / 2 + dy * 40 * u
+    e = u * u * (3 - 2 * u) * 0.35 + u * 0.65          # steady drift with a soft start
+    z = (1.04 + 0.07 * e) if beat % 2 == 0 else (1.11 - 0.07 * e)   # push in, then pull out
+    cx, cy = W / 2 + dx * 70 * (e - 0.5), H / 2 + dy * 90 * (e - 0.5)
     M = np.float32([[z, 0, W / 2 - z * cx], [0, z, H / 2 - z * cy]])
     return cv2.warpAffine(bg, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
@@ -222,8 +258,11 @@ def recap_layer(p):
     rows = []
     for k, (_, say) in enumerate(p["swaps"]):
         fs, ls = fit(say, "serif", 66, 46, X1 - X0 - 130, 2); rows.append((fs, ls))
-    sf = F("inter_b", 42); share = p.get("share") or "Save this for your next email / Send to a coworker"
-    sl = B.wrap(share, sf, X1 - X0 - 80)
+    share = (p.get("share") or "SAVE THIS \u00b7 SEND TO A COWORKER").upper()   # one line (Jacob, Dec 19)
+    sf = F("anton", 46)
+    while sf.size > 30 and sf.getlength(share) > X1 - X0 - 80:
+        sf = F("anton", sf.size - 2)
+    sl = [share]
     h = 110 + sum(len(ls) * int(fs.size * 1.2) + 40 for fs, ls in rows) + 30 + len(sl) * 54 + 40
     top = int(900 - h / 2)
     d.rounded_rectangle((X0 - 20, top, X1 + 20, top + h), 36, fill=CREAM + (248,))
@@ -298,14 +337,14 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
     for k, (kind, a, b, text) in enumerate(beats):
         if kind == "say":
             prev = beats[k - 1][3]
-            small, srows, sf = phrase_layers(prev, "dont", 640, f"s{k}", small=True)
+            small, srows, sf = phrase_layers(prev, "dont", 720, f"s{k}", small=True)
             lay[k] = {"small": small, "srows": srows}
-            T, rows, f = phrase_layers(text, "say", 930, f"b{k}")
+            T, rows, f = phrase_layers(text, "say", 1010, f"b{k}")
             lay[k].update(T=T, rows=rows, label="SAY THIS")
         else:
-            T, rows, f = phrase_layers(text, "dont", 880, f"b{k}")
+            T, rows, f = phrase_layers(text, "dont", 960, f"b{k}")
             lay[k] = {"T": T, "rows": rows, "label": "STOP SAYING" if kind == "hook" else "INSTEAD OF"}
-        Lb = Layer(); _label(Lb.d, lay[k]["label"], HIGHLIGHT if kind == "say" else STRIKE_GRAY, 560 if kind != "say" else 790)
+        Lb = Layer(); _label(Lb.d, lay[k]["label"], HIGHLIGHT if kind == "say" else STRIKE_GRAY, 700 if kind != "say" else 860)
         lay[k]["lab"] = Lb.done()
     recap = recap_layer(p)
     struck_small = {}
@@ -353,11 +392,6 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
             sp = min(1, max(0, (t - s0) / 0.40))
             if sp > 0:
                 comp(frame, strike_layer(L["rows"], sp, f"b{k}"))
-        wi = [i for i, w in enumerate(words) if w[1] <= t + 0.02]
-        if wi:
-            i = wi[-1]
-            if i not in cap_cache: cap_cache[i] = caption_layer(words, i)
-            comp(frame, cap_cache[i])
         proc.stdin.write(frame.tobytes())
     proc.stdin.close(); proc.wait()
 
@@ -391,5 +425,5 @@ def caption(p):
     lines = [p.get("lead") or p["hook_vo"], ""]
     for dont, say in p["swaps"]:
         lines += [f"\u274c {dont}", f"\u2705 {say}", ""]
-    lines += [p.get("share") or "Save this for your next email. Send it to a coworker.", "", " ".join(p.get("tags", []))]
+    lines += [p.get("caption_share") or "Save this for later. Send it to a coworker who needs it.", "", " ".join(p.get("tags", []))]
     return "\n".join(lines).strip()
