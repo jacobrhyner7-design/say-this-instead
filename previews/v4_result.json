@@ -1,30 +1,14 @@
 {
- "v4_2026-12-29_chris": {
-  "errors": [
-   "length 14.1 s (must be 15 to 22 s): add or trim a swap"
-  ],
-  "duration": 14.087,
-  "recap_at": 12.29,
-  "voice": "chris"
- },
- "v4_2026-12-29_brian": {
-  "errors": [],
-  "duration": 15.192,
-  "recap_at": 13.39,
-  "voice": "brian"
- },
- "v4_2026-12-29_daniel": {
-  "errors": [],
-  "duration": 18.134,
-  "recap_at": 16.33,
-  "voice": "daniel"
- },
  "v4_2026-12-28": {
-  "errors": [
-   "a beat runs 3.2 s; keep every beat near 1.5 to 2 s"
-  ],
-  "duration": 16.241,
-  "recap_at": 14.44,
+  "errors": [],
+  "duration": 15.626,
+  "recap_at": 13.83,
+  "voice": "brand voice"
+ },
+ "v4_2026-12-29": {
+  "errors": [],
+  "duration": 15.392,
+  "recap_at": 13.59,
   "voice": "brand voice"
  }
 }
