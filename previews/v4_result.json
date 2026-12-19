@@ -1,78 +1,30 @@
 {
- "2026-12-28": {
-  "errors": [],
-  "duration": 15.021,
-  "beats": [
-   [
-    "hook",
-    0.0,
-    2.59
-   ],
-   [
-    "say",
-    2.71,
-    4.28
-   ],
-   [
-    "dont",
-    4.4,
-    7.47
-   ],
-   [
-    "say",
-    7.59,
-    8.88
-   ],
-   [
-    "dont",
-    9.0,
-    11.12
-   ],
-   [
-    "say",
-    11.24,
-    12.77
-   ]
+ "v4_2026-12-29_chris": {
+  "errors": [
+   "length 14.1 s (must be 15 to 22 s): add or trim a swap"
   ],
-  "recap_at": 13.02,
-  "voice": "elevenlabs"
+  "duration": 14.087,
+  "recap_at": 12.29,
+  "voice": "chris"
  },
- "2026-12-29": {
+ "v4_2026-12-29_brian": {
   "errors": [],
-  "duration": 15.495,
-  "beats": [
-   [
-    "hook",
-    0.0,
-    2.05
-   ],
-   [
-    "say",
-    2.17,
-    4.14
-   ],
-   [
-    "dont",
-    4.26,
-    6.46
-   ],
-   [
-    "say",
-    6.58,
-    8.7
-   ],
-   [
-    "dont",
-    8.82,
-    10.97
-   ],
-   [
-    "say",
-    11.09,
-    13.25
-   ]
+  "duration": 15.192,
+  "recap_at": 13.39,
+  "voice": "brian"
+ },
+ "v4_2026-12-29_daniel": {
+  "errors": [],
+  "duration": 18.134,
+  "recap_at": 16.33,
+  "voice": "daniel"
+ },
+ "v4_2026-12-28": {
+  "errors": [
+   "a beat runs 3.2 s; keep every beat near 1.5 to 2 s"
   ],
-  "recap_at": 13.5,
-  "voice": "elevenlabs"
+  "duration": 16.241,
+  "recap_at": 14.44,
+  "voice": "brand voice"
  }
 }
