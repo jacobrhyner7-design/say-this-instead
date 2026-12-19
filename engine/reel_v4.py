@@ -110,7 +110,7 @@ def _bg(picture):
     bg = np.asarray(B.grade(src.crop((l, tp, l + W, tp + H)))).astype(np.float32)
     ink = np.array(INK, np.float32)
     g = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
-    shade = 0.58 + 0.22 * np.abs(g - 0.45) * 2                  # darker band where the words sit, darker edges
+    shade = 0.40 + 0.25 * np.abs(g - 0.45) * 2                  # darker band where the words sit, darker edges
     bg = bg * (1 - shade) + ink * shade
     return cv2.cvtColor(np.clip(bg, 0, 255).astype(np.uint8), cv2.COLOR_RGB2BGR)
 
