@@ -143,6 +143,15 @@
       "2026-12-28",
       "2026-12-29"
     ],
-    "_note": "Jacob, Dec 19: reels after the current queue (last old-style reel Dec 27 19:00) use engine/reel_v4.py. The first two wait for his approval in data/v4_approved.json; if not approved in time, a backup reel posts."
+    "_note": "Jacob, Dec 19: reels after the current queue (last old-style reel Dec 27 19:00) use engine/reel_v4.py. The first two wait for his approval in data/v4_approved.json; if not approved in time, a backup reel posts.",
+    "voice": {
+      "name": "Brian",
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "model": "eleven_multilingual_v2",
+      "stability": 0.5,
+      "similarity": 0.78,
+      "speed": 1.08,
+      "_note": "Jacob picked Brian on Dec 19 as the permanent Say This Instead reel voice"
+    }
   }
 }
