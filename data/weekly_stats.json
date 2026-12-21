@@ -848,6 +848,543 @@
      "comments": 0
     }
    ]
+  },
+  "2026-12-21": {
+   "week_of": "2026-12-21",
+   "window": "2026-12-14 to 2026-12-20",
+   "collected_at": "2026-12-21T18:30Z",
+   "page": "Say This Instead",
+   "followers": {
+    "tiktok": 9,
+    "tiktok_prev": 3,
+    "tiktok_total_likes": 126,
+    "instagram": 5,
+    "instagram_prev": 2,
+    "facebook": 0,
+    "youtube": 0
+   },
+   "tiktok_7d": {
+    "v3_post_views": 1544,
+    "note": "TikTok Studio was signed in to @toddlertranslator.co and has no account switcher on web. Views, likes and saves come from the public profile and posts; watch time not available."
+   },
+   "instagram_7d": {
+    "views": 160,
+    "viewers": 119,
+    "interactions": 4,
+    "accounts_engaged": 2,
+    "profile_visits": 6,
+    "follower_view_pct": 13.1
+   },
+   "facebook_7d": {
+    "views": 1690,
+    "daily_views": [
+     238,
+     227,
+     454,
+     267,
+     31,
+     231,
+     242
+    ],
+    "follows": 0,
+    "interactions": 2
+   },
+   "youtube": {
+    "channel": "@saythisinsteadofficial",
+    "subscribers": 0,
+    "uploads": 7,
+    "views_28d": 73
+   },
+   "kit": {
+    "form": "Say This Instead Playbook",
+    "visitors_90d": 4,
+    "subscribers_90d": 0,
+    "conversion_pct": 0
+   },
+   "reach_definition": "reach = TikTok views (proxy, public counter) + Instagram viewers + Facebook viewers; ss_per_reach averages per post; YouTube excluded",
+   "v3_posts": [
+    {
+     "date": "2026-12-14",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "THE RAISE ROOM",
+     "formula": 1,
+     "title": "ASKING OR TELLING?",
+     "tiktok": {
+      "views": 59,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 19,
+      "viewers": 17,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 242,
+      "viewers": 220,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 44,
+      "avg_play_s": 3
+     },
+     "youtube_views": 8,
+     "reach": 296,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 4,
+     "title": "THE SORRY TAX",
+     "tiktok": {
+      "views": 191,
+      "likes": 9,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 1,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 0,
+      "viewers": 0,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "youtube_views": null,
+     "reach": 192,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 4,
+     "title": "THE SORRY TAX",
+     "tiktok": {
+      "views": 85,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 52,
+      "viewers": 39,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 1
+     },
+     "facebook": {
+      "views": 226,
+      "viewers": 210,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 55,
+      "avg_play_s": 3
+     },
+     "youtube_views": 19,
+     "reach": 334,
+     "saves": 0,
+     "sends": 0,
+     "follows": 1,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "THE RAISE ROOM",
+     "formula": 5,
+     "title": "SAME JOB, MORE PAY",
+     "tiktok": {
+      "views": 112,
+      "likes": 0,
+      "saves": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 4,
+      "viewers": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 169,
+      "viewers": 144,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 12,
+      "avg_play_s": 2
+     },
+     "youtube_views": null,
+     "reach": 258,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0039
+    },
+    {
+     "date": "2026-12-16",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "THE RAISE ROOM",
+     "formula": 5,
+     "title": "SAME JOB, MORE PAY",
+     "tiktok": {
+      "views": 65,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 23,
+      "viewers": 23,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 290,
+      "viewers": 276,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 30,
+      "avg_play_s": 2
+     },
+     "youtube_views": 5,
+     "reach": 364,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "MONEY TALKS",
+     "formula": 2,
+     "title": "WHO PAYS FOR THE SALAD?",
+     "tiktok": {
+      "views": 143,
+      "likes": 1,
+      "saves": 2,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 2,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 53,
+      "viewers": 48,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 9,
+      "avg_play_s": 2
+     },
+     "youtube_views": null,
+     "reach": 192,
+     "saves": 2,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0104
+    },
+    {
+     "date": "2026-12-17",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "MONEY TALKS",
+     "formula": 2,
+     "title": "WHO PAYS FOR THE SALAD?",
+     "tiktok": {
+      "views": 75,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 6,
+      "viewers": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 217,
+      "viewers": 196,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 48,
+      "avg_play_s": 4
+     },
+     "youtube_views": 8,
+     "reach": 276,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "REPLY ALL",
+     "formula": 7,
+     "title": "STOP SAYING 'JUST CHECKING IN.'",
+     "tiktok": {
+      "views": 202,
+      "likes": 7,
+      "saves": 5,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 6,
+      "viewers": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 2,
+      "viewers": 2,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "youtube_views": null,
+     "reach": 206,
+     "saves": 5,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0243
+    },
+    {
+     "date": "2026-12-18",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "REPLY ALL",
+     "formula": 7,
+     "title": "THE INVOICE NUDGE",
+     "tiktok": {
+      "views": 73,
+      "likes": 0,
+      "saves": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 10,
+      "viewers": 9,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 24,
+      "viewers": 22,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 2,
+      "avg_play_s": 2
+     },
+     "youtube_views": 5,
+     "reach": 104,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0096
+    },
+    {
+     "date": "2026-12-19",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 5,
+     "title": "THEY TOOK THE CREDIT",
+     "tiktok": {
+      "views": 208,
+      "likes": 0,
+      "saves": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 3,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 0,
+      "viewers": 0,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "youtube_views": null,
+     "reach": 209,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0048
+    },
+    {
+     "date": "2026-12-19",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 5,
+     "title": "'THAT WAS MY IDEA'",
+     "tiktok": {
+      "views": 94,
+      "likes": 1,
+      "saves": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 35,
+      "viewers": 33,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 241,
+      "viewers": 218,
+      "interactions": 1,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 68,
+      "avg_play_s": 4
+     },
+     "youtube_views": 23,
+     "reach": 345,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0029
+    },
+    {
+     "date": "2026-12-20",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "ONE SENTENCE",
+     "formula": 3,
+     "title": "HIS MANAGER SAID 'THE BUDGET IS FROZEN.'",
+     "tiktok": {
+      "views": 169,
+      "likes": 4,
+      "saves": 2,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 3,
+      "viewers": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 1,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 1,
+      "viewers": 1,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "youtube_views": null,
+     "reach": 172,
+     "saves": 2,
+     "sends": 1,
+     "follows": 0,
+     "ss_per_reach": 0.0174
+    },
+    {
+     "date": "2026-12-20",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "ONE SENTENCE",
+     "formula": 3,
+     "title": "ASK FOR A DATE",
+     "tiktok": {
+      "views": 68,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "views": 7,
+      "viewers": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 228,
+      "viewers": 203,
+      "interactions": 0,
+      "saves": 0,
+      "shares": 0,
+      "three_s_views": 43,
+      "avg_play_s": 3
+     },
+     "youtube_views": 4,
+     "reach": 277,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    }
+   ]
   }
  }
 }

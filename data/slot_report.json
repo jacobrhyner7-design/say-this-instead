@@ -1,59 +1,97 @@
 {
- "week": "2026-12-14",
- "evening_19_00": 0.0,
- "morning_07_30": 0.0,
- "winner_slot": null,
+ "week": "2026-12-21",
+ "evening_19_00": 0.0018,
+ "morning_07_30": 0.0101,
+ "winner_slot": "07:30",
  "posts_per_slot": {
-  "19:00": 1,
-  "07:30": 1
+  "19:00": 7,
+  "07:30": 6
  },
  "by_series": {
-  "MONEY TALKS": {
-   "posts": 1,
-   "ss_per_reach": 0.0
-  },
-  "ONE SENTENCE": {
-   "posts": 1,
-   "ss_per_reach": 0.0
-  },
   "THE RAISE ROOM": {
-   "posts": 0,
-   "ss_per_reach": null
+   "posts": 3,
+   "ss_per_reach": 0.0013,
+   "pooled": 0.0011,
+   "reach": 918
   },
   "WORDS THAT COST YOU": {
-   "posts": 0,
-   "ss_per_reach": null
+   "posts": 4,
+   "ss_per_reach": 0.0019,
+   "pooled": 0.0019,
+   "reach": 1080
+  },
+  "MONEY TALKS": {
+   "posts": 2,
+   "ss_per_reach": 0.0052,
+   "pooled": 0.0043,
+   "reach": 468
   },
   "REPLY ALL": {
-   "posts": 0,
-   "ss_per_reach": null
+   "posts": 2,
+   "ss_per_reach": 0.0169,
+   "pooled": 0.0194,
+   "reach": 310
+  },
+  "ONE SENTENCE": {
+   "posts": 2,
+   "ss_per_reach": 0.0087,
+   "pooled": 0.0067,
+   "reach": 449
   }
  },
  "by_formula": {
-  "1": null,
-  "2": {
+  "1": {
    "posts": 1,
-   "ss_per_reach": 0.0
+   "ss_per_reach": 0.0,
+   "pooled": 0.0,
+   "reach": 296
+  },
+  "2": {
+   "posts": 2,
+   "ss_per_reach": 0.0052,
+   "pooled": 0.0043,
+   "reach": 468
   },
   "3": {
-   "posts": 1,
-   "ss_per_reach": 0.0
-  },
-  "4": null,
-  "5": null,
-  "6": null,
-  "7": null
- },
- "by_kind": {
-  "carousel": {
    "posts": 2,
-   "ss_per_reach": 0.0
+   "ss_per_reach": 0.0087,
+   "pooled": 0.0067,
+   "reach": 449
   },
-  "reel": {
-   "posts": 0,
-   "ss_per_reach": null
+  "4": {
+   "posts": 2,
+   "ss_per_reach": 0.0,
+   "pooled": 0.0,
+   "reach": 526
+  },
+  "5": {
+   "posts": 4,
+   "ss_per_reach": 0.0029,
+   "pooled": 0.0026,
+   "reach": 1176
+  },
+  "6": null,
+  "7": {
+   "posts": 2,
+   "ss_per_reach": 0.0169,
+   "pooled": 0.0194,
+   "reach": 310
   }
  },
- "best_post_date": "2026-12-12",
- "note": "Only 2 v3 posts so far, each with reach of about 1 and no saves or sends; no slot winner until each slot has 3 posts. Best pick is weak: Dec 12 held 2 TikTok plays for 19.5s average."
+ "by_kind": {
+  "reel": {
+   "posts": 7,
+   "ss_per_reach": 0.0018,
+   "pooled": 0.001,
+   "reach": 1996
+  },
+  "carousel": {
+   "posts": 6,
+   "ss_per_reach": 0.0101,
+   "pooled": 0.0098,
+   "reach": 1229
+  }
+ },
+ "best_post_date": "2026-12-18",
+ "note": "Slot and format are fully confounded: every 07:30 post was a carousel and every 19:00 post was a reel, so this win may be the format, not the time. Only 14 saves and sends in total. reach = TikTok views (proxy, public counter) + Instagram viewers + Facebook viewers; ss_per_reach averages per post; YouTube excluded."
 }
