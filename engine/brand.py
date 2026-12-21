@@ -280,6 +280,14 @@ def cover(p, H, picture):
         for i, ln in enumerate(ss):
             c.text((W / 2, y + i * sl), ln, fs, WHITE, anchor="ms")
         fk, ks = fit(p["keyword"].upper(), "anton", 128, 112, X1 - X0, 3)
+        kw = p["keyword"].upper()
+        if kw.startswith("STOP SAYING ") and len(ks) > 1:   # Dec 21: keep the quoted phrase together on its own line
+            rest = kw[len("STOP SAYING "):]
+            for size in range(128, 99, -4):
+                f2 = F("anton", size)
+                if f2.getlength(rest) <= X1 - X0:
+                    fk, ks = f2, ["STOP SAYING", rest]
+                    break
         kl = int(fk.size * 1.0)
         ky = y - fs.size * 0.95 - 18 - kl * (len(ks) - 1)
         for i, ln in enumerate(ks):
