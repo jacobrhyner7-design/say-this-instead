@@ -645,7 +645,7 @@
  },
  {
   "date": "2026-12-22",
-  "time": "19:00",
+  "time": "07:30",
   "kind": "carousel",
   "template": "script",
   "series": "WORDS THAT COST YOU",
@@ -677,12 +677,11 @@
   ],
   "scene": "a coworker apologizing for a missed handoff. Seen from behind, a person sits at their desk in an office in the afternoon, turned slightly toward a coworker who stands beside the desk shown only from the chest down with a hand on their chest in an apologetic gesture; an unfinished presentation on the monitor (screen blurred)",
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a coworker apologizing for a missed handoff. Seen from behind, a person sits at their desk in an office in the afternoon, turned slightly toward a coworker who stands beside the desk shown only from the chest down with a hand on their chest in an apologetic gesture; an unfinished presentation on the monitor (screen blurred). Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cover_file": "v3/c09.jpg",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+  "cover_file": "v3/c09.jpg"
  },
  {
   "date": "2026-12-22",
-  "time": "07:30",
+  "time": "19:00",
   "kind": "reel",
   "template": "script",
   "series": "WORDS THAT COST YOU",
@@ -716,8 +715,7 @@
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a coworker apologizing for a missed handoff. Seen from behind, a person sits at their desk in an office in the afternoon, turned slightly toward a coworker who stands beside the desk shown only from the chest down with a hand on their chest in an apologetic gesture; an unfinished presentation on the monitor (screen blurred). Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cover_file": "v3r/r22.jpg",
   "cut_from": "2026-12-22 07:30 carousel",
-  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)"
  },
  {
   "date": "2026-12-23",
@@ -967,7 +965,7 @@
  },
  {
   "date": "2026-12-26",
-  "time": "07:30",
+  "time": "19:00",
   "kind": "carousel",
   "template": "script",
   "series": "MONEY TALKS",
@@ -999,11 +997,12 @@
   ],
   "scene": "a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp",
   "cover_file": "v3/c10.jpg",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
   "date": "2026-12-26",
-  "time": "19:00",
+  "time": "07:30",
   "kind": "reel",
   "template": "script",
   "series": "MONEY TALKS",
@@ -1037,7 +1036,8 @@
   "cover_file": "v3r/r26.jpg",
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "cut_from": "2026-12-26 07:30 carousel",
-  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)"
+  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
   "date": "2026-12-27",
