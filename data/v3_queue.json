@@ -1110,6 +1110,42 @@
   "carousel_story_title": "A CLIENT ASKED 'CAN YOU DO IT CHEAPER?' WHAT SHE SAID NEXT KEPT HER RATE."
  },
  {
+  "date": "2026-12-28",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "THE RAISE ROOM",
+  "formula": 1,
+  "style": "A",
+  "keyword": "BONUS OR RAISE?",
+  "subtitle": "You asked for one and got the other",
+  "speaker": "YOUR MANAGER",
+  "quote": "We can't move your salary, but we got you a bonus!",
+  "context": "You asked for a raise. This is what came back.",
+  "dont": "Oh wow, thank you! That totally works for me.",
+  "say": "Thank you. The bonus covers last year's work. What would it take to move my base pay?",
+  "push_them": "Base pay is set for this year.",
+  "push_you": "Understood. When does next year get set, and who decides? I'll make my case before then.",
+  "why": "A bonus is paid once. Base pay shows up in every paycheck. Thank them for the first, then ask about the second.",
+  "save_moment": "pay talk",
+  "send_to": "a friend who asked for a raise and got a bonus",
+  "lead": "A bonus feels like a yes. Check what happened to the raise you asked for.",
+  "story": [
+   "You asked for more pay.",
+   "Your manager came back with an envelope.",
+   "Now it feels rude to ask about anything else."
+  ],
+  "tags": [
+   "#askforaraise",
+   "#salarynegotiation",
+   "#careeradvice",
+   "#payraise"
+  ],
+  "scene": "a manager offering a bonus envelope to an employee who asked for a raise. Seen from behind and over the shoulder, an employee stands in an empty conference room at dusk, holding up in front of them one sheet of paper with a simple rising bar chart on it; facing them the manager, shown only from the chest down with the head cut off by the top edge of the frame, holds out an open envelope with only the thin plain edges of a stack of banknotes showing at the top, no portrait visible on the bills; a long table with empty chairs behind them, warm lamps on the wall",
+  "cover_file": "v3/c17.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a manager offering a bonus envelope to an employee who asked for a raise. Seen from behind and over the shoulder, an employee stands in an empty conference room at dusk, holding up in front of them one sheet of paper with a simple rising bar chart on it; facing them the manager, shown only from the chest down with the head cut off by the top edge of the frame, holds out an open envelope with only the thin plain edges of a stack of banknotes showing at the top, no portrait visible on the bills; a long table with empty chairs behind them, warm lamps on the wall. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "kind": "reel",
   "format": "v4",
   "time": "19:00",
@@ -1146,6 +1182,42 @@
    "#worktips"
   ],
   "caption_share": "Save this for your next meeting. Send it to a coworker who needs it."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "MONEY TALKS",
+  "formula": 5,
+  "style": "A",
+  "keyword": "THE SALARY QUESTION",
+  "subtitle": "When family asks about your paycheck",
+  "speaker": "YOUR UNCLE",
+  "quote": "So, what are they paying you over there?",
+  "context": "Dinner with the whole family. The table goes quiet.",
+  "dont": "Oh, um... not that much, honestly. Why, is that bad?",
+  "say": "Enough to keep me there. I keep the number private, but ask me what I'm working on.",
+  "push_them": "Come on, we're family.",
+  "push_you": "We are, and it's still private. How's the new truck running?",
+  "why": "A nervous answer invites a second question. A short one and a new topic close the first.",
+  "save_moment": "family dinner",
+  "send_to": "the cousin who gets asked every year",
+  "lead": "You can skip the salary question at family dinner without making it weird.",
+  "story": [
+   "The plates are still full.",
+   "Your uncle asks what you make.",
+   "Everyone stops chewing and waits."
+  ],
+  "tags": [
+   "#moneytalks",
+   "#familyandmoney",
+   "#familydinner",
+   "#boundaries"
+  ],
+  "scene": "an uncle asking what you earn in the middle of a family dinner. Over-the-shoulder view from directly behind a person sitting at a crowded kitchen table at night, only the back of their head and shoulder visible, their fork resting on a full plate; across the table the uncle, shown only from the chest down in a knitted sweater, the top edge of the frame cutting him off below the collar so no neck, chin or head is in the picture, leans in and rubs his thumb against his fingertips in the gesture for money; the hands of other relatives have stopped over serving dishes and glasses, all faces out of frame, warm light falling on the table from a lamp above the frame",
+  "cover_file": "v3/c18.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: an uncle asking what you earn in the middle of a family dinner. Over-the-shoulder view from directly behind a person sitting at a crowded kitchen table at night, only the back of their head and shoulder visible, their fork resting on a full plate; across the table the uncle, shown only from the chest down in a knitted sweater, the top edge of the frame cutting him off below the collar so no neck, chin or head is in the picture, leans in and rubs his thumb against his fingertips in the gesture for money; the hands of other relatives have stopped over serving dishes and glasses, all faces out of frame, warm light falling on the table from a lamp above the frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  },
  {
   "kind": "reel",
