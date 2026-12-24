@@ -1,17 +1,9 @@
 {
- "v4_2026-12-30_music_A_current": {
-  "errors": [],
-  "duration": 18.175,
-  "recap_at": 16.37,
-  "bpm": null,
-  "music_style": "current",
-  "voice": "brand voice"
- },
  "v4_2026-12-30_music_B_new": {
   "errors": [],
-  "duration": 18.0,
-  "recap_at": 16.2,
-  "bpm": 100.0,
+  "duration": 18.484,
+  "recap_at": 16.68,
+  "bpm": 93.5,
   "music_style": "v2",
   "voice": "brand voice"
  }
