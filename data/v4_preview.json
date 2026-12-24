@@ -2,6 +2,11 @@
  "renders": [
   {
    "date": "2026-12-30",
+   "label": "A_current",
+   "music": "current"
+  },
+  {
+   "date": "2026-12-30",
    "label": "B_new",
    "music": "v2"
   }
