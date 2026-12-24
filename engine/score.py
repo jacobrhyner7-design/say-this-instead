@@ -395,8 +395,19 @@ def sti_score(total, beats, recap_t, bpm):
     bass.add(note("electric_bass_finger", STI_MOTIF[2], hold, 0.62, rel=0.1), recap_t)
     for n, v in (("D3", 0.42), ("A3", 0.38), ("F#4", 0.36), ("E4", 0.3)):
         keys.add(note("electric_piano_1", n, hold, v, rel=0.2), recap_t)
-    hb = hit.out(); hb = _filt(hb, "lowpass", 500) * 1.3
-    music = bass.out() + tic.out() * 0.45 + pad.out() * 0.5 + keys.out() * 0.85 + hb
+    hb = _filt(hit.out(), "lowpass", 500)
+    pulse = bass.out() + tic.out() * 0.45 + pad.out() * 0.5
+    r0 = int(recap_t * SR)
+    ref = rms_db(pulse[:r0]) if r0 > 0 else -30
+    k = keys.out()
+    kl = rms_db(k[r0:r0 + int(1.0 * SR)])
+    k = k * 10 ** ((ref + 9 - kl) / 20)              # the warm chord is the loudest moment of the score (no voice there)
+    rest_b = pulse[r0:].copy()
+    pulse[r0:] = rest_b * 10 ** (6 / 20)               # the motif's last note under the chord
+    hl = max((rms_db(hb[int(l * SR):int((l + 0.25) * SR)]) for *_, l in beats if l), default=-120)
+    if hl > -100:
+        hb = hb * 10 ** ((ref + 4 - hl) / 20)        # each deep hit sits a little above the pulse
+    music = pulse + k + hb
     g = np.ones(len(music), np.float32)
     for a, z in dips:
         g[int(a * SR):int(z * SR)] = 0.3
