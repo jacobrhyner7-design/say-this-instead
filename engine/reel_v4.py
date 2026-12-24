@@ -17,7 +17,7 @@ Queue item fields (kind "reel", "format": "v4"):
   share      "SAVE THIS · SEND TO A COWORKER" (one line on the recap card)
   plus keyword / subtitle / cover_file (the reel's own cover image, Dec 16 rule), lead, tags.
 """
-import json, os, subprocess, tempfile
+import json, os, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw
 import cv2
@@ -309,7 +309,8 @@ def check(p):
     return errs
 
 
-def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
+def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None, music_style="current"):
+    """music_style "v2" = scored pulse (Jacob, Dec 24): text and highlights on the beat, music 20 dB under the voice."""
     wd = workdir or tempfile.mkdtemp(); os.makedirs(wd, exist_ok=True)
     errs = check(p)
     if errs:
@@ -328,6 +329,28 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
             beats.append(("dont", spans[j][0], spans[j][1], dont)); j += 1
         beats.append(("say", spans[j][0], spans[j][1], say)); j += 1
     recap_t = speech_end + 0.25
+    v2 = music_style == "v2"
+    st_t, hl_t, bpm = {}, {}, None
+    for k, (kind, a, b, text) in enumerate(beats):   # default timings (current style)
+        if kind in ("hook", "dont"):
+            st_t[k] = 0.15 if kind == "hook" else a + 0.35
+        else:
+            hl_t[k] = a + 0.12
+    if v2:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import score
+        ev = [a for _, a, _, _ in beats[1:]] + list(st_t.values()) + [t + 0.38 for t in hl_t.values()]
+        bpm = score.sti_grid(ev)
+        for k in st_t:                                # red pen starts on the beat
+            a = beats[k][1]; c = score.snap(st_t[k], bpm)
+            if a + 0.1 <= c <= a + 0.75 or (beats[k][0] == "hook" and 0.05 <= c <= 0.5):
+                st_t[k] = c
+        for k in hl_t:                                # highlight lands on the beat
+            a = beats[k][1]; c = score.snap(hl_t[k] + 0.38, bpm) - 0.38
+            if a <= c <= a + 0.6:
+                hl_t[k] = c
+        q = 60 / bpm                                  # recap card lands on the next beat
+        recap_t = round(np.ceil((speech_end + 0.15) / q) * q, 3)
+        total = round(recap_t + RECAP_S, 3)
     longest = max(b[2] - b[1] for b in beats)
     if longest > 3.2:
         errs.append(f"a beat runs {longest:.1f} s; keep every beat near 1.5 to 2 s")
@@ -357,9 +380,9 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
     for k, (kind, a, b, text) in enumerate(beats):
         if kind in ("hook", "dont"):
             put(sfx_whoosh(seed=k), max(0, a - 0.12) if k else 0.0)
-            put(sfx_pen(seed=k + 10), (0.15 if kind == "hook" else a + 0.35))
+            put(sfx_pen(seed=k + 10), st_t[k])
         else:
-            put(sfx_swish(seed=k + 20), a + 0.12)
+            put(sfx_swish(seed=k + 20), hl_t[k])
     put(sfx_whoosh(0.45, seed=99), max(0, recap_t - 0.15))
 
     proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
@@ -383,12 +406,12 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
             if k not in struck_small:
                 struck_small[k] = strike_layer(L["srows"], 1.0, f"s{k}")
             comp(frame, L["small"], alpha=0.9); comp(frame, struck_small[k], alpha=0.9)
-            hp = min(1, max(0, (t - a - 0.12) / 0.38))
+            hp = min(1, max(0, (t - hl_t[k]) / 0.38))
             comp(frame, highlight_layer(L["rows"], hp, f"h{k}"))
             comp(frame, L["T"], dy=int((1 - pop) * 24))
         else:
             comp(frame, L["T"], alpha=pop, dy=int((1 - pop) * 24))
-            s0 = 0.15 if kind == "hook" else a + 0.35
+            s0 = st_t[k]
             sp = min(1, max(0, (t - s0) / 0.40))
             if sp > 0:
                 comp(frame, strike_layer(L["rows"], sp, f"b{k}"))
@@ -397,7 +420,14 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
 
     # sound: voice from 0.0, effects, low dark music bed, hard cut at the end
     n = int(total * SR)
-    mix = np.zeros(n, np.float32); v = vo[:n]; mix[:len(v)] += v; mix += sfx[:n]
+    mix = np.zeros(n, np.float32); v = vo[:n]; mix[:len(v)] += v
+    if v2:
+        sb = [(kind, a, b, st_t.get(k), (hl_t[k] + 0.38) if k in hl_t else None) for k, (kind, a, b, text) in enumerate(beats)]
+        mus = score.sti_score(total, sb, recap_t, bpm)[:n]
+        mix, _ = score.mix(mix, mus, under_db=float(B.CFG.get("sti_music_v2", {}).get("under_db", 19)) if hasattr(B, "CFG") else 19.0,
+                           ref=(0.0, recap_t))
+        music = None                                  # the score replaces the bed
+    mix += sfx[:n]
     f = int(0.008 * SR); mix[-f:] *= np.linspace(1, 0, f)
     p_wav = os.path.join(wd, "mix.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", p_wav],
@@ -416,7 +446,7 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None):
     thumb = os.path.splitext(out_mp4)[0] + "_thumb.jpg"
     cov_pic = os.path.join(B.ROOT, "engine", "scenes", p["cover_file"]) if p.get("cover_file") else picture
     B.cover(p, H, cov_pic).img.convert("RGB").save(thumb, quality=90)
-    return {"reel": out_mp4, "thumb": thumb, "errors": errs, "duration": total,
+    return {"reel": out_mp4, "thumb": thumb, "errors": errs, "duration": total, "bpm": bpm, "music_style": music_style,
             "beats": [(k, round(a, 2), round(b, 2)) for k, a, b, _ in beats], "recap_at": round(recap_t, 2)}
 
 

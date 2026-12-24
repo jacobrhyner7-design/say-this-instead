@@ -1,5 +1,6 @@
 """Render v4 reels for Jacob's review without posting anything. Reads data/v4_preview.json:
   {"renders": [{"date": "2026-12-29", "voice": "chris"}, {"date": "2026-12-28"}]}
+  optional "music": "v2" (scored pulse, Jacob Dec 24) and "label" (added to the file name)
 "voice" picks an ElevenLabs test voice from VOICES (strict: no silent fallback); no voice = the brand voice in
 config.json. Writes previews/v4_<date>[_<voice>].mp4, _thumb.jpg, _caption.txt and previews/v4_result.json."""
 import json, os, sys
@@ -13,15 +14,15 @@ q = json.load(open(os.path.join(ROOT, "data", "v3_queue.json")))
 os.makedirs(os.path.join(ROOT, "previews"), exist_ok=True)
 res = {}
 for job in req["renders"]:
-    d, v = job["date"], job.get("voice")
+    d, v, ms = job["date"], job.get("voice"), job.get("music", "current")
     p = next(x for x in q if x["date"] == d and x["kind"] == "reel")
-    name = f"v4_{d}" + (f"_{v}" if v else "")
+    name = f"v4_{d}" + (f"_{v}" if v else "") + (f"_music_{job['label']}" if job.get("label") else "")
     out = os.path.join(ROOT, "previews", name + ".mp4")
     pic = os.path.join(ROOT, "engine", "scenes", p.get("bg_file") or p["cover_file"])
     fn = reel_v4.eleven_speaker(VOICES[v], job.get("model", "eleven_multilingual_v2"), 0.50, 0.78, 1.08, strict=True) if v else None
     try:
-        r = reel_v4.render(p, out, pic, music=daily_v3.music_for(p), workdir=f"/tmp/{name}", voice_fn=fn)
-        res[name] = {k: r[k] for k in ("errors", "duration", "recap_at") if k in r}
+        r = reel_v4.render(p, out, pic, music=daily_v3.music_for(p), workdir=f"/tmp/{name}", voice_fn=fn, music_style=ms)
+        res[name] = {k: (float(r[k]) if hasattr(r[k], "item") else r[k]) for k in ("errors", "duration", "recap_at", "bpm", "music_style") if k in r}
         res[name]["voice"] = v or "brand voice"
     except Exception as e:
         res[name] = {"errors": [f"render failed: {str(e)[:200]}"]}
