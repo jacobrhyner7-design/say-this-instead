@@ -1,18 +1,28 @@
 {
- "v4_2026-12-30_music_A_current": {
-  "errors": [],
-  "duration": 18.431,
-  "recap_at": 16.63,
+ "v4_2026-12-25": {
+  "errors": [
+   "a beat runs 3.5 s; keep every beat near 1.5 to 2 s"
+  ],
+  "duration": 18.929,
+  "recap_at": 17.13,
   "bpm": null,
   "music_style": "current",
   "voice": "brand voice"
  },
- "v4_2026-12-30_music_B_new": {
+ "v4_2026-12-26": {
   "errors": [],
-  "duration": 18.77,
-  "recap_at": 16.97,
-  "bpm": 99.0,
-  "music_style": "v2",
+  "duration": 18.093,
+  "recap_at": 16.29,
+  "bpm": null,
+  "music_style": "current",
+  "voice": "brand voice"
+ },
+ "v4_2026-12-27": {
+  "errors": [],
+  "duration": 18.038,
+  "recap_at": 16.24,
+  "bpm": null,
+  "music_style": "current",
   "voice": "brand voice"
  }
 }
