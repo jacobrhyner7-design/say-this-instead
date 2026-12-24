@@ -922,46 +922,43 @@
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "share": "SAVE THIS · SEND TO A COWORKER",
   "date": "2026-12-25",
   "time": "07:30",
-  "kind": "reel",
-  "template": "replyall",
   "series": "REPLY ALL",
   "formula": 6,
-  "style": "A",
   "keyword": "ONE MORE PROJECT?",
   "subtitle": "Say this before your plate breaks",
-  "speaker": "YOUR BOSS",
-  "quote": "Can you take on the January launch too? Need it by Friday.",
-  "context": "Your plate is already full. The message is waiting.",
-  "card": "chat",
-  "card_from": "Boss",
-  "incoming": "Can you take on the January launch too? Need it by Friday.",
-  "dont": "Sure, I can do that!",
-  "say": "Happy to help. To hit Friday, which of my current projects should move?",
-  "push_them": "Can't you just fit it in?",
-  "push_you": "I can do it well or do it all by Friday. Which matters most?",
-  "why": "You stay helpful and make the trade-off visible, instead of quietly absorbing it.",
-  "save_moment": "surprise project",
-  "send_to": "a coworker drowning in work",
-  "lead": "\"Sure, I can do that\" sounds like a yes. Your boss hears \"I have room for more.\"",
-  "story": [
-   "Your plate is already full.",
-   "A new project shows up in chat.",
-   "The fastest reply is the one that costs you every weekend this month."
+  "cover_file": "v3r/r25.jpg",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)",
+  "hook_text": "Sure, I can do that!",
+  "hook_vo": "Stop saying “Sure, I can do that” when your plate is already full.",
+  "swaps": [
+   [
+    "Sure, I can do that!",
+    "Happy to help. Which project should move?"
+   ],
+   [
+    "I'll just work this weekend.",
+    "To do this well, I need until Tuesday."
+   ],
+   [
+    "No problem, I'll fit it in.",
+    "I can do it well or fast. Which matters?"
+   ]
   ],
+  "lead": "Three replies that quietly fill your weekend, and what to say when the extra project lands.",
+  "caption_share": "Save this for the next surprise project. Send it to a coworker who needs it.",
   "tags": [
    "#workplacetips",
    "#careeradvice",
    "#worklifebalance",
    "#managingup"
-  ],
-  "scene": "a boss piling one more project on a full plate. Seen from behind, an employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message; a hand reaches in from the edge of the frame dropping one more thick folder on the pile, the boss's body out of frame",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a boss piling one more project on a full plate. Seen from behind, an employee sits at a desk buried in tall stacks of folders, phone lighting up with a new message; a hand reaches in from the edge of the frame dropping one more thick folder on the pile, the boss's body out of frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cover_file": "v3r/r25.jpg",
-  "cut_from": "2026-12-25 07:30 carousel",
-  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+  ]
  },
  {
   "date": "2026-12-26",
@@ -1001,43 +998,43 @@
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "share": "SAVE THIS · SEND TO A FRIEND",
   "date": "2026-12-26",
   "time": "07:30",
-  "kind": "reel",
-  "template": "script",
   "series": "MONEY TALKS",
   "formula": 2,
-  "style": "A",
   "keyword": "WHO BRINGS IT UP?",
   "subtitle": "When the trip money never came back",
-  "speaker": "YOUR GROUP CHAT",
-  "quote": "That trip was so good. Let's do it again soon!",
-  "context": "You covered the cabin. Nobody has paid you back yet.",
-  "dont": "No rush at all, whenever you get a chance!",
-  "say": "It was great. Can you send your share of the cabin by Friday? I'm closing out my month.",
-  "push_them": "Oh! Totally forgot. Can I do it after the holidays?",
-  "push_you": "Sure. Let's say January 5th. I'll send a reminder that morning.",
-  "why": "\"Whenever\" means never. A date keeps the money and the friendship.",
-  "save_moment": "group trip",
-  "send_to": "the friend who always covers the bill",
-  "lead": "Waiting for a friend to remember they owe you is the most expensive way to stay polite.",
-  "story": [
-   "You put the cabin on your card.",
-   "Everyone said they'd pay you back.",
-   "Two weeks later, the group chat is just photos."
+  "cover_file": "v3r/r26.jpg",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)",
+  "hook_text": "No rush, whenever you get a chance!",
+  "hook_vo": "Stop saying “no rush” when a friend owes you money.",
+  "swaps": [
+   [
+    "No rush, whenever you get a chance!",
+    "Can you send your share by Friday?"
+   ],
+   [
+    "Sorry to bother you about this...",
+    "Quick reminder about the cabin money."
+   ],
+   [
+    "It's fine, don't worry about it.",
+    "Let's say January 5th. I'll remind you that morning."
+   ]
   ],
+  "lead": "Three polite phrases that keep you waiting for money, and what to say instead.",
+  "caption_share": "Save this for the next group trip. Send it to the friend who always covers the bill.",
   "tags": [
    "#moneytalks",
    "#friendsandmoney",
    "#personalfinance",
    "#moneytips"
-  ],
-  "scene": "a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp",
-  "cover_file": "v3r/r26.jpg",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cut_from": "2026-12-26 07:30 carousel",
-  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+  ]
  },
  {
   "date": "2026-12-27",
@@ -1079,43 +1076,42 @@
   "cover_file": "v3/c14.jpg"
  },
  {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "share": "SAVE THIS · SEND TO A FREELANCER",
   "date": "2026-12-27",
   "time": "19:00",
-  "kind": "reel",
-  "template": "script",
   "series": "ONE SENTENCE",
   "formula": 3,
-  "style": "A",
-  "speaker": "THE CLIENT",
-  "quote": "Love the proposal. Can you do it cheaper?",
-  "context": "A scene most freelancers know. She had priced it fairly.",
-  "dont": "Sure, I can knock some off.",
-  "say": "I can't lower the rate, but I can lower the scope. Which part matters most to you?",
-  "push_them": "Someone else quoted less.",
-  "push_you": "That may be a good fit. If you want this scope done this way, the rate stands.",
-  "why": "Trading scope for price protects your rate and still gives them a yes.",
-  "save_moment": "discount request",
-  "send_to": "a freelancer who undercharges",
-  "lead": "\"Can you do it cheaper?\" is a test. The first answer sets every price after it.",
-  "story": [
-   "She priced the project fairly.",
-   "The client loved it and asked for less.",
-   "One sentence kept the rate and the client."
+  "keyword": "KEEP YOUR RATE",
+  "subtitle": "When a client asks for a discount",
+  "cover_file": "v3r/r27.jpg",
+  "hook_text": "Sure, I can knock some off.",
+  "hook_vo": "Stop saying “I can knock some off” to clients.",
+  "swaps": [
+   [
+    "Sure, I can knock some off.",
+    "I can't lower the rate, but I can lower the scope."
+   ],
+   [
+    "I know it's a lot, sorry.",
+    "This price covers the full scope."
+   ],
+   [
+    "I guess I could go lower.",
+    "If this scope works for you, the rate stands."
+   ]
   ],
+  "lead": "Three replies that cost freelancers money when a client asks for a discount, and what to say instead.",
+  "caption_share": "Save this for your next proposal. Send it to a freelancer who undercharges.",
   "tags": [
    "#freelancing",
    "#pricing",
    "#smallbusiness",
    "#freelancetips"
-  ],
-  "scene": "a client asking a freelancer to lower her price. Over-the-shoulder view from behind a woman freelancer sitting upright at a cafe table at dusk; across the table only the client's hands are visible, sliding a printed proposal back toward her with a pen on it, the client's head out of frame",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a client asking a freelancer to lower her price. Over-the-shoulder view from behind a woman freelancer sitting upright at a cafe table at dusk; across the table only the client's hands are visible, sliding a printed proposal back toward her with a pen on it, the client's head out of frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cover_file": "v3r/r27.jpg",
-  "cut_from": "2026-12-27 07:30 carousel",
-  "keyword": "KEEP YOUR RATE",
-  "subtitle": "When a client asks for a discount",
-  "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
-  "carousel_story_title": "A CLIENT ASKED 'CAN YOU DO IT CHEAPER?' WHAT SHE SAID NEXT KEPT HER RATE."
+  ]
  },
  {
   "date": "2026-12-28",

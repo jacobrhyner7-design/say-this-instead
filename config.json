@@ -138,7 +138,7 @@
     "_note": "Dec 16: Facebook turned the video+photo carousel into a reel of slide 1 only, so Facebook gets photos only"
   },
   "sti_reel_v4": {
-    "from_date": "2026-12-28",
+    "from_date": "2026-12-25",
     "review_first": [
       "2026-12-28",
       "2026-12-29"
@@ -152,7 +152,8 @@
       "similarity": 0.78,
       "speed": 1.08,
       "_note": "Jacob picked Brian on Dec 19 as the permanent Say This Instead reel voice"
-    }
+    },
+    "_note2": "Jacob, Dec 24: the improved v4 reels start today onwards; the Dec 25, 26 and 27 reels were rewritten as v4 (approved by his request)."
   },
   "sti_music_v2": {
     "enabled": false,
