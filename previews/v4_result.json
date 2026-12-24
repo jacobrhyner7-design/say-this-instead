@@ -1,26 +1,10 @@
 {
  "v4_2026-12-25": {
   "errors": [
-   "a beat runs 3.5 s; keep every beat near 1.5 to 2 s"
+   "a beat runs 3.3 s; keep every beat near 1.5 to 2 s"
   ],
-  "duration": 18.929,
-  "recap_at": 17.13,
-  "bpm": null,
-  "music_style": "current",
-  "voice": "brand voice"
- },
- "v4_2026-12-26": {
-  "errors": [],
-  "duration": 18.093,
-  "recap_at": 16.29,
-  "bpm": null,
-  "music_style": "current",
-  "voice": "brand voice"
- },
- "v4_2026-12-27": {
-  "errors": [],
-  "duration": 18.038,
-  "recap_at": 16.24,
+  "duration": 18.678,
+  "recap_at": 16.88,
   "bpm": null,
   "music_style": "current",
   "voice": "brand voice"
