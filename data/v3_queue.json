@@ -1264,5 +1264,79 @@
    "#communicationskills"
   ],
   "caption_share": "Save this for your next email. Send it to a coworker who needs it."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'IT WAS NOTHING.'",
+  "subtitle": "When a senior leader praises your work",
+  "speaker": "YOUR BOSS'S BOSS",
+  "quote": "That launch deck you made was really sharp.",
+  "context": "Thirty seconds alone in the elevator. Then the doors open.",
+  "dont": "Oh, it was nothing. Anyone could have done it.",
+  "say": "Thank you. The hard part was making the pricing story simple. I'm proud of how it landed.",
+  "push_them": "Who else worked on it?",
+  "push_you": "The data team pulled the numbers. I built the story. I'd like the next launch too.",
+  "why": "Brushing off praise erases the work. A plain thank you and one detail help them remember who did it.",
+  "save_moment": "praise from a leader",
+  "send_to": "the coworker who always says it was nothing",
+  "lead": "Praise from a senior leader is a short window. \"It was nothing\" closes it.",
+  "story": [
+   "The elevator doors close.",
+   "Your boss's boss says your deck was sharp.",
+   "You have about twenty seconds to answer."
+  ],
+  "tags": [
+   "#careeradvice",
+   "#careergrowth",
+   "#confidenceatwork",
+   "#workplacecommunication"
+  ],
+  "scene": "a senior leader praising an employee's work during a short elevator ride at night. Seen from behind and over the shoulder, an employee stands in a dim wood-paneled elevator holding a closed laptop against their chest; beside them the senior leader in a dark suit, shown only from the chest down with the head cut off by the top edge of the frame, holds a printed presentation deck with a simple bar chart on the cover page and taps it with one finger; the round floor buttons glow amber on a brass panel, the doors closed, no mirrors, no reflective walls",
+  "cover_file": "v3/c19.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a senior leader praising an employee's work during a short elevator ride at night. Seen from behind and over the shoulder, an employee stands in a dim wood-paneled elevator holding a closed laptop against their chest; beside them the senior leader in a dark suit, shown only from the chest down with the head cut off by the top edge of the frame, holds a printed presentation deck with a simple bar chart on the cover page and taps it with one finger; the round floor buttons glow amber on a brass panel, the doors closed, no mirrors, no reflective walls. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2026-12-30",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "keyword": "'WOULD IT BE OKAY?'",
+  "subtitle": "How to ask for a day off",
+  "cover_file": "v4/r30.jpg",
+  "hook_text": "Would it be okay if I took Friday off?",
+  "hook_vo": "Stop asking “would it be okay” for a day off.",
+  "swaps": [
+   [
+    "Would it be okay if I took Friday off?",
+    "I'd like Friday off. My work is covered."
+   ],
+   [
+    "Sorry, I know it's a busy week.",
+    "Sam has my client calls while I'm out."
+   ],
+   [
+    "I can still check email if needed.",
+    "I'll be offline until Monday."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three lines that turn a nervous time-off request into a clear plan.",
+  "tags": [
+   "#timeoff",
+   "#careeradvice",
+   "#boundariesatwork",
+   "#worklife"
+  ],
+  "caption_share": "Save this for your next time-off request. Send it to a coworker who needs it."
  }
 ]
