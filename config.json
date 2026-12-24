@@ -153,5 +153,10 @@
       "speed": 1.08,
       "_note": "Jacob picked Brian on Dec 19 as the permanent Say This Instead reel voice"
     }
+  },
+  "sti_music_v2": {
+    "enabled": false,
+    "under_db": 19,
+    "_note": "Jacob, Dec 24: scored pulse (reel_v4 music_style v2) only after he picks version B in the A/B review. Until then reels keep the current bed."
   }
 }
