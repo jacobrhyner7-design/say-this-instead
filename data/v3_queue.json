@@ -1334,5 +1334,85 @@
    "#worklife"
   ],
   "caption_share": "Save this for your next time-off request. Send it to a coworker who needs it."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "replyall",
+  "series": "REPLY ALL",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'NOTED.'",
+  "subtitle": "When your mistake gets flagged on reply all",
+  "speaker": "YOUR INBOX",
+  "quote": "Re: Weekly sales report. Flagging that these totals don't match the dashboard.",
+  "context": "Reply all. Your boss is on the thread.",
+  "card": "email",
+  "card_from": "You",
+  "card_them": "Priya",
+  "incoming": "Flagging that these totals don't match the dashboard.",
+  "card_to": "Priya, Dana (manager)",
+  "card_subject": "Weekly sales report",
+  "dont": "Noted.",
+  "say": "Good catch, thanks. Corrected totals are attached. The report used last week's export.",
+  "push_them": "What caused the mismatch?",
+  "push_you": "The export ran before the update. I now check totals against the dashboard before sending.",
+  "why": "\"Noted\" reads cold, and it leaves the mistake as the last word. A thank you and the fixed file end the thread on you.",
+  "save_moment": "reply-all correction",
+  "send_to": "the coworker who answers everything with \"Noted.\"",
+  "lead": "\"Noted\" ends the email. It doesn't end the mistake. Here's the reply that does.",
+  "story": [
+   "Your coworker hits reply all.",
+   "Your boss is on the thread.",
+   "Your report has the wrong totals."
+  ],
+  "tags": [
+   "#emailtips",
+   "#workplacecommunication",
+   "#careeradvice",
+   "#officelife"
+  ],
+  "scene": "a coworker flagging a mistake in your report on a reply-all email that your boss can see. Seen from behind and over the shoulder, a person sits on a dark couch at night with a laptop on their knees, the laptop screen a soft blurred glow with no readable text; on the low coffee table in front of them a printed report lies open with one column of totals circled in red pen, a red pen resting on it beside a cold mug; their hand hovers over the keyboard, about to reply; a single warm floor lamp at the side of the frame, the rest of the room in deep shadow",
+  "cover_file": "v3/c20.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a coworker flagging a mistake in your report on a reply-all email that your boss can see. Seen from behind and over the shoulder, a person sits on a dark couch at night with a laptop on their knees, the laptop screen a soft blurred glow with no readable text; on the low coffee table in front of them a printed report lies open with one column of totals circled in red pen, a red pen resting on it beside a cold mug; their hand hovers over the keyboard, about to reply; a single warm floor lamp at the side of the frame, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2026-12-31",
+  "series": "THE RAISE ROOM",
+  "formula": 7,
+  "keyword": "'ANY FEEDBACK FOR ME?'",
+  "subtitle": "What to ask in your next one-on-one",
+  "cover_file": "v4/r31.jpg",
+  "hook_text": "Any feedback for me?",
+  "hook_vo": "Stop asking “any feedback for me?”",
+  "swaps": [
+   [
+    "Any feedback for me?",
+    "What should I do more of next quarter?"
+   ],
+   [
+    "I hope that project was okay.",
+    "What would have made that project better?"
+   ],
+   [
+    "Sorry, I'll do better.",
+    "Thanks. I'll try that on the next project."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three feedback questions that get you a real answer instead of \"you're doing great.\"",
+  "tags": [
+   "#careeradvice",
+   "#careergrowth",
+   "#oneonone",
+   "#feedback"
+  ],
+  "caption_share": "Save this for your next one-on-one. Send it to a coworker who needs it."
  }
 ]
