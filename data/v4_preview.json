@@ -1,4 +1,5 @@
 {
  "renders": [],
- "hooks": true
+ "hooks": true,
+ "run": 2
 }
