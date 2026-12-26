@@ -1,0 +1,43 @@
+[
+ {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "share": "SAVE THIS · SEND TO A FREELANCER",
+  "date": "2026-12-27",
+  "time": "19:00",
+  "series": "ONE SENTENCE",
+  "formula": 3,
+  "keyword": "KEEP YOUR RATE",
+  "subtitle": "When a client asks for a discount",
+  "cover_file": "v3r/r27.jpg",
+  "hook_text": "Sure, I can knock some off.",
+  "hook_vo": "Stop saying “I can knock some off” to clients.",
+  "swaps": [
+   [
+    "Sure, I can knock some off.",
+    "I can't lower the rate, but I can lower the scope."
+   ],
+   [
+    "I know it's a lot, sorry.",
+    "This price covers the full scope."
+   ],
+   [
+    "I guess I could go lower.",
+    "If this scope works for you, the rate stands."
+   ]
+  ],
+  "lead": "Three replies that cost freelancers money when a client asks for a discount, and what to say instead.",
+  "caption_share": "Save this for your next proposal. Send it to a freelancer who undercharges.",
+  "tags": [
+   "#freelancing",
+   "#pricing",
+   "#smallbusiness",
+   "#freelancetips"
+  ],
+  "gate_errors": [
+   "a beat runs 3.3 s; keep every beat near 1.5 to 2 s"
+  ]
+ }
+]
