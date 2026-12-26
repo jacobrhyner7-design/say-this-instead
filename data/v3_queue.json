@@ -1414,5 +1414,81 @@
    "#feedback"
   ],
   "caption_share": "Save this for your next one-on-one. Send it to a coworker who needs it."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'I'LL TRY.'",
+  "subtitle": "When your boss asks about the deadline",
+  "speaker": "YOUR MANAGER",
+  "quote": "Can you have the client proposal done by Friday?",
+  "context": "Monday standup. The whole team is listening.",
+  "dont": "I'll try.",
+  "say": "Friday works if I get the pricing from Sam by Wednesday. I'll confirm with you then.",
+  "push_them": "Can't you just aim for Friday?",
+  "push_you": "I can. I'd rather give you a date I'll hit than a hope.",
+  "why": "\"I'll try\" sounds humble, but it gives your manager nothing to plan around. A date with one condition sounds like someone running the project.",
+  "save_moment": "deadline questions",
+  "send_to": "the coworker who answers every deadline with \"I'll try\"",
+  "lead": "\"I'll try\" sounds safe. To a manager it sounds like maybe. Here's the answer that sounds like a plan.",
+  "story": [
+   "Monday standup.",
+   "Your manager asks if Friday works.",
+   "The whole team waits for your answer."
+  ],
+  "tags": [
+   "#careeradvice",
+   "#workplacecommunication",
+   "#confidenceatwork",
+   "#deadlines"
+  ],
+  "scene": "a manager asking an employee if a project will hit its Friday deadline during a morning standup. Seen from behind and over the shoulder, an employee stands in a dim meeting room holding a paper coffee cup, facing a whiteboard covered in a hand-drawn project timeline made only of boxes and arrows, the last box circled twice in red marker; the manager stands beside the whiteboard, shown only from the chest down with the head cut off by the top edge of the frame, tapping the circled box with a capped marker; a warm pendant lamp hangs low, blinds drawn, the rest of the room in deep shadow",
+  "cover_file": "v3/c21.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a manager asking an employee if a project will hit its Friday deadline during a morning standup. Seen from behind and over the shoulder, an employee stands in a dim meeting room holding a paper coffee cup, facing a whiteboard covered in a hand-drawn project timeline made only of boxes and arrows, the last box circled twice in red marker; the manager stands beside the whiteboard, shown only from the chest down with the head cut off by the top edge of the frame, tapping the circled box with a capped marker; a warm pendant lamp hangs low, blinds drawn, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2027-01-01",
+  "series": "MONEY TALKS",
+  "formula": 7,
+  "keyword": "STOP SAYING 'I'M TOO BROKE'",
+  "subtitle": "When friends plan a trip you can't afford",
+  "cover_file": "v4/r32.jpg",
+  "hook_text": "Sorry, I'm too broke right now.",
+  "hook_vo": "Stop saying “I'm too broke” to your friends.",
+  "swaps": [
+   [
+    "Sorry, I'm too broke right now.",
+    "That's not in my budget this month."
+   ],
+   [
+    "Maybe next time, I guess?",
+    "I'll sit this one out. Let's plan a cheaper night soon."
+   ],
+   [
+    "I'll just put it on my card.",
+    "I'm saving for something, so I'm skipping this one."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "lead": "Three ways to turn down an expensive plan without apologizing for your budget.",
+  "tags": [
+   "#moneytalks",
+   "#budgeting",
+   "#friendsandmoney",
+   "#personalfinance"
+  ],
+  "caption_share": "Save this for the next pricey invite. Send it to a friend who needs it.",
+  "scene": "friends planning an expensive trip in the group chat while you look at your own budget. Hands only, a person sits at a kitchen table at night holding a phone whose screen is a soft blurred glow of message bubbles with no readable text; on the table in front of them lie a glossy beach-resort travel brochure, a short stack of opened bills and a calculator; one warm pendant lamp overhead, the rest of the kitchen in deep shadow",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: friends planning an expensive trip in the group chat while you look at your own budget. Hands only, a person sits at a kitchen table at night holding a phone whose screen is a soft blurred glow of message bubbles with no readable text; on the table in front of them lie a glossy beach-resort travel brochure, a short stack of opened bills and a calculator; one warm pendant lamp overhead, the rest of the kitchen in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  }
 ]
