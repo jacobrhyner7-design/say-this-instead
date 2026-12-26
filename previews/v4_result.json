@@ -1,10 +1,60 @@
 {
- "v4_2026-12-25": {
+ "hook_1_price_tag": {
+  "errors": [
+   "length 14.9 s (must be 15 to 22 s)"
+  ],
+  "duration": 14.931,
+  "answer_at": 8.38,
+  "strike_at": 6.28,
+  "spans": [
+   [
+    0.0,
+    2.46
+   ],
+   [
+    2.58,
+    6.63
+   ],
+   [
+    6.75,
+    8.0
+   ],
+   [
+    8.38,
+    10.85
+   ],
+   [
+    10.97,
+    12.88
+   ]
+  ]
+ },
+ "hook_5_landlord": {
   "errors": [],
-  "duration": 18.695,
-  "recap_at": 16.9,
-  "bpm": null,
-  "music_style": "current",
-  "voice": "brand voice"
+  "duration": 15.783,
+  "answer_at": 7.99,
+  "strike_at": 5.84,
+  "spans": [
+   [
+    0.0,
+    3.17
+   ],
+   [
+    3.29,
+    6.19
+   ],
+   [
+    6.31,
+    7.61
+   ],
+   [
+    7.99,
+    11.02
+   ],
+   [
+    11.14,
+    13.73
+   ]
+  ]
  }
 }
