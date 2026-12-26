@@ -47,4 +47,16 @@ for job in req["renders"]:
         res[name] = {"errors": [f"render failed: {str(e)[:200]}"]}
     open(os.path.join(ROOT, "previews", f"v4_{d}_caption.txt"), "w").write(reel_v4.caption(p))
     print(name, res[name])
+if req.get("hooks"):   # wide-net hook reel drafts (Jacob, Dec 26): data/hook_drafts.json, format v4h
+    import reel_hook
+    for p in json.load(open(os.path.join(ROOT, "data", "hook_drafts.json")))["drafts"]:
+        out = os.path.join(ROOT, p["file"]); name = os.path.splitext(os.path.basename(out))[0]
+        fn = cached(reel_hook.R.brand_speaker(), name)
+        try:
+            r = reel_hook.render(p, out, music=daily_v3.music_for({"date": name}), workdir=f"/tmp/{name}", voice_fn=fn)
+            res[name] = {k: r[k] for k in ("errors", "duration", "answer_at", "strike_at", "spans") if k in r}
+        except Exception as e:
+            res[name] = {"errors": [f"render failed: {str(e)[:300]}"]}
+        open(os.path.splitext(out)[0] + "_caption.txt", "w").write(reel_hook.caption(p))
+        print(name, res[name])
 json.dump(res, open(os.path.join(ROOT, "previews", "v4_result.json"), "w"), indent=1)

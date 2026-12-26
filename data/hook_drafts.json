@@ -1,0 +1,64 @@
+{
+ "note": "Jacob, Dec 26 (12:02): wide-net hook reels (format v4h, engine/reel_hook.py). Two review drafts first: concept 1 ($4,000 price tag) and concept 5 (landlord rent text). Not queued, not posted, until Jacob greenlights them (\"hook_greenlit\": true, set only by the chat session). After that, 2 experiment reels a week rotate the 6 concepts; queued posts stay untouched.",
+ "hook_greenlit": false,
+ "drafts": [
+  {
+   "review_draft": 1,
+   "hook_concept": 1,
+   "kind": "reel",
+   "format": "v4h",
+   "experiment": "hook",
+   "series": "MONEY TALKS",
+   "concept": "price_tag",
+   "tag_text": "$4,000",
+   "weak_label": "YOU SAID",
+   "hook_text": "This sentence just cost [r]$4,000[/r].",
+   "hook_vo": "This sentence just cost four thousand dollars.",
+   "setup_vo": "The contractor said four grand, and you said yes before he finished.",
+   "weak": "Sure, that works.",
+   "says": [
+    "Thanks. Can you walk me through the line items first?",
+    "Is there any flexibility on that number?"
+   ],
+   "share": "SAVE THIS · SEND TO A FRIEND",
+   "caption_share": "Save this for your next quote. Send it to a friend who's about to hire someone.",
+   "lead": "\"Sure, that works\" is the most expensive sentence in any quote.",
+   "tags": [
+    "#negotiation",
+    "#moneytips",
+    "#homeowner",
+    "#saythisinstead"
+   ],
+   "file": "previews/hook_1_price_tag.mp4"
+  },
+  {
+   "review_draft": 2,
+   "hook_concept": 5,
+   "kind": "reel",
+   "format": "v4h",
+   "experiment": "hook",
+   "series": "MONEY TALKS",
+   "concept": "landlord_text",
+   "sender": "LANDLORD",
+   "message": "Rent is going up [r]$200[/r].",
+   "hook_text": "What you type next decides the next [h]12 months[/h].",
+   "hook_vo": "Your landlord just texted: rent is going up two hundred dollars.",
+   "setup_vo": "Most people type this, and lock it in for the whole year.",
+   "weak": "Ok, no problem!",
+   "says": [
+    "I've paid on time all year. Can we talk about that number?",
+    "Would you keep my current rate for a 12-month renewal?"
+   ],
+   "share": "SAVE THIS · SEND TO A RENTER",
+   "caption_share": "Save this for your next renewal. Send it to a friend who rents.",
+   "lead": "Your landlord's rent text is the start of a conversation, not the end of one.",
+   "tags": [
+    "#renting",
+    "#rentincrease",
+    "#moneytips",
+    "#saythisinstead"
+   ],
+   "file": "previews/hook_5_landlord.mp4"
+  }
+ ]
+}

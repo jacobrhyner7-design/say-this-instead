@@ -1,7 +1,4 @@
 {
- "renders": [
-  {
-   "date": "2026-12-25"
-  }
- ]
+ "renders": [],
+ "hooks": true
 }
