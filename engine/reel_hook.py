@@ -250,7 +250,7 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
     # better-line layers
     say_lay = []
     for k, s in enumerate(p["says"]):
-        T, rows, f = R.phrase_layers(s, "say", 1110, f"say{k}")
+        T, rows, f = R.phrase_layers(s, "say", 1160, f"say{k}")
         say_lay.append((T, rows, spans[3 + k][0] + 0.12))
         put(R.sfx_swish(seed=20 + k), spans[3 + k][0] + 0.12)
     small, srows, _ = R.phrase_layers(p["weak"], "dont", 770 if c == "landlord_text" else 740, "small", small=True)
