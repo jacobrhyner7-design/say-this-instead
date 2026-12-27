@@ -33,5 +33,44 @@
   "cover_file": "v3/b01.jpg",
   "backup": true,
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: asking a manager to update a job title over coffee. Coffee cups across a small cafe table: seen over the main person's shoulder, their hands rest on a notebook with a short list, while across the table only the manager's hands are visible around a mug, the manager's head out of frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "keyword": "STOP SAYING 'SORRY, I HAVE TO GO'",
+  "subtitle": "When you leave work on time",
+  "cover_file": "v4/b03.jpg",
+  "hook_text": "Sorry, I have to go.",
+  "hook_vo": "Stop saying “sorry, I have to go” at five.",
+  "swaps": [
+   [
+    "Sorry, I have to go.",
+    "I'm heading out. I'll pick this up tomorrow."
+   ],
+   [
+    "Is it okay if I leave?",
+    "I'm signing off at five today."
+   ],
+   [
+    "I feel bad leaving first.",
+    "Here's where it stands. More tomorrow."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three ways to leave work on time without apologizing for it.",
+  "caption_share": "Save this for five o'clock. Send it to a coworker who always stays late.",
+  "tags": [
+   "#worklifebalance",
+   "#boundaries",
+   "#careeradvice",
+   "#officelife"
+  ],
+  "scene": "an employee leaving the office on time at five while others are still working. Seen from behind, a person in a coat with a bag over one shoulder walks down the aisle between dim office desks toward a warmly lit exit doorway at dusk; on both sides of the aisle desks with soft monitor glow, any coworkers only as out-of-focus shoulders turned away at the frame edges",
+  "backup": true,
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: an employee leaving the office on time at five while others are still working. Seen from behind, a person in a coat with a bag over one shoulder walks down the aisle between dim office desks toward a warmly lit exit doorway at dusk; on both sides of the aisle desks with soft monitor glow, any coworkers only as out-of-focus shoulders turned away at the frame edges. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  }
 ]
