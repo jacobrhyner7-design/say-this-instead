@@ -14,7 +14,7 @@
    "weak_label": "YOU SAID",
    "hook_text": "This sentence just cost [r]$4,000[/r].",
    "hook_vo": "This sentence just cost four thousand dollars.",
-   "setup_vo": "The contractor said four grand, and you said yes before he finished.",
+   "setup_vo": "The contractor said four grand, and you said yes before he even finished the sentence.",
    "weak": "Sure, that works.",
    "says": [
     "Thanks. Can you walk me through the line items first?",
@@ -94,7 +94,7 @@
    "setup_vo": "And the first line makes it sound like you're fed up with everyone.",
    "weak": "Per my last email, as I've said before...",
    "says": [
-    "Quick recap so we're all on the same page:",
+    "Quick recap so we're all on the same page here:",
     "Here's the date we agreed on, and what happens next week."
    ],
    "share": "SAVE THIS · SEND TO A COWORKER",
@@ -110,7 +110,7 @@
    "subtitle": "The reply-all you can't unsend",
    "file": "previews/hook_2_reply_all.mp4",
    "dont": "Per my last email, as I've said before...",
-   "say": "Quick recap so we're all on the same page:"
+   "say": "Quick recap so we're all on the same page here:"
   },
   {
    "kind": "reel",
@@ -218,7 +218,7 @@
    "weak": "Sure!",
    "says": [
     "Happy to. What comes off my plate to make room?",
-    "Let's talk about my title and pay once it ships."
+    "Let's talk about my title and pay once this one ships."
    ],
    "share": "SAVE THIS · SEND TO A COWORKER",
    "caption_share": "Save this for the next \"quick favor\". Send it to a coworker who always says sure.",
