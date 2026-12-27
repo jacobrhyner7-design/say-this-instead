@@ -30,7 +30,7 @@ from brand import F, fit, smart, W, X0, X1, INK, INK_2, CREAM, PAPER, HIGHLIGHT,
 import reel_v4 as R
 
 H, FPS, SR = R.H, R.FPS, R.SR
-MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 1.8
+MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 2.4   # hook reels hold the recap a little longer (length margin)
 ANSWER_AFTER = 6.0
 CONCEPTS = ("price_tag", "reply_all", "cake_text", "split_bill", "landlord_text", "options")   # hook_concept 1 to 6
 
