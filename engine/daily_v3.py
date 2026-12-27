@@ -44,6 +44,12 @@ def music_for(p):
 
 def render(p):
     folder = os.path.join(OUT, f"v3_{p['date']}_{p['time'].replace(':', '')}")
+    if p["kind"] == "reel" and p.get("format") == "v4h":  # Jacob, Dec 26/27: wide-net hook reels (reel_hook.py)
+        import reel_hook
+        os.makedirs(folder, exist_ok=True)
+        r = reel_hook.render(p, os.path.join(folder, "reel.mp4"), music=music_for(p), workdir=os.path.join(folder, "work"))
+        r.setdefault("errors", [])
+        return r
     pic = os.path.join(ROOT, "engine", "scenes", p["cover_file"])
     if p["kind"] == "reel" and p.get("format") == "v4":   # Jacob, Dec 19: new reel format (reel_v4.py)
         import reel_v4
@@ -167,7 +173,10 @@ def run(cfg, day, tz, dry, rows):
             if not dry:
                 notify(cfg, f"Say This Instead {failed['date']} {failed['time']}: backup posted",
                        f"Quality gate failed ({'; '.join(errs)}). Posted backup '{hook}' instead. The original is in data/v3_fix.json for the next open slot.")
-        if p.get("format") == "v4":
+        if p.get("format") == "v4h":
+            import reel_hook
+            cap = reel_hook.caption(p)
+        elif p.get("format") == "v4":
             import reel_v4
             cap = reel_v4.caption(p)
         else:

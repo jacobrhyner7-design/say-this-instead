@@ -719,49 +719,6 @@
  },
  {
   "date": "2026-12-23",
-  "time": "19:00",
-  "kind": "carousel",
-  "template": "replyall",
-  "series": "REPLY ALL",
-  "formula": 2,
-  "style": "A",
-  "keyword": "WHO ASKS FOR MORE TIME?",
-  "subtitle": "The email that doesn't sound like an excuse",
-  "speaker": "YOUR INBOX",
-  "quote": "Re: Q4 report. Still on track for Wednesday?",
-  "context": "It's Monday night. You need two more days.",
-  "card": "email",
-  "card_from": "You",
-  "card_to": "Dana (manager)",
-  "card_subject": "Re: Q4 report",
-  "card_them": "Dana",
-  "incoming": null,
-  "dont": "So sorry, I've been totally swamped. Is there any way I could maybe get a little more time?",
-  "say": "I need until Friday noon to get this right. I'll send the first half Wednesday for early review.",
-  "push_them": "Friday is tight. Can it be Thursday?",
-  "push_you": "Thursday at 5 works if I drop the extra charts. Which matters more?",
-  "why": "An apology asks for mercy. A new date plus a plan asks for a decision.",
-  "save_moment": "tight deadline",
-  "send_to": "the coworker who apologizes in every email",
-  "lead": "Asking for more time isn't the problem. Asking like you're in trouble is.",
-  "story": [
-   "The deadline is Wednesday.",
-   "You need until Friday.",
-   "You can beg for time, or you can offer a plan."
-  ],
-  "tags": [
-   "#workplacetips",
-   "#emailtips",
-   "#careeradvice",
-   "#managingup"
-  ],
-  "scene": "needing more time on a deadline late at night. Inside a parked car in a dim office parking garage at night, seen from the back seat over the driver's shoulder: hands resting on the steering wheel, a laptop bag on the passenger seat, the dashboard clock glowing, the engine off; the rearview mirror is angled away and shows nothing",
-  "cover_file": "v3/c13.jpg",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: needing more time on a deadline late at night. Inside a parked car in a dim office parking garage at night, seen from the back seat over the driver's shoulder: hands resting on the steering wheel, a laptop bag on the passenger seat, the dashboard clock glowing, the engine off; the rearview mirror is angled away and shows nothing. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
- },
- {
-  "date": "2026-12-23",
   "time": "07:30",
   "kind": "reel",
   "template": "replyall",
@@ -806,40 +763,46 @@
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-23",
   "time": "19:00",
   "kind": "carousel",
-  "template": "script",
-  "series": "MONEY TALKS",
-  "formula": 1,
+  "template": "replyall",
+  "series": "REPLY ALL",
+  "formula": 2,
   "style": "A",
-  "keyword": "LEND OR LISTEN?",
-  "subtitle": "When family asks to borrow money",
-  "speaker": "YOUR SIBLING",
-  "quote": "Can you lend me some money? I'll pay you back soon.",
-  "context": "It's not the first time. Last time it never came back.",
-  "dont": "Um... I guess so. How much do you need?",
-  "say": "I love you, and I don't lend money. Let's look at what else could help.",
-  "push_them": "Wow. I'd do it for you.",
-  "push_you": "I know you would. It's my rule for everyone, and I want us to stay close.",
-  "why": "A rule, not a judgment, protects the relationship and your savings at the same time.",
-  "save_moment": "family money ask",
-  "send_to": "someone who always says yes to family",
-  "lead": "Saying no to family about money feels impossible until you have the words.",
+  "keyword": "WHO ASKS FOR MORE TIME?",
+  "subtitle": "The email that doesn't sound like an excuse",
+  "speaker": "YOUR INBOX",
+  "quote": "Re: Q4 report. Still on track for Wednesday?",
+  "context": "It's Monday night. You need two more days.",
+  "card": "email",
+  "card_from": "You",
+  "card_to": "Dana (manager)",
+  "card_subject": "Re: Q4 report",
+  "card_them": "Dana",
+  "incoming": null,
+  "dont": "So sorry, I've been totally swamped. Is there any way I could maybe get a little more time?",
+  "say": "I need until Friday noon to get this right. I'll send the first half Wednesday for early review.",
+  "push_them": "Friday is tight. Can it be Thursday?",
+  "push_you": "Thursday at 5 works if I drop the extra charts. Which matters more?",
+  "why": "An apology asks for mercy. A new date plus a plan asks for a decision.",
+  "save_moment": "tight deadline",
+  "send_to": "the coworker who apologizes in every email",
+  "lead": "Asking for more time isn't the problem. Asking like you're in trouble is.",
   "story": [
-   "The text comes in late at night.",
-   "You know how the last loan went.",
-   "You want to help without starting it all again."
+   "The deadline is Wednesday.",
+   "You need until Friday.",
+   "You can beg for time, or you can offer a plan."
   ],
   "tags": [
-   "#moneytalks",
-   "#familyandmoney",
-   "#boundaries",
-   "#personalfinance"
+   "#workplacetips",
+   "#emailtips",
+   "#careeradvice",
+   "#managingup"
   ],
-  "scene": "a family member asking to borrow money by text. Over-the-shoulder view from behind a person on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a warm lamp on the side table",
-  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a family member asking to borrow money by text. Over-the-shoulder view from behind a person on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a warm lamp on the side table. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
-  "cover_file": "v3/c11.jpg",
+  "scene": "needing more time on a deadline late at night. Inside a parked car in a dim office parking garage at night, seen from the back seat over the driver's shoulder: hands resting on the steering wheel, a laptop bag on the passenger seat, the dashboard clock glowing, the engine off; the rearview mirror is angled away and shows nothing",
+  "cover_file": "v3/c13.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: needing more time on a deadline late at night. Inside a parked car in a dim office parking garage at night, seen from the back seat over the driver's shoulder: hands resting on the steering wheel, a laptop bag on the passenger seat, the dashboard clock glowing, the engine off; the rearview mirror is angled away and shows nothing. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
  },
  {
@@ -880,6 +843,82 @@
   "cut_from": "2026-12-24 07:30 carousel",
   "reel_cover_note": "own picture and title, never the carousel's (Jacob, Dec 16)",
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "19:00",
+  "kind": "carousel",
+  "template": "script",
+  "series": "MONEY TALKS",
+  "formula": 1,
+  "style": "A",
+  "keyword": "LEND OR LISTEN?",
+  "subtitle": "When family asks to borrow money",
+  "speaker": "YOUR SIBLING",
+  "quote": "Can you lend me some money? I'll pay you back soon.",
+  "context": "It's not the first time. Last time it never came back.",
+  "dont": "Um... I guess so. How much do you need?",
+  "say": "I love you, and I don't lend money. Let's look at what else could help.",
+  "push_them": "Wow. I'd do it for you.",
+  "push_you": "I know you would. It's my rule for everyone, and I want us to stay close.",
+  "why": "A rule, not a judgment, protects the relationship and your savings at the same time.",
+  "save_moment": "family money ask",
+  "send_to": "someone who always says yes to family",
+  "lead": "Saying no to family about money feels impossible until you have the words.",
+  "story": [
+   "The text comes in late at night.",
+   "You know how the last loan went.",
+   "You want to help without starting it all again."
+  ],
+  "tags": [
+   "#moneytalks",
+   "#familyandmoney",
+   "#boundaries",
+   "#personalfinance"
+  ],
+  "scene": "a family member asking to borrow money by text. Over-the-shoulder view from behind a person on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a warm lamp on the side table",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a family member asking to borrow money by text. Over-the-shoulder view from behind a person on a couch at night reading a text on their phone (screen blurred), an open wallet and a pile of bills on the coffee table, a warm lamp on the side table. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
+  "cover_file": "v3/c11.jpg",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "date": "2026-12-25",
+  "time": "07:30",
+  "series": "REPLY ALL",
+  "formula": 6,
+  "keyword": "ONE MORE PROJECT?",
+  "subtitle": "Say this before your plate breaks",
+  "cover_file": "v3r/r25.jpg",
+  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)",
+  "hook_text": "Sure, I can do that!",
+  "hook_vo": "Stop saying “Sure, I can do that” at work.",
+  "swaps": [
+   [
+    "Sure, I can do that!",
+    "Happy to help. Which project should move?"
+   ],
+   [
+    "I'll just work this weekend.",
+    "To do this well, I need until Tuesday."
+   ],
+   [
+    "No problem, I'll fit it in.",
+    "I can do it well or fast. Which matters?"
+   ]
+  ],
+  "lead": "Three replies that quietly fill your weekend, and what to say when the extra project lands.",
+  "caption_share": "Save this for the next surprise project. Send it to a coworker who needs it.",
+  "tags": [
+   "#workplacetips",
+   "#careeradvice",
+   "#worklifebalance",
+   "#managingup"
+  ]
  },
  {
   "date": "2026-12-25",
@@ -926,38 +965,38 @@
   "format": "v4",
   "style": "A",
   "template": "reel_v4",
-  "share": "SAVE THIS · SEND TO A COWORKER",
-  "date": "2026-12-25",
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "date": "2026-12-26",
   "time": "07:30",
-  "series": "REPLY ALL",
-  "formula": 6,
-  "keyword": "ONE MORE PROJECT?",
-  "subtitle": "Say this before your plate breaks",
-  "cover_file": "v3r/r25.jpg",
+  "series": "MONEY TALKS",
+  "formula": 2,
+  "keyword": "WHO BRINGS IT UP?",
+  "subtitle": "When the trip money never came back",
+  "cover_file": "v3r/r26.jpg",
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)",
-  "hook_text": "Sure, I can do that!",
-  "hook_vo": "Stop saying “Sure, I can do that” at work.",
+  "hook_text": "No rush, whenever you get a chance!",
+  "hook_vo": "Stop saying “no rush” when a friend owes you money.",
   "swaps": [
    [
-    "Sure, I can do that!",
-    "Happy to help. Which project should move?"
+    "No rush, whenever you get a chance!",
+    "Can you send your share by Friday?"
    ],
    [
-    "I'll just work this weekend.",
-    "To do this well, I need until Tuesday."
+    "Sorry to bother you about this...",
+    "Quick reminder about the cabin money."
    ],
    [
-    "No problem, I'll fit it in.",
-    "I can do it well or fast. Which matters?"
+    "It's fine, don't worry about it.",
+    "Let's say January 5th. I'll remind you that morning."
    ]
   ],
-  "lead": "Three replies that quietly fill your weekend, and what to say when the extra project lands.",
-  "caption_share": "Save this for the next surprise project. Send it to a coworker who needs it.",
+  "lead": "Three polite phrases that keep you waiting for money, and what to say instead.",
+  "caption_share": "Save this for the next group trip. Send it to the friend who always covers the bill.",
   "tags": [
-   "#workplacetips",
-   "#careeradvice",
-   "#worklifebalance",
-   "#managingup"
+   "#moneytalks",
+   "#friendsandmoney",
+   "#personalfinance",
+   "#moneytips"
   ]
  },
  {
@@ -996,45 +1035,6 @@
   "cover_file": "v3/c10.jpg",
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a friend who still owes you money for a trip. A person stands at a kitchen counter at night, seen from behind and over the shoulder, holding a phone with the group chat open (screen blurred), a printed cabin receipt beside a set of car keys under a warm pendant lamp. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text.",
   "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)"
- },
- {
-  "kind": "reel",
-  "format": "v4",
-  "style": "A",
-  "template": "reel_v4",
-  "share": "SAVE THIS · SEND TO A FRIEND",
-  "date": "2026-12-26",
-  "time": "07:30",
-  "series": "MONEY TALKS",
-  "formula": 2,
-  "keyword": "WHO BRINGS IT UP?",
-  "subtitle": "When the trip money never came back",
-  "cover_file": "v3r/r26.jpg",
-  "slot_test": "swap (Jacob, Dec 21: reels 07:30, carousels 19:00, to tell time from format)",
-  "hook_text": "No rush, whenever you get a chance!",
-  "hook_vo": "Stop saying “no rush” when a friend owes you money.",
-  "swaps": [
-   [
-    "No rush, whenever you get a chance!",
-    "Can you send your share by Friday?"
-   ],
-   [
-    "Sorry to bother you about this...",
-    "Quick reminder about the cabin money."
-   ],
-   [
-    "It's fine, don't worry about it.",
-    "Let's say January 5th. I'll remind you that morning."
-   ]
-  ],
-  "lead": "Three polite phrases that keep you waiting for money, and what to say instead.",
-  "caption_share": "Save this for the next group trip. Send it to the friend who always covers the bill.",
-  "tags": [
-   "#moneytalks",
-   "#friendsandmoney",
-   "#personalfinance",
-   "#moneytips"
-  ]
  },
  {
   "date": "2026-12-27",
@@ -1566,5 +1566,234 @@
   ],
   "scene": "a client asking a freelancer for a discount on her rate. Hands only: a freelancer sits at a small home desk at night holding a phone whose screen is a soft blurred glow of an email with no readable text; on the desk in front of her a printed price quote with the total circled twice in pen, a pen lying across it, a half-closed laptop and a warm desk lamp; the rest of the room in deep shadow",
   "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: a client asking a freelancer for a discount on her rate. Hands only: a freelancer sits at a small home desk at night holding a phone whose screen is a soft blurred glow of an email with no readable text; on the desk in front of her a printed price quote with the total circled twice in pen, a pen lying across it, a half-closed laptop and a warm desk lamp; the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "hook_concept": 1,
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "series": "MONEY TALKS",
+  "concept": "price_tag",
+  "tag_text": "$4,000",
+  "weak_label": "YOU SAID",
+  "hook_text": "This sentence just cost [r]$4,000[/r].",
+  "hook_vo": "This sentence just cost four thousand dollars.",
+  "setup_vo": "The contractor said four grand, and you said yes before he finished.",
+  "weak": "Sure, that works.",
+  "says": [
+   "Thanks. Can you walk me through the line items first?",
+   "Is there any flexibility on that number before I sign?"
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "caption_share": "Save this for your next quote. Send it to a friend who's about to hire someone.",
+  "lead": "\"Sure, that works\" is the most expensive sentence in any quote.",
+  "tags": [
+   "#negotiation",
+   "#moneytips",
+   "#homeowner",
+   "#saythisinstead"
+  ],
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "keyword": "SURE, THAT WORKS",
+  "subtitle": "What a $4,000 quote hears",
+  "tag_label": "CONTRACTOR QUOTE",
+  "dont": "Sure, that works.",
+  "say": "Thanks. Can you walk me through the line items first?",
+  "date": "2027-01-03"
+ },
+ {
+  "hook_concept": 5,
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "series": "MONEY TALKS",
+  "concept": "landlord_text",
+  "sender": "LANDLORD",
+  "message": "Rent is going up [r]$200[/r].",
+  "hook_text": "What you type next decides the next [h]12 months[/h].",
+  "hook_vo": "Your landlord just texted: rent is going up two hundred dollars.",
+  "setup_vo": "Most people type this, and lock it in for the whole year.",
+  "weak": "Ok, no problem!",
+  "says": [
+   "I've paid on time all year. Can we talk about that number?",
+   "Would you keep my current rate for a 12-month renewal?"
+  ],
+  "share": "SAVE THIS · SEND TO A RENTER",
+  "caption_share": "Save this for your next renewal. Send it to a friend who rents.",
+  "lead": "Your landlord's rent text is the start of a conversation, not the end of one.",
+  "tags": [
+   "#renting",
+   "#rentincrease",
+   "#moneytips",
+   "#saythisinstead"
+  ],
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "keyword": "RENT IS GOING UP",
+  "subtitle": "What to type back",
+  "dont": "Ok, no problem!",
+  "say": "I've paid on time all year. Can we talk about that number?",
+  "date": "2027-01-06"
+ },
+ {
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "hook_concept": 2,
+  "series": "REPLY ALL",
+  "concept": "reply_all",
+  "to": "All Staff (43)",
+  "subject": "Re: Re: Q3 timeline",
+  "hook_text": "Sent to [r]43 people[/r].",
+  "hook_vo": "You just hit reply all. Forty-three people.",
+  "setup_vo": "And the first line reads like you're fed up with your boss.",
+  "weak": "Per my last email, as I've said before...",
+  "says": [
+   "Quick recap so we're all on the same page:",
+   "Here's the date we agreed on, and what's next."
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "caption_share": "Save this for your next reply-all. Send it to a coworker who needs it.",
+  "lead": "Reply all is where tone goes to die. Lead with clarity, not receipts.",
+  "tags": [
+   "#workemails",
+   "#officelife",
+   "#communication",
+   "#saythisinstead"
+  ],
+  "keyword": "SENT TO 43",
+  "subtitle": "The reply-all you can't unsend",
+  "dont": "Per my last email, as I've said before...",
+  "say": "Quick recap so we're all on the same page:",
+  "date": "2027-01-09"
+ },
+ {
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "hook_concept": 3,
+  "series": "WORDS THAT COST YOU",
+  "concept": "cake_text",
+  "sender": "MANAGER",
+  "message": "Can you cover [r]Saturday[/r] again?",
+  "hook_text": "She quit at her own [r]birthday dinner[/r].",
+  "hook_vo": "She quit at her own birthday dinner.",
+  "setup_vo": "Because this text came in, again, and she always said this.",
+  "weak": "Sure, no worries!",
+  "says": [
+   "I can't this Saturday. I can cover one shift next month.",
+   "Can we set up a fair rotation for weekends?"
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "caption_share": "Save this for the next \"can you cover\" text. Send it to a friend who always says yes.",
+  "lead": "Saying yes every time isn't being a team player. It's a countdown.",
+  "tags": [
+   "#boundaries",
+   "#worklife",
+   "#burnout",
+   "#saythisinstead"
+  ],
+  "keyword": "I QUIT",
+  "subtitle": "The text that ended it",
+  "dont": "Sure, no worries!",
+  "say": "I can't this Saturday. I can cover one shift next month.",
+  "date": "2027-01-13"
+ },
+ {
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "hook_concept": 4,
+  "series": "MONEY TALKS",
+  "concept": "split_bill",
+  "items": [
+   [
+    "Steak",
+    "$42.00"
+   ],
+   [
+    "Salad",
+    "$14.50"
+   ],
+   [
+    "Drinks x4",
+    "$24.00"
+   ]
+  ],
+  "total_you": "$54.00",
+  "total_friend": "$26.50",
+  "hook_text": "Your friend says: [r]you had the steak[/r].",
+  "hook_vo": "Your friend looks at the bill and says: you had the steak.",
+  "setup_vo": "You split evenly last time without a word. Now you're about to mumble this.",
+  "weak": "Oh, uh, yeah, whatever.",
+  "says": [
+   "Fair point. Let's each pay for what we ordered.",
+   "Want to do it that way every time, so it's always even?"
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "caption_share": "Save this for the next group dinner. Send it to the friend who always splits fair.",
+  "lead": "Splitting the bill is easy. Splitting it fairly is a sentence.",
+  "tags": [
+   "#money",
+   "#friendship",
+   "#splitthebill",
+   "#saythisinstead"
+  ],
+  "keyword": "YOU HAD THE STEAK",
+  "subtitle": "Splitting the bill, fairly",
+  "dont": "Oh, uh, yeah, whatever.",
+  "say": "Fair point. Let's each pay for what we ordered.",
+  "date": "2027-01-16"
+ },
+ {
+  "kind": "reel",
+  "format": "v4h",
+  "experiment": "hook",
+  "time": "19:00",
+  "style": "A",
+  "formula": "hook",
+  "hook_concept": 6,
+  "series": "THE RAISE ROOM",
+  "concept": "options",
+  "question": "Can you take on this extra project?",
+  "chips": [
+   "A: Sure!",
+   "B: I'm swamped.",
+   "C: ???"
+  ],
+  "hook_text": "Which reply gets you [h]paid[/h]?",
+  "hook_vo": "Your boss asks: can you take on this extra project?",
+  "setup_vo": "Answer A gets you more work. Answer B gets you nothing.",
+  "weak": "Sure!",
+  "says": [
+   "Happy to. What comes off my plate to make room?",
+   "Let's talk about my title and pay once it ships."
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "caption_share": "Save this for the next \"quick favor\". Send it to a coworker who always says sure.",
+  "lead": "Extra work is a negotiation, not a favor.",
+  "tags": [
+   "#raise",
+   "#careeradvice",
+   "#worklife",
+   "#saythisinstead"
+  ],
+  "keyword": "A, B OR C?",
+  "subtitle": "The reply that gets you paid",
+  "dont": "Sure!",
+  "say": "Happy to. What comes off my plate to make room?",
+  "date": "2027-01-20"
  }
 ]

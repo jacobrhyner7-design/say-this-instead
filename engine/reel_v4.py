@@ -27,6 +27,7 @@ from brand import F, fit, smart, pen_strike, W, X0, X1, INK, CREAM, HIGHLIGHT, R
 
 H, FPS, SR = 1920, 30, 44100
 MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 1.8
+CTA_SIZE = 42                   # recap CTA pill: INK #121417 pill, HIGHLIGHT #FFC83D Anton text, same size on every reel
 GAP = 0.12                      # breath between spoken pieces
 
 
@@ -259,9 +260,7 @@ def recap_layer(p):
     for k, (_, say) in enumerate(p["swaps"]):
         fs, ls = fit(say, "serif", 66, 46, X1 - X0 - 130, 2); rows.append((fs, ls))
     share = (p.get("share") or "SAVE THIS \u00b7 SEND TO A COWORKER").upper()   # one line (Jacob, Dec 19)
-    sf = F("anton", 46)
-    while sf.size > 30 and sf.getlength(share) > X1 - X0 - 80:
-        sf = F("anton", sf.size - 2)
+    sf = F("anton", CTA_SIZE)          # one fixed CTA button on every reel (Jacob, Dec 27): black pill, yellow Anton
     sl = [share]
     h = 110 + sum(len(ls) * int(fs.size * 1.2) + 40 for fs, ls in rows) + 30 + len(sl) * 54 + 40
     top = int(900 - h / 2)
@@ -306,6 +305,8 @@ def check(p):
     for a, b in p.get("swaps", []):
         if len(a.split()) > 9 or len(b.split()) > 12: errs.append(f"swap too long to read fast: {a} / {b}")
     if "\u2014" in json.dumps(p, ensure_ascii=False): errs.append("em dash")
+    sh = (p.get("share") or "SAVE THIS \u00b7 SEND TO A COWORKER").upper()
+    if F("anton", CTA_SIZE).getlength(sh) > X1 - X0 - 80: errs.append("share line too long for the standard CTA button")
     return errs
 
 

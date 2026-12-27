@@ -49,7 +49,8 @@ for job in req["renders"]:
     print(name, res[name])
 if req.get("hooks"):   # wide-net hook reel drafts (Jacob, Dec 26): data/hook_drafts.json, format v4h
     import reel_hook
-    for p in json.load(open(os.path.join(ROOT, "data", "hook_drafts.json")))["drafts"]:
+    _hd = json.load(open(os.path.join(ROOT, "data", "hook_drafts.json")))
+    for p in _hd["drafts"] + _hd.get("rollout", []):
         out = os.path.join(ROOT, p["file"]); name = os.path.splitext(os.path.basename(out))[0]
         fn = cached(reel_hook.R.brand_speaker(), name)
         try:

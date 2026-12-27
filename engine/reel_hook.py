@@ -26,12 +26,13 @@ from PIL import Image, ImageDraw
 import cv2
 
 import brand as B
-from brand import F, fit, smart, W, X0, X1, INK, INK_2, CREAM, PAPER, HIGHLIGHT, REDPEN, STRIKE_GRAY
+from brand import F, fit, smart, W, X0, X1, INK, INK_2, CREAM, PAPER, HIGHLIGHT, REDPEN, STRIKE_GRAY, TEXT_2
 import reel_v4 as R
 
 H, FPS, SR = R.H, R.FPS, R.SR
 MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 1.8
 ANSWER_AFTER = 6.0
+CONCEPTS = ("price_tag", "reply_all", "cake_text", "split_bill", "landlord_text", "options")   # hook_concept 1 to 6
 
 
 # ---------------------------------------------------------------- sound
@@ -123,7 +124,7 @@ def hook_line_layer(p):
     return L.done()
 
 
-def price_tag_sprite(text):
+def price_tag_sprite(text, label="CONTRACTOR QUOTE"):
     w, h = 560, 300
     im = Image.new("RGBA", (w + 80, h + 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     ox, oy = 40, 40
@@ -133,7 +134,10 @@ def price_tag_sprite(text):
     f = F("anton", 150)
     while f.getlength(text) > w - 140 and f.size > 80:
         f = F("anton", f.size - 6)
-    d.text((ox + 70 + (w - 70) / 2, oy + h / 2 + f.size * 0.36), text, font=f, fill=INK + (255,), anchor="ms")
+    cx = ox + 70 + (w - 70) / 2
+    if label:   # small label for silent scrollers (Jacob, Dec 27)
+        fl = F("inter_b", 30); d.text((cx, oy + 62), label.upper(), font=fl, fill=REDPEN + (255,), anchor="ms")
+    d.text((cx, oy + h / 2 + f.size * 0.36 + (22 if label else 0)), text, font=f, fill=INK + (255,), anchor="ms")
     im = im.rotate(-6, resample=Image.BICUBIC, expand=True)
     return Sprite(im)
 
@@ -174,6 +178,105 @@ def reply_box(y_top, text, cursor_on, struck=0.0, seed="rb"):
     return L.done()
 
 
+def sfx_thump():
+    n = int(0.35 * SR); t = np.arange(n) / SR
+    y = np.sin(2 * np.pi * (90 - 40 * t) * t) * np.exp(-t / 0.07) + R._noise(n, 77) * np.exp(-t / 0.02) * 0.3
+    return (y * 0.35).astype(np.float32)
+
+
+def email_layer(to, subject, body, sent_scale=None):
+    """REPLY ALL email card (PAPER) with a SEND button; sent_scale: None (no stamp) or the stamp's scale."""
+    L = R.Layer(); d = L.d; x0, x1, y0 = X0, X1, 520
+    d.rounded_rectangle((x0, y0, x1, y0 + 520), 28, fill=PAPER + (255,))
+    fs = F("inter_sb", 32); fb = F("inter_m", 46)
+    d.text((x0 + 40, y0 + 70), "To:", font=fs, fill=STRIKE_GRAY + (255,), anchor="ls")
+    d.text((x0 + 110, y0 + 70), to, font=fs, fill=INK + (255,), anchor="ls")
+    d.line([(x0 + 30, y0 + 95), (x1 - 30, y0 + 95)], fill=(220, 214, 202, 255), width=2)
+    d.text((x0 + 40, y0 + 145), smart(subject), font=F("inter_b", 36), fill=INK + (255,), anchor="ls")
+    f, ls = fit(body, "inter_m", 50, 40, x1 - x0 - 80, 3); y = y0 + 230
+    rows = []
+    for ln in ls:
+        d.text((x0 + 40, y), smart(ln), font=f, fill=INK + (255,), anchor="ls")
+        rows.append((x0 + 40, y, f.getlength(smart(ln)), f.size, -f.size * 0.33)); y += int(f.size * 1.3)
+    d.rounded_rectangle((x1 - 230, y0 + 420, x1 - 40, y0 + 490), 35, fill=(0x2F, 0x6F, 0xE0, 255))
+    d.text((x1 - 135, y0 + 467), "SEND", font=F("inter_b", 34), fill=(255, 255, 255, 255), anchor="ms")
+    return L.done(), rows
+
+
+def stamp_sprite(text="SENT"):
+    im = Image.new("RGBA", (520, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((20, 20, 500, 220), 24, outline=REDPEN + (255,), width=14)
+    d.text((260, 165), text, font=F("anton", 150), fill=REDPEN + (255,), anchor="ms")
+    return im.rotate(12, resample=Image.BICUBIC, expand=True)
+
+
+def cursor_sprite():
+    im = Image.new("RGBA", (60, 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(4, 4), (4, 64), (20, 50), (32, 76), (42, 71), (30, 46), (52, 46)], fill=(255, 255, 255, 255), outline=INK + (255,))
+    return Sprite(im)
+
+
+def cake_layer(t):
+    """A lit birthday cake with an envelope labeled I QUIT on top (concept 3). Flames flicker with t."""
+    L = R.Layer(); d = L.d; cx, base = W // 2, 1180
+    d.ellipse((cx - 330, base - 30, cx + 330, base + 40), fill=(0x2A, 0x2D, 0x33, 255))           # plate
+    d.rectangle((cx - 260, base - 230, cx + 260, base), fill=PAPER + (255,))                        # cake
+    d.rectangle((cx - 260, base - 250, cx + 260, base - 200), fill=HIGHLIGHT + (255,))              # frosting
+    for k in range(9):
+        x = cx - 240 + k * 60
+        d.ellipse((x - 18, base - 220, x + 18, base - 180), fill=HIGHLIGHT + (255,))
+    for k, x in enumerate((cx - 170, cx - 60, cx + 60, cx + 170)):
+        d.rectangle((x - 9, base - 340, x + 9, base - 250), fill=REDPEN + (255,))
+        fl = 1 + 0.18 * np.sin(t * 17 + k * 1.7)
+        d.ellipse((x - 13, base - 340 - 46 * fl, x + 13, base - 336), fill=(255, 214, 102, 255))
+        d.ellipse((x - 6, base - 340 - 26 * fl, x + 6, base - 338), fill=(255, 250, 230, 255))
+    ex0, ey0 = cx - 210, base - 520                                                                 # envelope
+    d.polygon([(ex0, ey0), (ex0 + 420, ey0 - 22), (ex0 + 432, ey0 + 230), (ex0 + 10, ey0 + 252)], fill=CREAM + (255,))
+    d.line([(ex0, ey0), (ex0 + 216, ey0 + 120), (ex0 + 420, ey0 - 22)], fill=STRIKE_GRAY + (255,), width=4)
+    d.text((cx + 6, ey0 + 190), "I QUIT", font=F("anton", 96), fill=INK + (255,), anchor="ms")
+    return L.done()
+
+
+def receipt_layer(items, total_a, total_b, t):
+    """Split restaurant bill on PAPER with two amounts and a hovering pen (concept 4)."""
+    L = R.Layer(); d = L.d; x0, x1, y0 = 230, 850, 500
+    d.polygon([(x0, y0)] + [(x0 + (x1 - x0) * k / 12, y0 + 760 + (14 if k % 2 else 0)) for k in range(13)] + [(x1, y0)],
+              fill=PAPER + (255,))
+    fh = F("inter_b", 40); fi = F("inter_m", 36); fa = F("anton", 64)
+    d.text((W / 2, y0 + 70), "TABLE 12", font=fh, fill=INK + (255,), anchor="ms")
+    y = y0 + 150
+    for name, amt in items:
+        d.text((x0 + 40, y), name, font=fi, fill=TEXT_2 + (255,), anchor="ls")
+        d.text((x1 - 40, y), amt, font=fi, fill=TEXT_2 + (255,), anchor="rs"); y += 56
+    d.line([(x0 + 30, y), (x1 - 30, y)], fill=STRIKE_GRAY + (255,), width=3); y += 90
+    d.text((x0 + 40, y), "YOU", font=fh, fill=INK + (255,), anchor="ls"); d.text((x1 - 40, y), total_a, font=fa, fill=REDPEN + (255,), anchor="rs"); y += 100
+    d.text((x0 + 40, y), "FRIEND", font=fh, fill=INK + (255,), anchor="ls"); d.text((x1 - 40, y), total_b, font=fa, fill=INK + (255,), anchor="rs")
+    px, py = x1 + 30 + 14 * np.sin(t * 3.1), y0 + 600 + 12 * np.sin(t * 4.3)                        # pen hovering beside the totals
+    d.polygon([(px, py), (px + 22, py - 30), (px + 170, py - 230), (px + 200, py - 205), (px + 52, py - 6)], fill=INK_2 + (255,), outline=CREAM + (255,))
+    d.polygon([(px, py), (px + 22, py - 30), (px + 52, py - 6)], fill=REDPEN + (255,))
+    return L.done()
+
+
+def options_layer(question, chips, shown, struck):
+    """Boss line in DM Serif with A / B / C chips (concept 6). shown: chips visible; struck: {index: progress}."""
+    L = R.Layer(); d = L.d
+    fl = F("inter_sb", 30); d.text((X0 + 6, 520), "BOSS", font=fl, fill=STRIKE_GRAY + (255,), anchor="ls")
+    f, ls = fit(question, "serif", 66, 52, X1 - X0 - 80, 3); y = 600
+    bh = len(ls) * int(f.size * 1.2) + 50
+    d.rounded_rectangle((X0, 540, X1, 540 + bh), 30, fill=PAPER + (255,))
+    for ln in ls:
+        d.text((X0 + 40, y), smart(ln), font=f, fill=INK + (255,), anchor="ls"); y += int(f.size * 1.2)
+    cy = 540 + bh + 80; fc = F("inter_b", 52)
+    for k, txt in enumerate(chips[:shown]):
+        w = fc.getlength(smart(txt)) + 80; x = (W - w) / 2
+        d.rounded_rectangle((x, cy, x + w, cy + 96), 48, fill=INK_2 + (255,), outline=CREAM + (255,), width=3)
+        d.text((W / 2, cy + 66), smart(txt), font=fc, fill=CREAM + (255,), anchor="ms")
+        if struck.get(k, 0) > 0:
+            B.pen_strike(d, x + 20, x + 20 + (w - 40) * struck[k], cy + 48, f"chip{k}", color=REDPEN, width=8)
+        cy += 130
+    return L.done()
+
+
 # ---------------------------------------------------------------- render
 def script(p):
     return [p["hook_vo"], p["setup_vo"], "Say this instead."] + [f"\u201c{s}\u201d" for s in p["says"]]
@@ -184,7 +287,7 @@ def check(p):
     for k in ("concept", "hook_text", "hook_vo", "setup_vo", "weak", "says"):
         if not p.get(k):
             errs.append(f"{k} is required")
-    if p.get("concept") not in ("price_tag", "landlord_text"):
+    if p.get("concept") not in CONCEPTS:
         errs.append(f"unknown concept {p.get('concept')}")
     if not 1 <= len(p.get("says", [])) <= 2:
         errs.append("1 or 2 better lines")
@@ -194,7 +297,7 @@ def check(p):
     if len(plain(p.get("hook_text", "")).split()) > 10:
         errs.append("hook_text must read in 1 second (10 words max)")
     if "[r]" not in p.get("hook_text", "") + p.get("message", "") + str(p.get("tag_text", "")) and "[h]" not in p.get("hook_text", ""):
-        if p.get("concept") != "price_tag":
+        if p.get("concept") not in ("price_tag", "split_bill"):
             errs.append("mark the stakes word in REDPEN or HIGHLIGHT ([r]..[/r] or [h]..[/h])")
     low = (p.get("hook_vo", "") + " " + p.get("setup_vo", "") + " " + plain(p.get("hook_text", ""))).lower()
     for s in p.get("says", []):
@@ -221,6 +324,7 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
         errs.append(f"the better line starts at {ans_t:.1f} s; it must come after {ANSWER_AFTER:.0f} s (lengthen setup_vo)")
     setup_a, setup_b = spans[1]
     strike_t = max(setup_a + 0.4, setup_b - 0.35)
+    strike_t = min(strike_t, spans[2][0] - 0.6)         # the strike finishes before the box clears
     say_t = spans[2][0]
 
     bg = ink_bg(); hook = hook_line_layer(p)
@@ -230,18 +334,36 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
 
     c = p["concept"]
     if c == "price_tag":
-        tag = price_tag_sprite(p.get("tag_text", "$4,000"))
+        tag = price_tag_sprite(p.get("tag_text", "$4,000"), p.get("tag_label", "CONTRACTOR QUOTE"))
         _c = R.CREAM; R.CREAM = STRIKE_GRAY              # the weak line sits in STRIKE_GRAY (Jacob, Dec 26)
         try:
             weakL, wrows, _ = R.phrase_layers(p["weak"], "dont", 1180, "weak")
         finally:
             R.CREAM = _c
         lab = R.Layer(); R._label(lab.d, p.get("weak_label", "YOU SAID"), STRIKE_GRAY, 1060); lab = lab.done()
-        put(R.sfx_whoosh(0.5, seed=4), max(0.0, setup_b - 1.0))
-    else:
+        slide_a, slide_b = 0.5, 2.5            # Jacob, Dec 27: the tag starts leaving at 0.5 s and is gone by 2.5 s
+        put(R.sfx_whoosh(0.6, seed=4), slide_a + 0.6)
+    elif c == "reply_all":
+        em, erows = email_layer(p.get("to", "All Staff (43)"), p.get("subject", "Re: Re: Q3 timeline"), p["weak"])
+        stamp = stamp_sprite(); cur_s = cursor_sprite()
+        click_t, stamp_t = 0.8, 1.15
+        put(sfx_click(5), click_t); put(sfx_thump(), stamp_t)
+    elif c == "split_bill":
+        _c = R.CREAM; R.CREAM = STRIKE_GRAY
+        try:
+            weakL, wrows, _ = R.phrase_layers(p["weak"], "dont", 1440, "weak", small=True)
+        finally:
+            R.CREAM = _c
+        rec_cache = {}
+    elif c == "options":
+        chips = p.get("chips", ["A: Sure!", "B: I'm swamped.", "C: ???"]); opt_cache = {}
+        for k in range(3):
+            put(sfx_click(30 + k), 0.25 + 0.3 * k)
+        put(R.sfx_pen(seed=12), strike_t - 0.55)
+    if c in ("landlord_text", "cake_text"):
         bub, bub_bottom = bubble_layer(p.get("sender", "LANDLORD"), p["message"], 520)
         box_y = bub_bottom + 150
-        put(sfx_ding(), 0.0)
+        put(sfx_ding(), 0.0 if c == "landlord_text" else setup_a)
         typed = p["weak"]; ty0, ty1 = setup_a + 0.2, setup_a + 0.2 + min(1.6, 0.07 * len(typed))
         for i in range(len(typed)):
             put(sfx_click(100 + i), ty0 + (ty1 - ty0) * i / max(1, len(typed)))
@@ -253,12 +375,13 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
         T, rows, f = R.phrase_layers(s, "say", 1160, f"say{k}")
         say_lay.append((T, rows, spans[3 + k][0] + 0.12))
         put(R.sfx_swish(seed=20 + k), spans[3 + k][0] + 0.12)
-    small, srows, _ = R.phrase_layers(p["weak"], "dont", 770 if c == "landlord_text" else 740, "small", small=True)
+    small_y = (bub_bottom + 75) if c in ("landlord_text", "cake_text") else 740
+    small, srows, _ = R.phrase_layers(p["weak"], "dont", small_y, "small", small=True)
     small_strike = R.strike_layer(srows, 1.0, "small")
-    sayL = R.Layer(); R._label(sayL.d, "SAY THIS INSTEAD", HIGHLIGHT, 880); sayL = sayL.done()
+    sayL = R.Layer(); R._label(sayL.d, "C: SAY THIS" if c == "options" else "SAY THIS INSTEAD", HIGHLIGHT, 880); sayL = sayL.done()
     recap = R.recap_layer({"swaps": [("", s) for s in p["says"]], "share": p.get("share")})
     put(R.sfx_whoosh(0.45, seed=99), max(0, recap_t - 0.15))
-    if c == "landlord_text":
+    if c in ("landlord_text", "cake_text"):
         bub_small = bub                                  # the landlord's text stays on screen as context
 
     proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
@@ -281,25 +404,59 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
         R.comp(frame, hook)
         if phase == 0:
             if c == "price_tag":
-                e = min(1.0, t / max(0.1, setup_b - 0.2)); e = e ** 2.2   # slow drift that speeds up and leaves
-                tag.at(frame, 540 + e * 900, 690 + 30 * np.sin(t * 2.1) + e * 60)
+                e = min(1.0, max(0.0, (t - slide_a) / (slide_b - slide_a))); e = e * e * (3 - 2 * e) * 0.3 + e ** 2 * 0.7
+                wob = 10 * np.sin(t * 9) if t < slide_a else 0              # a small shake in the first half second
+                if e < 1.0:
+                    tag.at(frame, 540 + wob + e * 980, 690 + e * 70)
                 R.comp(frame, lab); R.comp(frame, weakL)
                 sp = min(1, max(0, (t - strike_t) / 0.40))
                 if sp > 0:
                     R.comp(frame, R.strike_layer(wrows, sp, "weak"))
+            elif c == "reply_all":
+                R.comp(frame, em)
+                if t < click_t + 0.1:                                   # cursor glides to SEND and clicks
+                    k = min(1, t / click_t); cur_s.at(frame, 560 + 270 * k, 1180 - 190 * k)
+                if t >= stamp_t:
+                    sc = max(1.0, 1.8 - (t - stamp_t) / 0.12 * 0.8)
+                    im = stamp.resize((int(stamp.width * sc / 1.0), int(stamp.height * sc / 1.0)))
+                    Sprite(im).at(frame, 600, 1010, alpha=min(1, (t - stamp_t) / 0.06))
+                sp = min(1, max(0, (t - strike_t) / 0.40))
+                if sp > 0:
+                    R.comp(frame, R.strike_layer(erows, sp, "em"))
+            elif c == "split_bill":
+                k = int(t * 15)
+                if k not in rec_cache:
+                    rec_cache = {k: receipt_layer(p.get("items", [["Steak", "$42.00"], ["Salad", "$14.50"], ["Drinks", "$24.00"]]),
+                                                  p.get("total_you", "$51.25"), p.get("total_friend", "$29.25"), t)}
+                R.comp(frame, rec_cache[k]); R.comp(frame, weakL)
+                sp = min(1, max(0, (t - strike_t) / 0.40))
+                if sp > 0:
+                    R.comp(frame, R.strike_layer(wrows, sp, "weak"))
+            elif c == "options":
+                shown = 3 if t >= 0.85 else (2 if t >= 0.55 else 1)
+                st = {0: min(1, max(0, (t - (strike_t - 0.55)) / 0.4)), 1: min(1, max(0, (t - strike_t) / 0.4))}
+                key = (shown, round(st[0], 2), round(st[1], 2))
+                if key not in opt_cache:
+                    opt_cache[key] = options_layer(p.get("question", "Can you take on this extra project?"), chips, shown, st)
+                R.comp(frame, opt_cache[key])
+            elif c == "cake_text" and t < setup_a:
+                R.comp(frame, cake_layer(t))
             else:
-                pop = min(1, t / 0.12); R.comp(frame, bub, alpha=pop, dy=int((1 - pop) * 20))
+                pop = min(1, (t - (0 if c == "landlord_text" else setup_a)) / 0.12); R.comp(frame, bub, alpha=pop, dy=int((1 - pop) * 20))
                 n = 0 if t < ty0 else min(len(typed), int(len(typed) * (t - ty0) / max(0.05, ty1 - ty0)) + 1)
                 sp = min(1, max(0, (t - strike_t) / 0.40)); cur = (int(t * 2) % 2 == 0) and sp == 0
                 key = (n, cur, round(sp, 2))
                 if key not in box_cache:
                     box_cache[key] = reply_box(box_y, typed[:n], cur, sp)
-                R.comp(frame, box_cache[key])
+                fade = min(1.0, max(0.0, (say_t - t) / 0.18))  # Jacob, Dec 27: box fully gone when SAY THIS INSTEAD lands
+                R.comp(frame, box_cache[key], alpha=fade)
             if thumb_frame is None and t >= 1.2:
                 thumb_frame = frame.copy()
         else:
-            if c == "landlord_text":
+            if c in ("landlord_text", "cake_text"):
                 R.comp(frame, bub_small, alpha=0.85)
+            if c == "options":
+                pass                                             # C is revealed as the highlighted line
             R.comp(frame, small, alpha=0.9); R.comp(frame, small_strike, alpha=0.9)
             pop = min(1, (t - say_t) / 0.10); R.comp(frame, sayL, alpha=pop)
             cur = None
