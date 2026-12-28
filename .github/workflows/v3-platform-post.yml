@@ -1,4 +1,4 @@
-name: Repost one carousel to one platform (photos only)
+name: Repost one slot to one platform (carousel photos, or a reel to YouTube)
 
 on:
   workflow_dispatch:
@@ -26,6 +26,7 @@ jobs:
       - name: Render and post
         env:
           BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python engine/v3_platform_post.py
       - name: Save the result
         run: |

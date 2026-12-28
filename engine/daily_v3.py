@@ -42,6 +42,20 @@ def music_for(p):
     return os.path.join(d, fs[sum(map(ord, p["date"])) % len(fs)]) if fs else None
 
 
+def yt_item(p):
+    """v4 and v4h reels carry swaps/says instead of one dont/say pair; the YouTube description needs the pair
+    (Dec 26 and Dec 28 YouTube posts failed with KeyError 'dont')."""
+    if "dont" in p and "say" in p:
+        return p
+    q = dict(p)
+    if p.get("swaps"):
+        q["dont"], q["say"] = p["swaps"][0][0], p["swaps"][0][1]
+    elif p.get("weak"):
+        q["dont"], q["say"] = p["weak"], p["says"][0]
+    q.setdefault("keyword", p.get("hook_text", "")); q.setdefault("subtitle", "")
+    return q
+
+
 def render(p):
     folder = os.path.join(OUT, f"v3_{p['date']}_{p['time'].replace(':', '')}")
     if p["kind"] == "reel" and p.get("format") == "v4h":  # Jacob, Dec 26/27: wide-net hook reels (reel_hook.py)
@@ -200,7 +214,7 @@ def run(cfg, day, tz, dry, rows):
             jobs = {"ig": lambda: schedule_instagram(media, cap, when_s, cfg, cover_url=thumb),
                     "fb": lambda: schedule_facebook(media, cap, when_s, cfg),
                     "tt": lambda d: schedule(r["reel"], cap, when_s, cfg, media_url=media, draft=d),
-                    "yt": lambda: schedule_youtube(media, brand.yt_description(p), brand.yt_title(p), when_s, cfg,
+                    "yt": lambda: schedule_youtube(media, brand.yt_description(yt_item(p)), brand.yt_title(yt_item(p)), when_s, cfg,
                                                   thumbnail_url=thumb)}
         else:
             ig_urls = [upload(f) for f in r["ig"]]
