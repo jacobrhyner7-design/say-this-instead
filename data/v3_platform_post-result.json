@@ -1,9 +1,10 @@
 {
- "date": "2026-12-16",
- "time": "07:30",
- "platform": "facebook",
- "submission_id": "0e69ae9b-6f72-43f5-8a7a-f85a2ae568b9",
- "slides": 8,
- "scheduled_for": "2026-12-16T14:09:07Z",
- "done": "2026-12-16T13:49:13.254168"
+ "date": "2026-12-28",
+ "time": "19:00",
+ "platform": "youtube",
+ "when_utc": "2026-12-29T01:00:00Z",
+ "submission_id": "047c8e04-4b5c-491d-ae4e-3457d0d58332",
+ "scheduled_for": "2026-12-29T01:00:00Z",
+ "errors": [],
+ "done": "2026-12-28T01:48:07.660284"
 }
