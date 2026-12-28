@@ -1568,6 +1568,45 @@
   "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: a client asking a freelancer for a discount on her rate. Hands only: a freelancer sits at a small home desk at night holding a phone whose screen is a soft blurred glow of an email with no readable text; on the desk in front of her a printed price quote with the total circled twice in pen, a pen lying across it, a half-closed laptop and a warm desk lamp; the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  },
  {
+  "date": "2027-01-03",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "ONE SENTENCE",
+  "formula": 3,
+  "style": "B",
+  "story_title": "A CAR SALESMAN ASKED 'WHAT MONTHLY PAYMENT WORKS FOR YOU?' WHAT SHE SAID NEXT PUT THE PRICE BACK IN VIEW.",
+  "highlight": [
+   "MONTHLY PAYMENT WORKS FOR YOU?'",
+   "PRICE BACK IN VIEW."
+  ],
+  "speaker": "THE SALESMAN",
+  "quote": "So what monthly payment works for you?",
+  "context": "A scene most car buyers know. She came in with a price in mind, not a payment.",
+  "dont": "Um, maybe around four hundred a month?",
+  "say": "I'm not shopping by the month. What's the out-the-door price?",
+  "push_them": "Most people just tell me a payment.",
+  "push_you": "That's fine. We can talk payments after we agree on the price.",
+  "why": "A monthly number lets the price, the loan length and the add-ons move where you can't see them.",
+  "save_moment": "car dealership",
+  "send_to": "a friend buying a car this month",
+  "lead": "\"What monthly payment works for you?\" sounds helpful. It quietly moves the talk away from the price.",
+  "story": [
+   "She came in with a price in mind.",
+   "He asked about a monthly payment instead.",
+   "One sentence brought it back to the price."
+  ],
+  "tags": [
+   "#carbuying",
+   "#moneytips",
+   "#negotiation",
+   "#personalfinance"
+  ],
+  "scene": "a car salesman asking a buyer what monthly payment works for her. Inside a new car parked in a dim dealership showroom at night, seen from the back seat over the shoulder of a woman sitting in the driver's seat, only the back of her head and her hands on the steering wheel visible; outside the open driver door the salesman stands shown only from the chest down, his head cut off by the top of the door frame, holding a clipboard with a blank worksheet and pointing at it with a pen; a car key fob rests on the dashboard, warm showroom lamps glow on the glossy cars in the background",
+  "cover_file": "v3/c23.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a car salesman asking a buyer what monthly payment works for her. Inside a new car parked in a dim dealership showroom at night, seen from the back seat over the shoulder of a woman sitting in the driver's seat, only the back of her head and her hands on the steering wheel visible; outside the open driver door the salesman stands shown only from the chest down, his head cut off by the top of the door frame, holding a clipboard with a blank worksheet and pointing at it with a pen; a car key fob rests on the dashboard, warm showroom lamps glow on the glossy cars in the background. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "hook_concept": 1,
   "kind": "reel",
   "format": "v4h",
