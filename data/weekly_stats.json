@@ -1385,6 +1385,578 @@
      "ss_per_reach": 0.0
     }
    ]
+  },
+  "2026-12-28": {
+   "week_of": "2026-12-28",
+   "window": "2026-12-21 to 2026-12-27",
+   "collected_at": "2026-12-28T17:50Z",
+   "page": "Say This Instead",
+   "followers": {
+    "tiktok": 10,
+    "tiktok_prev": 9,
+    "tiktok_total_likes": 169,
+    "instagram": 6,
+    "instagram_prev": 5,
+    "facebook": 0,
+    "youtube": 0
+   },
+   "tiktok_note": "TikTok Studio is signed in to @toddlertranslator.co and has no account switcher; STI views, likes, shares and saves from public post data. No watch time, retention or per-post follows.",
+   "instagram_note": "Per-post insights read on instagram.com (switched to saythis.instead and back). Web insights have no retention graph.",
+   "kit": {
+    "form": "Say This Instead Playbook",
+    "visitors_90d": 4,
+    "subscribers_90d": 0,
+    "conversion_pct": 0
+   },
+   "reach_definition": "reach = TikTok views (public) + Instagram viewers + Facebook viewers; saves and sends = TikTok + Instagram + Facebook; YouTube excluded",
+   "v3_posts": [
+    {
+     "date": "2026-12-21",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "THE RAISE ROOM",
+     "formula": 5,
+     "title": "THE ONE REPLY that decides your job offer",
+     "reel_format": null,
+     "slot_test": false,
+     "tiktok": {
+      "views": 338,
+      "likes": 12,
+      "shares": 0,
+      "saves": 4
+     },
+     "instagram": {
+      "views": 1,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 0,
+      "viewers": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 339,
+     "saves": 4,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0118
+    },
+    {
+     "date": "2026-12-21",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "THE RAISE ROOM",
+     "formula": 5,
+     "title": "DON'T SAY YES YET The pause before you accept",
+     "reel_format": "v3",
+     "slot_test": false,
+     "tiktok": {
+      "views": 90,
+      "likes": 2,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 8,
+      "viewers": 8,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 129,
+      "viewers": 120,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 21,
+      "avg_play_s": 2
+     },
+     "reach": 218,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 16.3,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-22",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 7,
+     "title": "STOP SAYING 'NO WORRIES.' Say this instead",
+     "reel_format": null,
+     "slot_test": false,
+     "tiktok": {
+      "views": 275,
+      "likes": 8,
+      "shares": 0,
+      "saves": 1
+     },
+     "instagram": {
+      "views": 2,
+      "viewers": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 0,
+      "viewers": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 277,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0036
+    },
+    {
+     "date": "2026-12-22",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 7,
+     "title": "THE MISSED HANDOFF Reply without letting it slide",
+     "reel_format": "v3",
+     "slot_test": false,
+     "tiktok": {
+      "views": 85,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 6,
+      "viewers": 5,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 107,
+      "viewers": 94,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 8,
+      "avg_play_s": 2
+     },
+     "reach": 184,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 7.5,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "slot": "07:30",
+     "kind": "reel",
+     "series": "REPLY ALL",
+     "formula": 2,
+     "title": "'SORRY, I'M SWAMPED' Ask for time without the excuse",
+     "reel_format": "v3",
+     "slot_test": true,
+     "tiktok": {
+      "views": 162,
+      "likes": 1,
+      "shares": 0,
+      "saves": 1
+     },
+     "instagram": {
+      "views": 2,
+      "viewers": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 82,
+      "viewers": 75,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 13,
+      "avg_play_s": 2
+     },
+     "reach": 239,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0042,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 15.9,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "slot": "19:00",
+     "kind": "carousel",
+     "series": "REPLY ALL",
+     "formula": 2,
+     "title": "WHO ASKS FOR MORE TIME? The email that doesn't sound like an excuse",
+     "reel_format": null,
+     "slot_test": true,
+     "tiktok": {
+      "views": 195,
+      "likes": 2,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 1,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 1,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 197,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "slot": "07:30",
+     "kind": "reel",
+     "series": "MONEY TALKS",
+     "formula": 1,
+     "title": "'HOW MUCH DO YOU NEED?' Ask this first instead",
+     "reel_format": "v3",
+     "slot_test": true,
+     "tiktok": {
+      "views": 69,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 13,
+      "viewers": 12,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 234,
+      "viewers": 216,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 32,
+      "avg_play_s": 2
+     },
+     "reach": 297,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 13.7,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "slot": "19:00",
+     "kind": "carousel",
+     "series": "MONEY TALKS",
+     "formula": 1,
+     "title": "LEND OR LISTEN? When family asks to borrow money",
+     "reel_format": null,
+     "slot_test": true,
+     "tiktok": {
+      "views": 257,
+      "likes": 7,
+      "shares": 0,
+      "saves": 2
+     },
+     "instagram": {
+      "views": 3,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 1,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 259,
+     "saves": 2,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0077
+    },
+    {
+     "date": "2026-12-25",
+     "slot": "07:30",
+     "kind": "reel",
+     "series": "REPLY ALL",
+     "formula": 6,
+     "title": "ONE MORE PROJECT? Say this before your plate breaks",
+     "reel_format": "v4",
+     "slot_test": true,
+     "tiktok": {
+      "views": 116,
+      "likes": 0,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 8,
+      "viewers": 8,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 221,
+      "viewers": 203,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 33,
+      "avg_play_s": 2
+     },
+     "reach": 327,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 14.9,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "slot": "19:00",
+     "kind": "carousel",
+     "series": "REPLY ALL",
+     "formula": 6,
+     "title": "WHAT YOUR BOSS HEARS when you reply 'sure, I can do that'",
+     "reel_format": null,
+     "slot_test": true,
+     "tiktok": {
+      "views": 249,
+      "likes": 2,
+      "shares": 0,
+      "saves": 3
+     },
+     "instagram": {
+      "views": 3,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 0,
+      "viewers": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 250,
+     "saves": 3,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.012
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "07:30",
+     "kind": "reel",
+     "series": "MONEY TALKS",
+     "formula": 2,
+     "title": "WHO BRINGS IT UP? When the trip money never came back",
+     "reel_format": "v4",
+     "slot_test": true,
+     "tiktok": {
+      "views": 119,
+      "likes": 2,
+      "shares": 0,
+      "saves": 0
+     },
+     "instagram": {
+      "views": 5,
+      "viewers": 5,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 1,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 0,
+      "avg_play_s": 1
+     },
+     "reach": 125,
+     "saves": 0,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 0.0,
+     "follows_per_1k": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "19:00",
+     "kind": "carousel",
+     "series": "MONEY TALKS",
+     "formula": 7,
+     "title": "STOP SAYING 'NO RUSH.' When a friend still hasn't paid you back",
+     "reel_format": null,
+     "slot_test": true,
+     "tiktok": {
+      "views": 275,
+      "likes": 6,
+      "shares": 0,
+      "saves": 1
+     },
+     "instagram": {
+      "views": 2,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 2,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 277,
+     "saves": 1,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.0036
+    },
+    {
+     "date": "2026-12-27",
+     "slot": "07:30",
+     "kind": "carousel",
+     "series": "ONE SENTENCE",
+     "formula": 3,
+     "title": "A CLIENT ASKED 'CAN YOU DO IT CHEAPER?' WHAT SHE SAID NEXT KEPT HER RATE.",
+     "reel_format": null,
+     "slot_test": false,
+     "tiktok": {
+      "views": 206,
+      "likes": 5,
+      "shares": 1,
+      "saves": 1
+     },
+     "instagram": {
+      "views": 0,
+      "viewers": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 2,
+      "viewers": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": null,
+      "avg_play_s": null
+     },
+     "reach": 207,
+     "saves": 1,
+     "sends": 1,
+     "follows": 0,
+     "ss_per_reach": 0.0097
+    },
+    {
+     "date": "2026-12-27",
+     "slot": "19:00",
+     "kind": "reel",
+     "series": "WORDS THAT COST YOU",
+     "formula": 7,
+     "title": "STOP SAYING 'DOES THAT MAKE SENSE?' Say this instead",
+     "reel_format": "v3 (backup)",
+     "slot_test": false,
+     "tiktok": {
+      "views": 194,
+      "likes": 4,
+      "shares": 0,
+      "saves": 2
+     },
+     "instagram": {
+      "views": 2,
+      "viewers": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     "facebook": {
+      "views": 236,
+      "viewers": 208,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "three_s_views": 71,
+      "avg_play_s": 4
+     },
+     "reach": 404,
+     "saves": 2,
+     "sends": 0,
+     "follows": 0,
+     "ss_per_reach": 0.005,
+     "hold_3s": null,
+     "retention_6s": null,
+     "fb_three_s_rate_pct": 30.1,
+     "follows_per_1k": 0.0
+    }
+   ]
   }
  }
 }

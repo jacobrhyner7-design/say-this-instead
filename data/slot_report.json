@@ -1,97 +1,165 @@
 {
- "week": "2026-12-21",
- "evening_19_00": 0.0018,
- "morning_07_30": 0.0101,
- "winner_slot": "07:30",
- "posts_per_slot": {
-  "19:00": 7,
-  "07:30": 6
+ "week": "2026-12-28",
+ "window": "2026-12-21 to 2026-12-27",
+ "cells": {
+  "carousel_07_30": 0.0084,
+  "carousel_19_00": 0.0058,
+  "reel_07_30": 0.001,
+  "reel_19_00": 0.0017
+ },
+ "posts_per_cell": {
+  "carousel_07_30": 3,
+  "carousel_19_00": 4,
+  "reel_07_30": 4,
+  "reel_19_00": 3
+ },
+ "verdict": "format",
+ "verdict_note": "Carousels beat reels in both slots (07:30: 0.0084 vs 0.0010; 19:00: 0.0058 vs 0.0017). Slot effect flips by kind, so time does not explain it. Small numbers: 26 saves+sends all week, mostly TikTok carousel saves.",
+ "by_kind": {
+  "carousel": {
+   "posts": 7,
+   "ss_per_reach": 0.0069,
+   "pooled": 0.0072,
+   "reach": 1806
+  },
+  "reel": {
+   "posts": 7,
+   "ss_per_reach": 0.0013,
+   "pooled": 0.0017,
+   "reach": 1794
+  }
  },
  "by_series": {
   "THE RAISE ROOM": {
-   "posts": 3,
-   "ss_per_reach": 0.0013,
-   "pooled": 0.0011,
-   "reach": 918
+   "posts": 2,
+   "ss_per_reach": 0.0059,
+   "pooled": 0.0072,
+   "reach": 557
   },
   "WORDS THAT COST YOU": {
-   "posts": 4,
-   "ss_per_reach": 0.0019,
-   "pooled": 0.0019,
-   "reach": 1080
-  },
-  "MONEY TALKS": {
-   "posts": 2,
-   "ss_per_reach": 0.0052,
-   "pooled": 0.0043,
-   "reach": 468
+   "posts": 3,
+   "ss_per_reach": 0.0029,
+   "pooled": 0.0035,
+   "reach": 865
   },
   "REPLY ALL": {
-   "posts": 2,
-   "ss_per_reach": 0.0169,
-   "pooled": 0.0194,
-   "reach": 310
+   "posts": 4,
+   "ss_per_reach": 0.004,
+   "pooled": 0.0039,
+   "reach": 1013
+  },
+  "MONEY TALKS": {
+   "posts": 4,
+   "ss_per_reach": 0.0028,
+   "pooled": 0.0031,
+   "reach": 958
   },
   "ONE SENTENCE": {
-   "posts": 2,
-   "ss_per_reach": 0.0087,
-   "pooled": 0.0067,
-   "reach": 449
+   "posts": 1,
+   "ss_per_reach": 0.0097,
+   "pooled": 0.0097,
+   "reach": 207
   }
  },
  "by_formula": {
   "1": {
-   "posts": 1,
-   "ss_per_reach": 0.0,
-   "pooled": 0.0,
-   "reach": 296
+   "posts": 2,
+   "ss_per_reach": 0.0039,
+   "pooled": 0.0036,
+   "reach": 556
   },
   "2": {
-   "posts": 2,
-   "ss_per_reach": 0.0052,
-   "pooled": 0.0043,
-   "reach": 468
+   "posts": 3,
+   "ss_per_reach": 0.0014,
+   "pooled": 0.0018,
+   "reach": 561
   },
   "3": {
-   "posts": 2,
-   "ss_per_reach": 0.0087,
-   "pooled": 0.0067,
-   "reach": 449
+   "posts": 1,
+   "ss_per_reach": 0.0097,
+   "pooled": 0.0097,
+   "reach": 207
   },
-  "4": {
+  "4": null,
+  "5": {
+   "posts": 2,
+   "ss_per_reach": 0.0059,
+   "pooled": 0.0072,
+   "reach": 557
+  },
+  "6": {
+   "posts": 2,
+   "ss_per_reach": 0.006,
+   "pooled": 0.0052,
+   "reach": 577
+  },
+  "7": {
+   "posts": 4,
+   "ss_per_reach": 0.003,
+   "pooled": 0.0035,
+   "reach": 1142
+  },
+  "7_vs_rest": {
+   "f7": {
+    "posts": 4,
+    "ss_per_reach": 0.003,
+    "pooled": 0.0035,
+    "reach": 1142
+   },
+   "rest": {
+    "posts": 10,
+    "ss_per_reach": 0.0045,
+    "pooled": 0.0049,
+    "reach": 2458
+   }
+  }
+ },
+ "by_reel_format": {
+  "v3": {
+   "posts": 5,
+   "ss_per_reach": 0.0018,
+   "pooled": 0.0022,
+   "reach": 1342
+  },
+  "v4": {
    "posts": 2,
    "ss_per_reach": 0.0,
    "pooled": 0.0,
-   "reach": 526
-  },
-  "5": {
-   "posts": 4,
-   "ss_per_reach": 0.0029,
-   "pooled": 0.0026,
-   "reach": 1176
-  },
-  "6": null,
-  "7": {
-   "posts": 2,
-   "ss_per_reach": 0.0169,
-   "pooled": 0.0194,
-   "reach": 310
+   "reach": 452
   }
  },
- "by_kind": {
-  "reel": {
-   "posts": 7,
-   "ss_per_reach": 0.0018,
-   "pooled": 0.001,
-   "reach": 1996
+ "hooks": {
+  "core_v4": {
+   "reels": 2,
+   "dates": [
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "hold_3s": null,
+   "retention_6s": null,
+   "ss_per_reach": 0.0,
+   "follows_per_1k": 0.0,
+   "fb_three_s_rate_pct": [
+    14.9,
+    null
+   ],
+   "note": "TikTok retention not readable (STI not signed in); IG web has no retention graph"
   },
-  "carousel": {
-   "posts": 6,
-   "ss_per_reach": 0.0101,
-   "pooled": 0.0098,
-   "reach": 1229
-  }
+  "v4h": "no hook reels posted yet"
  },
- "best_post_date": "2026-12-18",
- "note": "Slot and format are fully confounded: every 07:30 post was a carousel and every 19:00 post was a reel, so this win may be the format, not the time. Only 14 saves and sends in total. reach = TikTok views (proxy, public counter) + Instagram viewers + Facebook viewers; ss_per_reach averages per post; YouTube excluded."
+ "best_post_date": "2026-12-25",
+ "best_post": {
+  "slot": "19:00",
+  "kind": "carousel",
+  "title": "WHAT YOUR BOSS HEARS when you reply 'sure, I can do that'",
+  "ss_per_reach": 0.012
+ },
+ "worst_post": {
+  "date": "2026-12-25",
+  "slot": "07:30",
+  "kind": "reel",
+  "title": "ONE MORE PROJECT? Say this before your plate breaks",
+  "ss_per_reach": 0.0,
+  "reach": 327
+ }
 }
