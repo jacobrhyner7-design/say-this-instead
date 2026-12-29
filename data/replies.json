@@ -1,4 +1,14 @@
 {
- "last_check": "2026-12-29T04:12:19Z",
- "items": []
+ "last_check": "2026-12-29T18:19:17Z",
+ "items": [
+  {
+   "n": 1,
+   "comment_id": "26003756",
+   "post_id": "11527455",
+   "comment": "Lowering scope instead of the rate also forces a useful conversation about what the client actually values. Do clients usually pick the smaller scope, or find the budget once it is framed that way?",
+   "reply": "Often a mix. Offering two options, one that fits their budget and one at full scope, keeps the focus on value, and budget tends to stretch more than you'd expect.",
+   "status": "pending",
+   "created": "2026-12-29T15:39:36.099Z"
+  }
+ ]
 }
