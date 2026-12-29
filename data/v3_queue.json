@@ -1643,6 +1643,82 @@
   "date": "2027-01-03"
  },
  {
+  "date": "2027-01-04",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "THE RAISE ROOM",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'WHATEVER IS FAIR.'",
+  "subtitle": "When your manager asks for your number",
+  "speaker": "YOUR MANAGER",
+  "quote": "Okay, I hear you. What number did you have in mind?",
+  "context": "Your raise talk is on a call. You didn't plan for this question.",
+  "dont": "Oh, um, whatever you think is fair.",
+  "say": "I'm asking for eight percent, based on the two client accounts I took over this year.",
+  "push_them": "Eight percent is more than we usually do.",
+  "push_you": "I understand. What can you do this cycle, and what gets me the rest by mid-year?",
+  "why": "\"Whatever is fair\" lets them pick the smallest number that still sounds kind. A number with a reason gives them something to take upstairs.",
+  "save_moment": "raise conversation",
+  "send_to": "the friend who never says a number first",
+  "lead": "When your manager asks for your number, the vague answer is the expensive one.",
+  "story": [
+   "The raise talk is going well.",
+   "Then your manager asks for a number.",
+   "You've never said one out loud before."
+  ],
+  "tags": [
+   "#askforaraise",
+   "#salarynegotiation",
+   "#careeradvice",
+   "#payraise"
+  ],
+  "scene": "a manager on a phone call asking an employee what raise number they have in mind. Seen from behind, a person stands at a tall window in a dark home office at dusk, holding a phone to their ear with one hand and gripping a small paper notepad against their chest with the other; on the windowsill beside them an open notebook shows a single short handwritten line circled twice in red pen, a pen lying across it; city lights blur outside the glass, one warm desk lamp glows behind them, the rest of the room in deep shadow",
+  "cover_file": "v3/c24.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a manager on a phone call asking an employee what raise number they have in mind. Seen from behind, a person stands at a tall window in a dark home office at dusk, holding a phone to their ear with one hand and gripping a small paper notepad against their chest with the other; on the windowsill beside them an open notebook shows a single short handwritten line circled twice in red pen, a pen lying across it; city lights blur outside the glass, one warm desk lamp glows behind them, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2027-01-04",
+  "series": "MONEY TALKS",
+  "formula": 7,
+  "keyword": "STOP SAYING 'ANY WAY TO LOWER MY BILL?'",
+  "subtitle": "When you call to cut a monthly bill",
+  "cover_file": "v4/r34.jpg",
+  "hook_text": "Any way to lower my bill?",
+  "hook_vo": "This question keeps your bill exactly where it is.",
+  "swaps": [
+   [
+    "Any way to lower my bill?",
+    "I'm ready to cancel. What's your best offer?"
+   ],
+   [
+    "Okay, I guess I'll keep my plan.",
+    "Can you check for current promotions?"
+   ],
+   [
+    "Sorry, I know you can't do much.",
+    "Can you transfer me to the retention team?"
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "lead": "Three things people say on a billing call that keep the bill high, and what to say instead.",
+  "tags": [
+   "#moneytalks",
+   "#moneytips",
+   "#budgeting",
+   "#personalfinance"
+  ],
+  "caption_share": "Save this for your next billing call. Send it to a friend who's overpaying.",
+  "scene": "calling a company to ask for a lower monthly bill. Hands only, a person sits at a kitchen table at night, one hand pressing a phone flat on the table on speaker, its screen a soft blurred glow with no readable text; the other hand holds a pen over a printed monthly bill with the total circled twice in red pen; a mug of tea and a small stack of opened envelopes beside it; one warm pendant lamp overhead, the rest of the kitchen in deep shadow",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: calling a company to ask for a lower monthly bill. Hands only, a person sits at a kitchen table at night, one hand pressing a phone flat on the table on speaker, its screen a soft blurred glow with no readable text; the other hand holds a pen over a printed monthly bill with the total circled twice in red pen; a mug of tea and a small stack of opened envelopes beside it; one warm pendant lamp overhead, the rest of the kitchen in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "hook_concept": 5,
   "kind": "reel",
   "format": "v4h",
