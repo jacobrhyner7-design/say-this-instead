@@ -28,6 +28,10 @@ from brand import F, fit, smart, pen_strike, W, X0, X1, INK, CREAM, HIGHLIGHT, R
 H, FPS, SR = 1920, 30, 44100
 MIN_S, MAX_S, RECAP_S = 15.0, 22.0, 1.8
 CTA_SIZE = 42                   # recap CTA pill: INK #121417 pill, HIGHLIGHT #FFC83D Anton text, same size on every reel
+# On-screen text safe zone for reels (Jacob, Dec 28): out of the top 13% (y < 250), the bottom 25% (y > 1440)
+# and the right edge where TikTok and Instagram put their buttons (x > 900).
+SAFE_X0, SAFE_X1, SAFE_TOP, SAFE_BOTTOM = 90, 900, 250, 1440
+CX = (SAFE_X0 + SAFE_X1) / 2
 GAP = 0.12                      # breath between spoken pieces
 
 
@@ -179,6 +183,18 @@ class Layer:
         return self
 
 
+def safe_errors(L, what="hook text"):
+    """The layer's ink must sit inside the reel safe zone (Jacob, Dec 28)."""
+    if getattr(L, "box", None) is None:
+        return []
+    x0, y0, x1, y1 = L.box
+    e = []
+    if y0 + 4 < SAFE_TOP: e.append(f"{what} enters the top 13% (y {y0})")
+    if y1 - 5 > SAFE_BOTTOM: e.append(f"{what} enters the bottom 25% (y {y1})")
+    if x1 - 5 > SAFE_X1: e.append(f"{what} reaches the right edge (x {x1})")
+    return e
+
+
 def comp(frame, L, alpha=1.0, dy=0):
     if L is None or L.box is None or alpha <= 0:
         return
@@ -192,23 +208,23 @@ def comp(frame, L, alpha=1.0, dy=0):
 
 def _label(d, text, color, y):
     f = F("anton", 44); w = f.getlength(text)
-    d.text(((W - w) / 2, y), text, font=f, fill=color + (255,), anchor="ls", stroke_width=4, stroke_fill=INK + (255,))
+    d.text((CX - w / 2, y), text, font=f, fill=color + (255,), anchor="ls", stroke_width=4, stroke_fill=INK + (255,))
 
 
 def phrase_layers(text, kind, y_mid, seed, small=False):
     """kind 'dont': cream-gray phrase, returns (text layer, strike frames list builder info).
     kind 'say': INK phrase on a highlighter that sweeps in; returns (text layer, highlight rects)."""
     if kind == "dont":
-        f, ls = fit(f"\u201c{text}\u201d", "inter_sb", 52 if small else 84, 44 if small else 60, X1 - X0 - 20, 2 if small else 4)
+        f, ls = fit(f"\u201c{text}\u201d", "inter_sb", 52 if small else 84, 44 if small else 60, SAFE_X1 - SAFE_X0 - 20, 2 if small else 4)
         col = STRIKE_GRAY if small else CREAM
     else:
-        f, ls = fit(text, "serif", 92, 64, X1 - X0 - 40, 4)
+        f, ls = fit(text, "serif", 92, 64, SAFE_X1 - SAFE_X0 - 40, 4)
         col = INK
     lh = int(f.size * 1.25)
     top = int(y_mid - len(ls) * lh / 2) + int(f.size * 0.85)
     T = Layer(); rows = []
     for i, ln in enumerate(ls):
-        w = f.getlength(smart(ln)); x = (W - w) / 2; y = top + i * lh
+        w = f.getlength(smart(ln)); x = CX - w / 2; y = top + i * lh
         if kind == "dont":   # dark outline so the words read over a bright screen or lamp in the scene
             T.d.text((x, y), smart(ln), font=f, fill=col + (255,), anchor="ls", stroke_width=max(3, f.size // 16), stroke_fill=INK + (255,))
         else:
@@ -368,6 +384,8 @@ def render(p, out_mp4, picture, music=None, workdir=None, voice_fn=None, music_s
         else:
             T, rows, f = phrase_layers(text, "dont", 960, f"b{k}")
             lay[k] = {"T": T, "rows": rows, "label": "STOP SAYING" if kind == "hook" else "INSTEAD OF"}
+            if kind == "hook":
+                errs += safe_errors(T)
         Lb = Layer(); _label(Lb.d, lay[k]["label"], HIGHLIGHT if kind == "say" else STRIKE_GRAY, 700 if kind != "say" else 860)
         lay[k]["lab"] = Lb.done()
     recap = recap_layer(p)

@@ -109,7 +109,7 @@ def colored_lines(d, text, font_name, hi, lo, width, max_lines, y_top, base, str
                 segs[-1][0] += ch
             else:
                 segs.append([ch, col])
-        tw = f.getlength(smart(ln)); x = (W - tw) / 2 if center else X0
+        tw = f.getlength(smart(ln)); x = R.CX - tw / 2 if center else X0
         for s, col in segs:
             d.text((x, y), smart(s), font=f, fill=col + (255,), anchor="ls",
                    stroke_width=stroke, stroke_fill=INK + (255,))
@@ -120,7 +120,7 @@ def colored_lines(d, text, font_name, hi, lo, width, max_lines, y_top, base, str
 
 def hook_line_layer(p):
     L = R.Layer()
-    colored_lines(L.d, p["hook_text"], "anton", 78, 58, X1 - X0, 3, 230, CREAM, stroke=4)
+    colored_lines(L.d, p["hook_text"], "anton", 74, 54, R.SAFE_X1 - R.SAFE_X0, 3, R.SAFE_TOP + 20, CREAM, stroke=4)   # safe zone (Dec 28)
     return L.done()
 
 
@@ -328,6 +328,7 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
     say_t = spans[2][0]
 
     bg = ink_bg(); hook = hook_line_layer(p)
+    errs += R.safe_errors(hook)
     sfx = np.zeros(int((total + 1) * SR), np.float32)
     def put(x, t):
         i = int(t * SR); sfx[i:i + len(x)] += x[:max(0, len(sfx) - i)]
@@ -361,7 +362,7 @@ def render(p, out_mp4, music=None, workdir=None, voice_fn=None):
             put(sfx_click(30 + k), 0.25 + 0.3 * k)
         put(R.sfx_pen(seed=12), strike_t - 0.55)
     if c in ("landlord_text", "cake_text"):
-        bub, bub_bottom = bubble_layer(p.get("sender", "LANDLORD"), p["message"], 520)
+        bub, bub_bottom = bubble_layer(p.get("sender", "LANDLORD"), p["message"], 600)
         box_y = bub_bottom + 150
         put(sfx_ding(), 0.0 if c == "landlord_text" else setup_a)
         typed = p["weak"]; ty0, ty1 = setup_a + 0.2, setup_a + 0.2 + min(1.6, 0.07 * len(typed))
