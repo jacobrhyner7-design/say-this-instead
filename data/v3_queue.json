@@ -1719,6 +1719,82 @@
   "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: calling a company to ask for a lower monthly bill. Hands only, a person sits at a kitchen table at night, one hand pressing a phone flat on the table on speaker, its screen a soft blurred glow with no readable text; the other hand holds a pen over a printed monthly bill with the total circled twice in red pen; a mug of tea and a small stack of opened envelopes beside it; one warm pendant lamp overhead, the rest of the kitchen in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  },
  {
+  "date": "2027-01-05",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "WORDS THAT COST YOU",
+  "formula": 6,
+  "style": "A",
+  "keyword": "WHAT YOUR VP HEARS",
+  "subtitle": "When you guess a number in the meeting",
+  "speaker": "THE VICE PRESIDENT",
+  "quote": "Quick question. How many sign-ups did the launch bring in?",
+  "context": "Monthly review, every head turns to you. The number isn't in front of you.",
+  "dont": "Um, I think around four hundred? Maybe? Don't quote me.",
+  "say": "I don't want to guess. I'll send you the exact number by two today.",
+  "push_them": "Just ballpark it for now.",
+  "push_you": "I'd rather not put a wrong number in the room. You'll have it by two.",
+  "why": "A shaky guess sticks. Someone writes it down and repeats it. A clear time for the real number sounds like you own the data.",
+  "save_moment": "review meeting",
+  "send_to": "the coworker who presents the numbers",
+  "lead": "When a VP asks for a number you don't have, the nervous guess costs more than saying you'll check.",
+  "story": [
+   "The VP turns to you mid-meeting.",
+   "They want a number you don't have.",
+   "The whole room waits."
+  ],
+  "tags": [
+   "#careeradvice",
+   "#meetingtips",
+   "#communicationskills",
+   "#corporatelife"
+  ],
+  "scene": "a VP asking for a number in a meeting that the employee doesn't have. Over the shoulder, a person sits at a long conference table in a dim meeting room at night, one hand frozen above an open paper notepad with a pen, an open laptop beside it glowing with a soft blurred spreadsheet; at the far end of the table a second person in a dark suit is seen only from the chest down, one hand raised and pointing toward them across the table; coffee cups and printed reports on the table, one warm light over the table, the rest of the room in deep shadow",
+  "cover_file": "v3/c25.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: a VP asking for a number in a meeting that the employee doesn't have. Over the shoulder, a person sits at a long conference table in a dim meeting room at night, one hand frozen above an open paper notepad with a pen, an open laptop beside it glowing with a soft blurred spreadsheet; at the far end of the table a second person in a dark suit is seen only from the chest down, one hand raised and pointing toward them across the table; coffee cups and printed reports on the table, one warm light over the table, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2027-01-05",
+  "series": "THE RAISE ROOM",
+  "formula": 7,
+  "keyword": "STOP SAYING 'ANY CHANCE YOU'D PAY FOR THIS?'",
+  "subtitle": "When you want work to cover a course",
+  "cover_file": "v4/r35.jpg",
+  "hook_text": "Any chance you'd pay for this?",
+  "hook_vo": "This question is why you're paying for your own training.",
+  "swaps": [
+   [
+    "Any chance you'd pay for this?",
+    "This course closes our reporting gap. Can training cover it?"
+   ],
+   [
+    "I'll pay myself if not.",
+    "Here's the cost and the payoff."
+   ],
+   [
+    "Only if there's room, no pressure.",
+    "Can you approve it by Friday?"
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three things people say when asking work to pay for a course, and what to say instead.",
+  "tags": [
+   "#careergrowth",
+   "#careeradvice",
+   "#professionaldevelopment",
+   "#workplacetips"
+  ],
+  "caption_share": "Save this for your next training request. Send it to a coworker who pays for their own courses.",
+  "scene": "asking your employer to pay for a training course. Hands only, a person sits at an office desk at night holding a pen over a printed course brochure that shows only blurred lines of text and a price box circled twice in red pen, no photographs on it; beside it an open laptop glows with a soft blurred page and no readable text, a phone lies face down next to a mug; one warm desk lamp, the rest of the office in deep shadow",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: asking your employer to pay for a training course. Hands only, a person sits at an office desk at night holding a pen over a printed course brochure that shows only blurred lines of text and a price box circled twice in red pen, no photographs on it; beside it an open laptop glows with a soft blurred page and no readable text, a phone lies face down next to a mug; one warm desk lamp, the rest of the office in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "hook_concept": 5,
   "kind": "reel",
   "format": "v4h",
