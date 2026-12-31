@@ -1795,6 +1795,47 @@
   "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: asking your employer to pay for a training course. Hands only, a person sits at an office desk at night holding a pen over a printed course brochure that shows only blurred lines of text and a price box circled twice in red pen, no photographs on it; beside it an open laptop glows with a soft blurred page and no readable text, a phone lies face down next to a mug; one warm desk lamp, the rest of the office in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  },
  {
+  "date": "2027-01-06",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "replyall",
+  "series": "REPLY ALL",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'SORRY TO BOTHER YOU.'",
+  "subtitle": "Emailing a former boss for a reference",
+  "speaker": "YOUR INBOX",
+  "quote": "New message: Reference request. Your final interview is Thursday.",
+  "context": "You haven't emailed your old boss in two years. You open a new email.",
+  "card": "email",
+  "card_from": "You",
+  "card_them": "Maria",
+  "card_to": "Maria (former manager)",
+  "card_subject": "Reference request",
+  "dont": "Sorry to bother you! I know you're super busy, but...",
+  "say": "Hi Maria, I'm a finalist for a project lead role. Would you be a reference?",
+  "push_them": "It's been a while. Remind me what you worked on?",
+  "push_you": "The vendor rollout we ran. I'll send three short notes you can use.",
+  "why": "An apology opens with your guilt. A clear ask opens with your news and makes a yes easy.",
+  "save_moment": "reference request",
+  "send_to": "the friend in the middle of a job search",
+  "lead": "\"Sorry to bother you\" tells them your ask is a burden before they even read it.",
+  "story": [
+   "Your final interview is Thursday.",
+   "They want two references.",
+   "You haven't emailed your old boss in two years."
+  ],
+  "tags": [
+   "#jobsearch",
+   "#emailtips",
+   "#careeradvice",
+   "#jobinterview"
+  ],
+  "scene": "emailing a former boss to ask for a job reference. Seen over the shoulder from behind, a person sits at a kitchen table at night with an open laptop, the screen a soft blurred glow of a new email with no readable text; beside the laptop a printed resume and a job listing lie on the table, the job title on the listing circled in red pen, a red pen resting across it next to a mug of tea; their hand hovers above the trackpad, not sending yet; one warm pendant lamp hangs low over the table, the rest of the kitchen in deep shadow",
+  "cover_file": "v3/c26.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: emailing a former boss to ask for a job reference. Seen over the shoulder from behind, a person sits at a kitchen table at night with an open laptop, the screen a soft blurred glow of a new email with no readable text; beside the laptop a printed resume and a job listing lie on the table, the job title on the listing circled in red pen, a red pen resting across it next to a mug of tea; their hand hovers above the trackpad, not sending yet; one warm pendant lamp hangs low over the table, the rest of the kitchen in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "hook_concept": 5,
   "kind": "reel",
   "format": "v4h",
