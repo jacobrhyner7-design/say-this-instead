@@ -33,5 +33,44 @@
   "cover_file": "v3/b01.jpg",
   "backup": true,
   "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: asking a manager to update a job title over coffee. Coffee cups across a small cafe table: seen over the main person's shoulder, their hands rest on a notebook with a short list, while across the table only the manager's hands are visible around a mug, the manager's head out of frame. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "style": "A",
+  "template": "reel_v4",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "keyword": "STOP SAYING 'THIS MIGHT BE DUMB'",
+  "subtitle": "Before you ask a question in a meeting",
+  "cover_file": "v4/b04.jpg",
+  "hook_text": "This might be a dumb question, but...",
+  "hook_vo": "Call your question dumb, and the room agrees.",
+  "swaps": [
+   [
+    "This might be a dumb question, but...",
+    "Quick question on the timeline."
+   ],
+   [
+    "Sorry, I'm probably confused.",
+    "Help me connect this to the budget."
+   ],
+   [
+    "Never mind, it's fine.",
+    "Can we come back to my question?"
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three ways to ask a question in a meeting without talking yourself down first.",
+  "caption_share": "Save this for your next meeting. Send it to a coworker who apologizes before every question.",
+  "tags": [
+   "#careeradvice",
+   "#meetings",
+   "#confidenceatwork",
+   "#workplacecommunication"
+  ],
+  "scene": "about to ask a question in a team meeting. Seen over the shoulder from behind, a person sits at a meeting table holding a pen above an open notebook where one short handwritten line is underlined twice; across the table two coworkers are shown only from the chest down, hands on laptops and coffee cups, heads cut off by the top edge of the frame; a whiteboard blurred in the background, one warm lamp light, the rest of the room in deep shadow",
+  "backup": true,
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: about to ask a question in a team meeting. Seen over the shoulder from behind, a person sits at a meeting table holding a pen above an open notebook where one short handwritten line is underlined twice; across the table two coworkers are shown only from the chest down, hands on laptops and coffee cups, heads cut off by the top edge of the frame; a whiteboard blurred in the background, one warm lamp light, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  }
 ]

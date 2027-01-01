@@ -1871,6 +1871,82 @@
   "date": "2027-01-06"
  },
  {
+  "date": "2027-01-07",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "style": "A",
+  "keyword": "STOP SAYING 'MAKE SENSE?'",
+  "subtitle": "At the end of your pitch to leadership",
+  "speaker": "YOUR DIRECTOR",
+  "quote": "Okay. Anything else before we move on?",
+  "context": "You just pitched your plan in the leadership meeting. You have about ten seconds left.",
+  "dont": "So, um, yeah. Make sense?",
+  "say": "I need a yes on the pilot today so the team can start in March.",
+  "push_them": "Let's take it offline and revisit next quarter.",
+  "push_you": "Sure. Can we hold fifteen minutes on Thursday to decide?",
+  "why": "\"Make sense?\" asks the room to grade you. A clear ask gives them something to decide.",
+  "save_moment": "leadership meeting",
+  "send_to": "the coworker who ends every pitch with a question",
+  "lead": "The last line of your pitch decides whether anyone acts on it.",
+  "story": [
+   "Your pitch went well.",
+   "Then the room goes quiet.",
+   "You fill the silence with a question."
+  ],
+  "tags": [
+   "#careeradvice",
+   "#publicspeaking",
+   "#leadershipskills",
+   "#workplacecommunication"
+  ],
+  "scene": "the last seconds of a pitch to leadership in a conference room. Seen from behind, a person stands at the head of a long conference table at dusk beside a whiteboard with a simple hand-drawn bar chart and arrows, one hand resting on a closed laptop; across the table three people sit shown only from the chest down, hands folded on printed handouts, coffee cups in front of them, their heads cut off by the top edge of the frame; one warm pendant light over the table, city lights blurred through the windows, the rest of the room in deep shadow",
+  "cover_file": "v3/c27.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: the last seconds of a pitch to leadership in a conference room. Seen from behind, a person stands at the head of a long conference table at dusk beside a whiteboard with a simple hand-drawn bar chart and arrows, one hand resting on a closed laptop; across the table three people sit shown only from the chest down, hands folded on printed handouts, coffee cups in front of them, their heads cut off by the top edge of the frame; one warm pendant light over the table, city lights blurred through the windows, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2027-01-07",
+  "series": "MONEY TALKS",
+  "formula": 7,
+  "keyword": "STOP SAYING 'I'M TOO BROKE'",
+  "subtitle": "When friends plan a trip you can't afford",
+  "cover_file": "v4/r36.jpg",
+  "hook_text": "Sorry, I'm too broke right now.",
+  "hook_vo": "Say “I'm too broke” and the invites stop.",
+  "swaps": [
+   [
+    "Sorry, I'm too broke right now.",
+    "That's not in my budget this month."
+   ],
+   [
+    "Maybe next time, I guess?",
+    "I'll skip this one. Dinner soon?"
+   ],
+   [
+    "I'll just put it on my card.",
+    "I'm saving up, so I'll pass."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A FRIEND",
+  "lead": "Three ways to turn down an expensive plan without apologizing for your budget.",
+  "tags": [
+   "#moneytalks",
+   "#budgeting",
+   "#friendsandmoney",
+   "#personalfinance"
+  ],
+  "caption_share": "Save this for the next pricey invite. Send it to a friend who needs it.",
+  "scene": "friends planning an expensive trip in the group chat while you look at your own budget. Seen over the shoulder from behind, a person sits on a couch at night holding a phone whose screen is a soft blurred glow of message bubbles with no readable text; on the low coffee table in front of them lie a glossy beach-resort travel brochure, a short stack of opened bills and a calculator; one warm floor lamp beside the couch, the rest of the living room in deep shadow",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: friends planning an expensive trip in the group chat while you look at your own budget. Seen over the shoulder from behind, a person sits on a couch at night holding a phone whose screen is a soft blurred glow of message bubbles with no readable text; on the low coffee table in front of them lie a glossy beach-resort travel brochure, a short stack of opened bills and a calculator; one warm floor lamp beside the couch, the rest of the living room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "kind": "reel",
   "format": "v4h",
   "experiment": "hook",
