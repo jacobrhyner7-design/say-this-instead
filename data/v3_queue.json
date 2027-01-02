@@ -1947,6 +1947,82 @@
   "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: friends planning an expensive trip in the group chat while you look at your own budget. Seen over the shoulder from behind, a person sits on a couch at night holding a phone whose screen is a soft blurred glow of message bubbles with no readable text; on the low coffee table in front of them lie a glossy beach-resort travel brochure, a short stack of opened bills and a calculator; one warm floor lamp beside the couch, the rest of the living room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
  },
  {
+  "date": "2027-01-08",
+  "time": "07:30",
+  "kind": "carousel",
+  "template": "script",
+  "series": "THE RAISE ROOM",
+  "formula": 5,
+  "style": "A",
+  "keyword": "TWO JOBS, ONE SALARY",
+  "subtitle": "The day you ask to be paid for both",
+  "speaker": "YOUR MANAGER",
+  "quote": "You've been great covering Dana's work. Thanks for stepping up.",
+  "context": "Dana left in the spring. Her work has been yours for months. Your pay hasn't moved.",
+  "dont": "Happy to help! Whatever the team needs.",
+  "say": "Thanks. I've done both roles since spring. I'd like my pay to match the work.",
+  "push_them": "We're still deciding on the backfill.",
+  "push_you": "Understood. Until someone starts, can we review my pay for the extra work this month?",
+  "why": "Thanks alone closes the topic. Naming the time and the work turns a favor into a job, and jobs get paid.",
+  "save_moment": "extra workload",
+  "send_to": "the coworker doing two jobs",
+  "lead": "Covering a coworker's job for months is a pay conversation. Most people treat it like a favor.",
+  "story": [
+   "Your coworker left months ago.",
+   "Her work landed on your desk.",
+   "Your manager calls you a team player."
+  ],
+  "tags": [
+   "#askforaraise",
+   "#careeradvice",
+   "#salarynegotiation",
+   "#workload"
+  ],
+  "scene": "covering a coworker's job after she left, with two desks of work and one paycheck. Seen from behind, a person stands in a dim open office at night carrying a tall stack of folders from an empty, cleared-out neighbouring desk with a cardboard box on it toward their own desk, which is already buried in papers and lit by one warm desk lamp; a single pay envelope lies on the corner of their desk; the rest of the office in deep shadow",
+  "cover_file": "v3/c28.jpg",
+  "cover_prompt": "Cinematic film still, vertical 4:5. The picture must clearly show this exact situation: covering a coworker's job after she left, with two desks of work and one paycheck. Seen from behind, a person stands in a dim open office at night carrying a tall stack of folders from an empty, cleared-out neighbouring desk with a cardboard box on it toward their own desk, which is already buried in papers and lit by one warm desk lamp; a single pay envelope lies on the corner of their desk; the rest of the office in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
+  "kind": "reel",
+  "format": "v4",
+  "time": "19:00",
+  "style": "A",
+  "template": "reel_v4",
+  "date": "2027-01-08",
+  "series": "WORDS THAT COST YOU",
+  "formula": 7,
+  "keyword": "STOP SAYING 'SORRY, CAN I JUST FINISH?'",
+  "subtitle": "When someone talks over you in a meeting",
+  "cover_file": "v4/r37.jpg",
+  "hook_text": "Sorry, can I just finish?",
+  "hook_vo": "Apologize for being cut off, and your idea becomes theirs.",
+  "swaps": [
+   [
+    "Sorry, can I just finish?",
+    "Hold that thought. I'm almost done."
+   ],
+   [
+    "Never mind, it's fine.",
+    "I'd like to finish my point first."
+   ],
+   [
+    "Sorry, where was I?",
+    "Back to my point. Here's the rest."
+   ]
+  ],
+  "share": "SAVE THIS · SEND TO A COWORKER",
+  "lead": "Three things people say when they get talked over in a meeting, and what to say instead.",
+  "tags": [
+   "#careeradvice",
+   "#meetingtips",
+   "#communicationskills",
+   "#confidenceatwork"
+  ],
+  "caption_share": "Save this for your next meeting. Send it to a coworker who keeps getting cut off.",
+  "scene": "being talked over in a small meeting. Over the shoulder from behind, a person sits at a small round table in a dim office corner at night, one hand half raised above an open notebook as if about to speak; across the table a second person is shown only from the chest down, leaning forward with one hand cutting through the air mid-sentence, their head cut off by the top edge of the frame; two coffee cups and a face-down phone between them; one warm pendant light over the table, the rest of the room in deep shadow",
+  "cover_prompt": "Cinematic film still, vertical 9:16. The picture must clearly show this exact situation: being talked over in a small meeting. Over the shoulder from behind, a person sits at a small round table in a dim office corner at night, one hand half raised above an open notebook as if about to speak; across the table a second person is shown only from the chest down, leaning forward with one hand cutting through the air mid-sentence, their head cut off by the top edge of the frame; two coffee cups and a face-down phone between them; one warm pendant light over the table, the rest of the room in deep shadow. Framing rule for every cover (Jacob, Dec 13, spec section 9): NO VISIBLE FACES anywhere in the picture. The main person is seen from behind or over the shoulder, or only their hands and the key object are shown. Any other person is turned away, or framed so their head is cut off by the top edge of the frame, or is far out of focus with no readable face. No framed photos of people, no screens showing faces. Warm amber practical lighting, deep black shadows, low-key, shallow depth of field, 35mm anamorphic lens, subtle film grain, muted desaturated colors with warm highlights, tense and quiet mood. Keep the people and the key objects in the upper 60% of the frame and leave the bottom 40% darker and uncluttered for title text. No text, no letters, no numbers, no logos, no watermarks, no phone UI text."
+ },
+ {
   "kind": "reel",
   "format": "v4h",
   "experiment": "hook",
